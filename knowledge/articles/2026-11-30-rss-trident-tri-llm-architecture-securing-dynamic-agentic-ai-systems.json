@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2611.35150v1",
+  "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2611.35150",
+  "category": "paper-or-talk",
+  "collected_at": "2026-11-30T08:05:48Z",
+  "analyzed_at": "2026-11-30T08:05:48Z",
+  "organized_at": "2026-11-30T08:09:05Z",
+  "summary": "Trident 提出一种三 LLM 架构来防御间接提示注入：Planner-LLM 不接触原始不可信文本，Data-LLM 可读但无权限，Policy-LLM 只从可信输入生成策略，并由确定性引用监视器对每次 LLM 输出做检查。核心创新是用影响预算 β 和反馈预算 σ 量化不可信数据对规划的影响上限，给出可证明的安全保证并用 Lean 机器验证，同时在 AgentDojo 和新基准 ReplanInject 上验证了攻击下 54%-74% 的任务完成率。值得关注的是它把形式化安全保证引入 Agent 系统设计，而非仅靠启发式过滤。",
+  "tags": [
+    "prompt-injection",
+    "agent-security",
+    "multi-llm-architecture",
+    "formal-verification",
+    "reference-monitor"
+  ],
+  "relevance_score": 0.69,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Vishnu Asutosh Dasu, Lilit Avetisyan, Jorge Guajardo, Gang Tan",
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500"
+  }
+}

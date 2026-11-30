@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2611.35156v1",
+  "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2611.35156",
+  "category": "paper-or-talk",
+  "collected_at": "2026-11-30T08:05:48Z",
+  "analyzed_at": "2026-11-30T08:05:48Z",
+  "organized_at": "2026-11-30T08:09:05Z",
+  "summary": "该论文对 TreeOPSD（一种在树采样强化学习中引入后验修正目标的算法）在 Qwen3-4B-Thinking-2507 上做了预注册复现实验，训练搜索智能体并测试向 BrowseComp-Plus 的迁移。结果显示：相对无裁剪 TreePO 的精确匹配提升虽通过预设阈值，但机制层面未通过——后验项仅改变 1.05% 的更新目标，低于 2% 的失效线，且种子级区间包含零；与普通比率裁剪的 TreePO 相比，BC+ 差距仅 +0.08。结论是该有限后验目标在此设定下并未优于对同一树备份做常规裁剪，对理解树采样 RL 中裁剪与后验修正的实际作用有参考价值。",
+  "tags": [
+    "tree-sampling-rl",
+    "replication-study",
+    "llm-reasoning",
+    "search-agent",
+    "preregistration"
+  ],
+  "relevance_score": 0.61,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Stephen J. Ronan MD",
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500"
+  }
+}

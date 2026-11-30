@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2611.35308v1",
+  "title": "StrikeTwice: Reusable Graph Representations for Path Prediction",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2611.35308",
+  "category": "paper-or-talk",
+  "collected_at": "2026-11-30T08:05:48Z",
+  "analyzed_at": "2026-11-30T08:05:48Z",
+  "organized_at": "2026-11-30T08:09:05Z",
+  "summary": "该论文提出 StrikeTwice 框架，用于图上的路径预测任务（如网络路由、生物剪接），核心思路是缓存可复用的图编码，避免对每条路径查询重复编码，从而摊销编码成本。作者设计了 Edge-Vertex Transformer（EVT）编码器，通过顶点状态与边对状态的可配置交互及方向感知三角注意力组合成对关系，并给出相对通用性理论证明：EVT 可精确逼近由稳定双向 2-FWL 颜色决定的顶点级与对级预测。论文还构建了合成任务、ThorAxe-Combo 剪接基准和 RIPE Atlas 路由实测的评测套件，系统分析编码器、路径处理器与查询接口对性能的影响及缓存复用收益。",
+  "tags": [
+    "graph-neural-networks",
+    "path-prediction",
+    "transformer",
+    "representation-reuse",
+    "weisfeiler-leman"
+  ],
+  "relevance_score": 0.62,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Gwenn Guichaoua, Elodie Laine",
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500"
+  }
+}

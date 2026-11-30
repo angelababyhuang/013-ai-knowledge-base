@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2611.35311v1",
+  "title": "An agentic system for automated evidence-grounded echocardiography interpretation",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2611.35311",
+  "category": "paper-or-talk",
+  "collected_at": "2026-11-30T08:05:48Z",
+  "analyzed_at": "2026-11-30T08:05:48Z",
+  "organized_at": "2026-11-30T08:09:05Z",
+  "summary": "EchoKepler 是面向超声心动图的智能体系统，把临床医生的阅片流程拆成四个步骤：采集切面预测、多轮工具调用、自我反思和报告生成。它按患者情况从 24 个诊断工具中选择并排序，而不是一次性预测。在 UW Medicine 的留出队列上，其工具平均 AUROC 比最强基础模型 EchoCLIP 高 9.6%，仅凭超声预测手术指征的 AUROC 达 0.958，报告质量超过 GPT-5.4 与 MedGemma v1.5，并支持跨多次检查的纵向病程分析。值得关注的是它验证了“选择性调用工具优于全量调用”，为医疗等高风险领域的智能体设计提供了可复用的证据链思路。",
+  "tags": [
+    "medical-agent",
+    "echocardiography",
+    "tool-use",
+    "self-reflection",
+    "clinical-decision-support"
+  ],
+  "relevance_score": 0.66,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Hanwen Xu, Patricia Xiao, Xinyue Liang, David Zhang, Shin Lin, Jay Pal, Sheng Wang",
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500"
+  }
+}

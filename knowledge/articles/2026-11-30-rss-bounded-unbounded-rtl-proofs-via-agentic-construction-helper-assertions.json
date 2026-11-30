@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2611.35233v1",
+  "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2611.35233",
+  "category": "paper-or-talk",
+  "collected_at": "2026-11-30T08:05:48Z",
+  "analyzed_at": "2026-11-30T08:05:48Z",
+  "organized_at": "2026-11-30T08:09:05Z",
+  "summary": "该论文研究如何用 LLM Agent 自动构造辅助断言（helper assertions），以把形式化验证从有界证明扩展到无界 RTL 证明。作者用证明图刻画目标属性与辅助断言间的依赖关系，识别出 LLM Agent 的三类反复失败模式，并提出行为建模与伪循环搜索来生成高深度、高连通性的证明，同时以证明图上的进度度量作为稠密奖励训练定制模型。在 13 个设计族共 587 个目标上平均证明率 80.5%（最强基线 36.4%），并唯一完整证明 68.4K 行生产设计的全部 104 个目标，中位检查时间 7.3 分钟，而纯证明引擎 12 小时仍未解出。",
+  "tags": [
+    "formal-verification",
+    "llm-agents",
+    "rtl-design",
+    "helper-assertions",
+    "reinforcement-learning"
+  ],
+  "relevance_score": 0.68,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Zijian Ding, Yunsheng Bai, Ghaith Bany Hamad, Chenhui Deng, Cunxi Yu, Jason Cong, Brucek Khailany",
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500"
+  }
+}

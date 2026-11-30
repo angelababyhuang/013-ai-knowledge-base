@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2611.35443v1",
+  "title": "When Does a Memory Descendant Need Repair? Structural Lineage vs. Stale State in Persistent Agent Memory",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2611.35443",
+  "category": "paper-or-talk",
+  "collected_at": "2026-11-30T08:05:48Z",
+  "analyzed_at": "2026-11-30T08:05:48Z",
+  "organized_at": "2026-11-30T08:09:05Z",
+  "summary": "这篇论文研究持久化 LLM Agent 记忆中的\"过期结论修复\"问题：当源事实被更正后，依赖它推导出的中间结论可能仍然活跃并误导后续回答。作者区分了历史依赖、更新敏感性和存储状态错误三个概念，提出用 LLM 判断的\"价值一致性支持\"替代完整溯源图，并用\"证书\"（足以强制推出结论的父值子集）解释哪些依赖边可以省略。实验显示 LLM 支持溯源能以约一半的结构后代覆盖达到 95-100% 的过期状态覆盖，在公开多跳任务上接近 oracle 路径修复精度。值得关注的是它给出了记忆修复中\"结构保真\"与\"修复充分性\"可以分离的理论与实证依据，对设计 Agent 长期记忆维护机制有直接启发。",
+  "tags": [
+    "agent-memory",
+    "memory-repair",
+    "provenance-tracking",
+    "llm-agents",
+    "stale-state"
+  ],
+  "relevance_score": 0.65,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Joongwon Chae, Lihui Luo, Wenjie Li, Yang Liu, Zichen Liang, Peter E. Lobie, Peiwu Qin",
+    "published": "Mon, 30 Nov 2026 00:00:00 -0500"
+  }
+}
