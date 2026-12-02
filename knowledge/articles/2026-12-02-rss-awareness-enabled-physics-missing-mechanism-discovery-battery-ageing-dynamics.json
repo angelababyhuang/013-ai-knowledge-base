@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.00004v1",
+  "title": "Awareness-Enabled Physics for Missing-Mechanism Discovery in Battery Ageing Dynamics",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.00004",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-02T08:05:23Z",
+  "analyzed_at": "2026-12-02T08:05:24Z",
+  "organized_at": "2026-12-02T08:08:25Z",
+  "summary": "该论文提出 Awareness-enabled Associative Physics Network（A2PN），用于电池老化预测中\"缺失机制\"的发现：当模型结构与真实物理过程不匹配时，在电化学域上生成逐节点的 Awareness 信号，使模型能感知自身结构不足，并在较慢的循环尺度上驱动候选老化机制之间的自主竞争，从而识别主导退化过程，同时把多电池信息固化为可迁移的跨电池记忆。仅用前 100 个循环初始化，即可在 47 个验证电池上以 0.016 的平均误差复现后续 SoH 轨迹（覆盖 0.8 到 0.2），并可在资源受限边缘平台在线运行。其价值在于把\"物理模型自我感知不足并自主演化结构\"这一思路落地为可验证框架，对科学机器学习与电池健康管理均有启发。",
+  "tags": [
+    "physics-informed-learning",
+    "battery-ageing",
+    "model-mismatch",
+    "scientific-machine-learning",
+    "edge-deployment"
+  ],
+  "relevance_score": 0.6,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Wei Li, Wei Zhang, Bei-er Jia",
+    "published": "Wed, 02 Dec 2026 00:00:00 -0500"
+  }
+}

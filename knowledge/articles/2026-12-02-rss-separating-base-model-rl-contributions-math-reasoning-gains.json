@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.00364v1",
+  "title": "Separating Base-Model and RL Contributions to Math Reasoning Gains",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.00364",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-02T08:05:23Z",
+  "analyzed_at": "2026-12-02T08:05:24Z",
+  "organized_at": "2026-12-02T08:08:25Z",
+  "summary": "该论文用 GRPO 在 GSM8K 和 Countdown 上训练 Qwen、Gemma、Llama 小模型，并与随机权重扰动、基座模型自身最优备选 token、RFT 三种非 RL 基线对比，以拆解数学推理提升中基座模型与 RL 各自的贡献。核心发现是：输出在哪些位置改变主要由基座模型决定（集中在不确定处），而 RL 主要决定在这些位置选哪个 token；基座模型往往已具备所需技能，RL 更多是引导而非教会新能力。这为理解 RLVR 的作用机制、设计更高效的训练与评测提供了可复现的实证框架。",
+  "tags": [
+    "rlvr",
+    "grpo",
+    "math-reasoning",
+    "llm-training",
+    "mechanistic-analysis"
+  ],
+  "relevance_score": 0.66,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Tomas Sikora",
+    "published": "Wed, 02 Dec 2026 00:00:00 -0500"
+  }
+}

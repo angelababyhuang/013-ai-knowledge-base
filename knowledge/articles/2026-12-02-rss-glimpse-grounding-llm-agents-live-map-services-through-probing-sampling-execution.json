@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.00323v1",
+  "title": "GLIMPSE: Grounding LLM Agents In Live Map Services through Probing, Sampling, and Execution",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.00323",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-02T08:05:23Z",
+  "analyzed_at": "2026-12-02T08:05:24Z",
+  "organized_at": "2026-12-02T08:08:25Z",
+  "summary": "GLIMPSE 让 LLM Agent 直接探查实时地图服务（730 个 ArcGIS 图层），通过检查实时 schema、采样存储值、试跑过滤器来生成空间查询计划，并用确定性验证器迭代修正。在 GeoPlan-Bench（291 条请求）上，可回答请求的执行准确率达 86.7–88.8%，而单轮 RAG 基线仅 11.2%（原模型）和 26.6%（gpt-5.5）；同模型同检索器下，允许 Agent 探查服务后准确率从 26.6% 升至 88.8%。消融显示去掉值采样后准确率从 87.4% 跌至 72.7%，说明\"实地查看服务存了什么\"比仅凭错误反馈改计划更有效。值得关注的是它把 Agent 工具调用从静态文档检索推进到对动态外部系统的主动探测与验证。",
+  "tags": [
+    "llm-agents",
+    "tool-use",
+    "spatial-queries",
+    "retrieval-augmented-generation",
+    "benchmark"
+  ],
+  "relevance_score": 0.6,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Marzieh Mehdizadeh, Nathan Brown, Ricardo Castro Garcia",
+    "published": "Wed, 02 Dec 2026 00:00:00 -0500"
+  }
+}

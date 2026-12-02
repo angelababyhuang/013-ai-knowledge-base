@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.00339v1",
+  "title": "Knowledge or Capability? Choosing the Model and Its Document as One Decision",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.00339",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-02T08:05:23Z",
+  "analyzed_at": "2026-12-02T08:05:24Z",
+  "organized_at": "2026-12-02T08:08:25Z",
+  "summary": "论文提出 Knowcap 框架，将 LLM 路由与文档/技能文件加载合并为一次联合决策，解决现有系统先选模型再看文档效果、或仅凭描述判断文档价值的两大缺陷。它估计文档对每个候选 LLM 的增益而非仅相关性，可包裹任意现有 router 与 retriever，并在理论上证明损失随数据积累收敛。在六个领域十二种设置中，接在最强 router 后接受率最高提升 17.5 分，新文档场景提升 9.5 分，对构建低成本大规模 agent 系统有直接参考价值。",
+  "tags": [
+    "llm-routing",
+    "context-engineering",
+    "rag",
+    "agent-efficiency",
+    "model-selection"
+  ],
+  "relevance_score": 0.65,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Evan Chen, Kelly Wan, Christopher G. Brinton, Liang Wu",
+    "published": "Wed, 02 Dec 2026 00:00:00 -0500"
+  }
+}

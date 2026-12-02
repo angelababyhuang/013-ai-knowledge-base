@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.00445v1",
+  "title": "One Encoder, Many Nuances: Adding On-Device Text Classification Tasks in Closed Form",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.00445",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-02T08:05:23Z",
+  "analyzed_at": "2026-12-02T08:05:24Z",
+  "organized_at": "2026-12-02T08:08:25Z",
+  "summary": "该论文提出用单个 1.1MB 的无词表哈希编码器同时服务多个端侧文本分类任务（意图识别、主题路由、情感分析、垃圾过滤），每个任务只附加一个 1KB 的低秩相似度透镜，新任务仅需每类 20 个标注样本即可闭式求解、无需梯度更新。核心技术难点是紧凑哈希编码器对初始训练任务之外的词一无所知，作者用稀疏最小二乘对齐句向量教师词向量预填充哈希表，并在通用英文语料上做多任务蒸馏。八个公开基准上单编码器平均 93.1 分略超八个独立模型（92.1），总存储从 7960KB 降至 1096KB；论文还给出诚实的基线审计，指出 TF-IDF 在内存不受限时能击败若干已发表的小模型结果，并开源可单卡复现代码。",
+  "tags": [
+    "on-device-ml",
+    "text-classification",
+    "knowledge-distillation",
+    "low-rank-adaptation",
+    "model-compression"
+  ],
+  "relevance_score": 0.61,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Sayan Rakshit",
+    "published": "Wed, 02 Dec 2026 00:00:00 -0500"
+  }
+}

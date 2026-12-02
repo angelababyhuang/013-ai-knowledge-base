@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.00081v1",
+  "title": "When to Speculate, When to Learn: Workload-Aware Control for Online Self-Evolving Speculative Decoding",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.00081",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-02T08:05:23Z",
+  "analyzed_at": "2026-12-02T08:05:24Z",
+  "organized_at": "2026-12-02T08:08:25Z",
+  "summary": "该论文针对在线自进化投机解码（speculative decoding）中的资源分配问题，提出一个工作负载感知控制器：在共享 GPU 上联合决定何时启用投机、分配多少 GPU 时间训练 drafter、以及在延迟目标下何时停止训练。核心思路是把训练成本与未来收益都折算成输出 token，并结合负载相关的性能前沿与校准学习曲线，在轻载时用空闲容量训练、在争用时预测净收益。作者在 vLLM 实现并移植到 SGLang，81 组实验显示饱和吞吐较静态投机提升 8%–87.7%，且接近各负载最优策略。值得关注的是它把“在线训练是否划算”这一常被忽视的工程权衡量化，对部署投机解码的推理系统有直接参考价值。",
+  "tags": [
+    "speculative-decoding",
+    "online-learning",
+    "inference-serving",
+    "vllm",
+    "workload-aware-scheduling"
+  ],
+  "relevance_score": 0.67,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "He Liang, Jingbo Wen, Yue Yang",
+    "published": "Wed, 02 Dec 2026 00:00:00 -0500"
+  }
+}

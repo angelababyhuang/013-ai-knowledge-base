@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.00191v1",
+  "title": "Scaling Proactive Compute: When Agents Anticipate the Task",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.00191",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-02T08:05:23Z",
+  "analyzed_at": "2026-12-02T08:05:24Z",
+  "organized_at": "2026-12-02T08:08:25Z",
+  "summary": "该论文提出「主动计算」（proactive compute）概念：Agent 在任务到达前就利用环境上下文（代码库、文件系统）提前预研和准备，而非空等任务与工具返回。作者用 budget forcing 在 token 级别扩展主动计算，在 9 个基准、4 个模型家族上验证：离线场景下 128k token 预研可让 T=64 的求解器达到原本需 15 倍测试预算的准确率；16k 预研在同等性能下将测试时推理减半、工具调用降至十分之一；针对 112M token 的法律文件系统设计了结构化与多 Agent 预研方法；在线场景下 MLE-Bench 任务达到人类中位分的时间缩短 1.6-2.0 倍。该工作把主动计算确立为与 test-time compute 互补的新扩展维度，对 Agent 系统设计有直接启发。",
+  "tags": [
+    "proactive-compute",
+    "test-time-scaling",
+    "agent-planning",
+    "budget-forcing",
+    "multi-agent"
+  ],
+  "relevance_score": 0.69,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Shayan Talaei, Gino Chiaranaipanich, Amirreza Zeinali, Amir Youssefi, Azalia Mirhoseini, Amin Saberi",
+    "published": "Wed, 02 Dec 2026 00:00:00 -0500"
+  }
+}

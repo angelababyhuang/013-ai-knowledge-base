@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.00409v1",
+  "title": "Source Exclusion and Datamarking in Scientific Claim Verification under Prompt Injection",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.00409",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-02T08:05:23Z",
+  "analyzed_at": "2026-12-02T08:05:24Z",
+  "organized_at": "2026-12-02T08:08:25Z",
+  "summary": "这篇论文研究科学事实核查器在提示注入下的脆弱性：即使相关摘要仍在上下文中，模型也可能因一条'排除某来源'的程序性指令而丢失证据、给出错误结论。作者在20个SciFact声明上固定两篇摘要、变动第三篇来源，发现Qwen3-8B原本15个正确判定中有11个被直接排除指令破坏；加入安全警告、来源标记与系统引导可显著降低失败数，但组合干预会引入新的失败案例。研究还显示BM25词法排序器能在被遗漏来源中轻易找回支撑句，说明失败源于模型对指令的服从而非证据不可得，对RAG与核查类Agent的鲁棒性设计有直接警示。",
+  "tags": [
+    "prompt-injection",
+    "fact-verification",
+    "rag-robustness",
+    "llm-evaluation",
+    "scientific-claims"
+  ],
+  "relevance_score": 0.6,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Kainan Zhou, Janet Sung, Lu Yi, Zhaoyi Li, Hang Xiao",
+    "published": "Wed, 02 Dec 2026 00:00:00 -0500"
+  }
+}

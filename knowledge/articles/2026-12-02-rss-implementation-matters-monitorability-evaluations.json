@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.00347v1",
+  "title": "Implementation Matters in Monitorability Evaluations",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.00347",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-02T08:05:23Z",
+  "analyzed_at": "2026-12-02T08:05:24Z",
+  "organized_at": "2026-12-02T08:08:25Z",
+  "summary": "该论文系统性地定义了「可监控性」（monitorability）及其评估方法，并指出当前用于部署决策（如 Claude Opus 4.6、GPT-5.5 系统卡）的监控评估中，大量实现层面的细节选择会显著改变下游结论——例如哪些模型看起来最易被监控。作者发现许多评估存在「假阳性之假阳性」这类误分类问题，会大幅扭曲相对可监控性得分。对做 LLM 安全评估、红队与部署治理的研究者而言，这是一篇提醒「评估方法本身需要被评估」的元研究，揭示了可监控性度量尚未解决的基础性挑战。",
+  "tags": [
+    "llm-monitoring",
+    "evaluation-methodology",
+    "ai-safety",
+    "misbehavior-detection",
+    "benchmark-reliability"
+  ],
+  "relevance_score": 0.63,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Matan Shtepel, Keertana Chidambaram, Vasilis Syrgkanis, Andrew Ilyas",
+    "published": "Wed, 02 Dec 2026 00:00:00 -0500"
+  }
+}
