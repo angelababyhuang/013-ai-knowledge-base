@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.02720v1",
+  "title": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.02720",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-03T08:06:14Z",
+  "analyzed_at": "2026-12-03T08:06:15Z",
+  "organized_at": "2026-12-03T08:08:39Z",
+  "summary": "CritiqueWheel 提出一种面向自动驾驶 VLA 模型的“特权自蒸馏”框架：先用 VLM 评判器结合真值轨迹，对模型失败轨迹生成文本批评，再把失败轨迹与批评作为教师模型的特权上下文，将其行为蒸馏到仅用部署时输入的學生模型。关键发现是最准确的特权教师并非最佳蒸馏目标，因此引入特权信息瓶颈约束教师，避免过度依赖学生不可见的信息。在 WOD-E2E 与 NAVSIM 上取得 SOTA 或显著提升，为利用训练期信息纠正部署期错误提供了可复用范式。",
+  "tags": [
+    "vision-language-action",
+    "self-distillation",
+    "autonomous-driving",
+    "privileged-information",
+    "failure-learning"
+  ],
+  "relevance_score": 0.66,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Milan Ganai, Brett Barkley, Katie Luo, Dragomir Anguelov, Mingxing Tan, Payam Nikdel, Kaylee Burns",
+    "published": "Thu, 03 Dec 2026 00:00:00 -0500"
+  }
+}

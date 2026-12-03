@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.02712v1",
+  "title": "Language as a First-Class Citizen in Multimodal Representation Learning",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.02712",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-03T08:06:14Z",
+  "analyzed_at": "2026-12-03T08:06:15Z",
+  "organized_at": "2026-12-03T08:08:39Z",
+  "summary": "该论文提出 Language-Native 表示框架，解决多模态编码器与特定 LLM 绑定、换语言骨干需重训的问题。核心做法是在训练中直接优化特征的\"语言共享方差比例\"，将每个模态特征正交分解为语言共享子空间与私有补集，使任意冻结 LLM（Transformer、状态空间模型、线性注意力混合架构）仅凭纯文本即可在分钟级接入，无需目标 LLM 的多模态配对数据或权重更新。在视觉、音频、视频、3D fMRI 上跨六个 LLM 家族验证，Qwen3-8B 上 COCO groundedness 达 96.0%，且独立对齐的编码器可无配对数据组合音视频，为模块化多模态智能提供可复用基础。",
+  "tags": [
+    "multimodal-llm",
+    "representation-learning",
+    "modality-alignment",
+    "frozen-encoders",
+    "transfer-learning"
+  ],
+  "relevance_score": 0.69,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Yipeng Sun, Andreas Maier",
+    "published": "Thu, 03 Dec 2026 00:00:00 -0500"
+  }
+}

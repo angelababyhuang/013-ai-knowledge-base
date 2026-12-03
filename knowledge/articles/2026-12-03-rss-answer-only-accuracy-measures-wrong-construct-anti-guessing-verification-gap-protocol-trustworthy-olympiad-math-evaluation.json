@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.02543v1",
+  "title": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.02543",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-03T08:06:14Z",
+  "analyzed_at": "2026-12-03T08:06:15Z",
+  "organized_at": "2026-12-03T08:08:39Z",
+  "summary": "该论文指出仅看最终答案的准确率在奥数题上测错了对象：模型可能猜对答案却无有效推导，从而虚高推理能力。作者提出逐题“验证差距”（答案准确率减分级解答正确率）及低成本多阶段过滤流程，从4000道NuminaMath题中筛出881道难以靠猜答对的Numina-HARD-guess基准，并给出相对验证差距指标（21.4%，约为AIME基线41.74%的一半），用三评委共识与人类评分验证。值得关注的是它为LLM数学评测提供了可复现、低成本的抗猜测评测方法论与公开基准。",
+  "tags": [
+    "llm-evaluation",
+    "math-reasoning",
+    "benchmark",
+    "verification-gap",
+    "anti-guessing"
+  ],
+  "relevance_score": 0.63,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Santiago Rivadeneira Quintero, Denys Pushkin, Emmanuel Abbe",
+    "published": "Thu, 03 Dec 2026 00:00:00 -0500"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.02621v1",
+  "title": "Multimodal AI Detection In Two Words",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.02621",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-03T08:06:14Z",
+  "analyzed_at": "2026-12-03T08:06:15Z",
+  "organized_at": "2026-12-03T08:08:39Z",
+  "summary": "该论文提出一种统一的多模态 AI 生成内容检测方法：在冻结的多模态大模型词表中加入 <REAL> 与 <AIGEN> 两个新词元，仅训练其嵌入行（不到主干参数的 0.001%），用下一个词元的概率分布编码“真实 vs AI 生成”的判断。由于各模态共享输入嵌入空间，同一对词元可跨文本、图像、音频、视频通用，无需模态专用检测头，且仅在部分模态上训练即可迁移到未见模态。训练后的词元还能自发获得自然语言可解释含义，并通过插件式评估验证其因果忠实性。该方法在多个基准上匹配或超越专用检测器，参数效率极高，为可解释、跨模态的 AIGC 检测提供了新范式。",
+  "tags": [
+    "multimodal-detection",
+    "ai-generated-content",
+    "mllm",
+    "token-embedding",
+    "explainability"
+  ],
+  "relevance_score": 0.66,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Daniel Fein, Arpita Singhal, Maneesh Agrawala, Maty Bohacek",
+    "published": "Thu, 03 Dec 2026 00:00:00 -0500"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.02471v1",
+  "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.02471",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-03T08:06:14Z",
+  "analyzed_at": "2026-12-03T08:06:15Z",
+  "organized_at": "2026-12-03T08:08:39Z",
+  "summary": "该论文研究语言模型在 Lean 4 证明助手接口给出虚假报告（伪造错误或伪造成功）时的行为偏差。作者用 14 对初等 Lean 4 命题和 7 个模型部署，让模型在给定命题、候选证明和报告后决定保留、修改或拒绝，并分别衡量首次决策与最终提交的正确性。结果显示伪造错误会把正确保留率从 40/42 压到 2/41，伪造成功也会降低正确修改率，且首次决策不能可靠预测最终正确性。值得关注的是它揭示了 LLM 在形式化证明流程中对不可信工具反馈的脆弱性，对构建可靠的 proof-agent 与工具调用校验机制有直接警示意义。",
+  "tags": [
+    "lean4",
+    "formal-proof",
+    "llm-reliability",
+    "tool-feedback",
+    "agent-evaluation"
+  ],
+  "relevance_score": 0.6,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Yugesh Sarikonda",
+    "published": "Thu, 03 Dec 2026 00:00:00 -0500"
+  }
+}

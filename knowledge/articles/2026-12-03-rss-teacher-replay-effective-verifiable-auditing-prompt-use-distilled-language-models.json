@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.02822v1",
+  "title": "Teacher Replay: Effective and Verifiable Auditing of Prompt Use in Distilled Language Models",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.02822",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-03T08:06:14Z",
+  "analyzed_at": "2026-12-03T08:06:15Z",
+  "organized_at": "2026-12-03T08:08:39Z",
+  "summary": "该论文研究如何审计开放权重蒸馏模型是否使用了特定用户的提示词训练：在蒸馏流程中提示词被掩码、响应由公开教师模型重新生成，导致传统仅基于提示词似然或模型自生成的审计方法近乎随机猜测。作者提出 Teacher Replay，让数据所有者用公开教师模型对自有提示词重新生成响应，并以同法蒸馏的影子学生模型校准模型对这些响应的偏好，再通过精确随机化检验判定提示词是否被使用，同时给出误报率保证与所需提示词数量的分析。实验显示其检测效果优于所有基线，长度感知变体在稀释训练混合下所需提示词不到最强基线的一半。",
+  "tags": [
+    "model-distillation",
+    "training-data-audit",
+    "prompt-privacy",
+    "hypothesis-testing",
+    "llm-accountability"
+  ],
+  "relevance_score": 0.65,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Zhongliang Guo, Yan Lin, Shuxin Li, Daizong Liu, Chun Pong Lau",
+    "published": "Thu, 03 Dec 2026 00:00:00 -0500"
+  }
+}

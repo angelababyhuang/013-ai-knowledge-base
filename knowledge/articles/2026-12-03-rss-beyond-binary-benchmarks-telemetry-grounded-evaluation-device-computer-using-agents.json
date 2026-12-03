@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.02758v1",
+  "title": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.02758",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-03T08:06:14Z",
+  "analyzed_at": "2026-12-03T08:06:15Z",
+  "organized_at": "2026-12-03T08:08:39Z",
+  "summary": "该论文指出传统 pass/fail 基准在数据中心 GPU 上测得的结果无法反映端侧 Computer-Using Agent 的真实可行性，因此用遥测工具在 OSWorld 上对 UI-TARS 系列跨 H100 与工作站两档硬件做细粒度剖析，揭示三大瓶颈：长上下文服务下非权重状态显存超过模型权重、全帧截图重复编码快速挤占上下文窗口、GPU 计算呈短促饱和与多秒空闲交替的占空比模式，并给出轨迹级失败模式分类。基于此构建 AgOS——2B CUA 结合 NPU 意图路由与向量任务记忆，在消费级 AI PC 上把成功率从 57% 提升到 71%，同时将 VLM 调用、token 与延迟分别降低 2.0x/2.3x/1.8x。其价值在于提出以内存、上下文与延迟轨迹而非单一成功率来评估端侧 agent 的新范式。",
+  "tags": [
+    "on-device-agent",
+    "computer-use-agent",
+    "evaluation-benchmark",
+    "telemetry-profiling",
+    "small-language-models"
+  ],
+  "relevance_score": 0.66,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Samreen Anjum, Muhammad Saad, Ibrahim AbuAlhaol, Gwenael Poitau",
+    "published": "Thu, 03 Dec 2026 00:00:00 -0500"
+  }
+}

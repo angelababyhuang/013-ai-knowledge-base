@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.02704v1",
+  "title": "Detecting Abliteration as a Projection of the Base Weights",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.02704",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-03T08:06:14Z",
+  "analyzed_at": "2026-12-03T08:06:15Z",
+  "organized_at": "2026-12-03T08:08:39Z",
+  "summary": "该论文提出一种检测开源权重模型是否被 abliteration（通过投影移除拒答方向）篡改的统计方法。核心洞察是：abliteration 本质是对基座权重做投影，因此基座与篡改后权重的差值应近似为基座权重的投影；通过度量该差值偏离投影的程度即可判定。在 5 个基座模型的 72 个公开衍生模型上，该方法在已知基座权重时能完全区分 14 个 abliteration 模型与 58 个其他模型，且对多层不同方向、多方向移除及后续微调仍有效。这为模型来源审计与安全合规提供了可操作的取证工具，值得模型安全与开源治理方向的研究者关注。",
+  "tags": [
+    "abliteration",
+    "model-provenance",
+    "weight-forensics",
+    "safety-alignment",
+    "refusal-removal"
+  ],
+  "relevance_score": 0.64,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Colin Zhao",
+    "published": "Thu, 03 Dec 2026 00:00:00 -0500"
+  }
+}

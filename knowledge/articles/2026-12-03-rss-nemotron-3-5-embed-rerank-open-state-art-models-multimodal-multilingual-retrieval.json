@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.02850v1",
+  "title": "Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.02850",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-03T08:06:14Z",
+  "analyzed_at": "2026-12-03T08:06:15Z",
+  "organized_at": "2026-12-03T08:08:39Z",
+  "summary": "NVIDIA 发布 Nemotron 3/3.5 Embed 与 Rerank 系列开放权重检索模型，覆盖多语言文本、视觉文档检索与重排序，提供 8B 和 1B 两种规模。其核心创新在于 3.5 Embed 在保持原有文本嵌入不变的前提下扩展到文档图像，使已有文本索引可直接复用；并通过检索感知剪枝与知识蒸馏压缩模型。在 RTEB、ViDoRe v3 单向量检索及 v3.1 重排序榜单上达到 SOTA，且实验显示加入重排序可提升检索精度并降低 Agent 推理 token 消耗，权重允许商用，对 RAG 与多模态检索工程有直接参考价值。",
+  "tags": [
+    "multimodal-retrieval",
+    "embedding-models",
+    "reranking",
+    "knowledge-distillation",
+    "rag"
+  ],
+  "relevance_score": 0.71,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Yauhen Babakhin, Jiarui Cai, Ronay Ak, Gabriel Moreira, Vinay Raman, Oliver Holworthy, Radek Osmulski, Bo Liu, Even Oldridge",
+    "published": "Thu, 03 Dec 2026 00:00:00 -0500"
+  }
+}

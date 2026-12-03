@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.02538v1",
+  "title": "Language models as blind estimators of real-world health data",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.02538",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-03T08:06:14Z",
+  "analyzed_at": "2026-12-03T08:06:15Z",
+  "organized_at": "2026-12-03T08:08:39Z",
+  "summary": "该研究提出\"盲估计\"基准：让 LLM 在无工具、无数据访问的条件下，对 NHANES、MIMIC-IV、All of Us 三个真实健康数据集中从未公开发表的统计量给出点估计与 90% 区间，共 150 题，覆盖 19 个当前模型配置与 8 个历史模型。结果显示最强模型（Claude Fable 5.2）误差比仅 0.56，49% 的题目误差在 10% 以内，且区间校准良好（89-91% 覆盖率），但推理努力提升带来的收益有限而成本剧增，且多数错误跨厂商系统性共享。该工作把 LLM 评估从\"记忆已发表数字\"转向\"外推未发表事实\"，为健康数据场景下的模型可靠性提供了可量化的新视角。",
+  "tags": [
+    "llm-evaluation",
+    "health-data",
+    "uncertainty-calibration",
+    "benchmark",
+    "quantitative-estimation"
+  ],
+  "relevance_score": 0.6,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Kevin Perez",
+    "published": "Thu, 03 Dec 2026 00:00:00 -0500"
+  }
+}

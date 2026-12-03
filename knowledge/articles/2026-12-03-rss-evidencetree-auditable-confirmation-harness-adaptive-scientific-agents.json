@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.02770v1",
+  "title": "EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.02770",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-03T08:06:14Z",
+  "analyzed_at": "2026-12-03T08:06:15Z",
+  "organized_at": "2026-12-03T08:08:39Z",
+  "summary": "EvidenceTree 是一个面向自适应科学发现 Agent 的可审计确认框架，解决的核心问题是：Agent 在探索中会不断调整假设和实验，导致无法判断某个结论是否真的基于影响其形成的证据。它利用 e-values 与 e-processes 的顺序检验保证，通过带类型的 MCP 工具把凭证和留出结果锁在宿主侧，直到声明被正式注册；确定性编译器将声明、提供者与策略记录降为版本化中间表示并拒绝不兼容计划，账本服务则绑定资源与错误水平并精确重放历史。实验显示，在自适应搜索审计中保留全部结果可将错误支持控制在声明水平以下，而重置 e-value 的消融版本则失效。",
+  "tags": [
+    "auditable-agents",
+    "e-values",
+    "mcp",
+    "scientific-discovery",
+    "sequential-testing"
+  ],
+  "relevance_score": 0.66,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Pierre-Luc Bacon, Vincent Taboga, Jean-Maxime Larouche",
+    "published": "Thu, 03 Dec 2026 00:00:00 -0500"
+  }
+}
