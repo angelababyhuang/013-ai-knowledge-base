@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.04831v1",
+  "title": "LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.04831",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-04T08:04:29Z",
+  "analyzed_at": "2026-12-04T08:04:30Z",
+  "organized_at": "2026-12-04T08:06:52Z",
+  "summary": "LongMemOS 提出一种零 LLM、零学习型嵌入写入路径的确定性长期记忆系统，用单个 Rust 可执行文件实现，写入时不做任何模型推理，而是把对话轮次按 32 KiB UTF-8 边界切分后追加写入加密本地存储，并配以单调序列号、SHA-256 校验和轻量图索引，冲突追踪与多路检索通过 supersedes 链和异步整合与写入解耦。它针对企业级长周期 Agent 在跨会话中保留事实、偏好与策略变更时，现有记忆管线每轮调用 LLM 抽取或重写摘要带来的推理成本、端点耦合和溯源丢失问题。作者在五个公开基准共 10,957 次评测上报告了 LongMemEval-S 95.40%、LoCoMo 92.86% 等结果，并给出冷启动 167 ms、常驻内存约 75 MB 的资源数据，同时开源审计套件与规范，值得关注低成本、可审计 Agent 记忆架构的团队细读。",
+  "tags": [
+    "agent-memory",
+    "long-term-memory",
+    "deterministic-systems",
+    "rust",
+    "enterprise-ai"
+  ],
+  "relevance_score": 0.66,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Yi Wang",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500"
+  }
+}

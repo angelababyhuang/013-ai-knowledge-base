@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.04590v1",
+  "title": "Which Read Supplied That Reply? Auditing Shared and Cached MCP Work",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.04590",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-04T08:04:29Z",
+  "analyzed_at": "2026-12-04T08:04:30Z",
+  "organized_at": "2026-12-04T08:06:52Z",
+  "summary": "这篇论文研究 MCP（Model Context Protocol）工具调用中的审计溯源问题：当助手收到工具返回的报告时，无法区分该结果来自直接读取文件、加入他人已在进行的请求（共享待处理工作），还是复用了旧缓存。作者将“发起工作的请求”“执行工作的调用”“接收结果的请求”三种角色分离，系统评估现有 MCP 应用与追踪工具对这些角色的记录能力，并用独立的工具调用、文件打开、缓存写入和交付记录进行交叉验证。研究发现原生 tracing 在保留必要 span 时可恢复委托关系，但标准缓存标志会把共享待处理工作的调用者与发起者混为一谈；FastMCP 场景下应用提供的生产者引用可穿透缓存路径。该工作为 MCP 生态的可审计性提供了实证基础，对构建可信 Agent 工具链有参考价值。",
+  "tags": [
+    "mcp",
+    "provenance",
+    "audit-tracing",
+    "caching",
+    "agent-tooling"
+  ],
+  "relevance_score": 0.6,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Jie Pan, Weicheng Wang",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500"
+  }
+}

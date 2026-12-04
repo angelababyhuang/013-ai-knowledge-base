@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.04571v1",
+  "title": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.04571",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-04T08:04:29Z",
+  "analyzed_at": "2026-12-04T08:04:30Z",
+  "organized_at": "2026-12-04T08:06:52Z",
+  "summary": "TURF 针对工具调用型 LLM Agent 的\"假成功\"问题：Agent 可能声称任务完成，但数据库更新、shell 命令或网购实际未达用户要求。该方法无需训练，通过同一任务多次工具调用 rollout 融合两类信号——可观测执行结果的离散度与最终回复/执行摘要的语义分歧——来对聚合任务结果的失败风险排序。它提供固定采样与基于贝叶斯停止规则的自适应采样两种策略以适配不同算力预算，在 4 个工具环境、3 个骨干模型、3 个随机种子上共 6,854 条记录上评估，AUROC 较最强基线提升约 5 个百分点，自适应版本在保持精度同时减少约 24% 的 rollout 开销，对构建可靠 Agent 系统有直接参考价值。",
+  "tags": [
+    "uncertainty-quantification",
+    "tool-use-agents",
+    "llm-agents",
+    "failure-detection",
+    "bayesian-stopping"
+  ],
+  "relevance_score": 0.63,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Tianhao Wang, Yuzhe Ou, Feng Chen",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500"
+  }
+}

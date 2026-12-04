@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.04688v1",
+  "title": "Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.04688",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-04T08:04:29Z",
+  "analyzed_at": "2026-12-04T08:04:30Z",
+  "organized_at": "2026-12-04T08:06:52Z",
+  "summary": "Paper2Frame 针对现有 paper-to-code 系统只能为每篇论文生成独立仓库、无法融入研究者共享框架的问题，提出以框架为条件的代码生成方法：先从框架源码构建扩展点与可复用组件地图，再在写代码前判定算法各元素应归属的位置，从而在不改动框架核心代码的前提下完成算法实现。作者同时提出 FrameJudge，分别依据论文与框架撰写评分标准，从运行成功、算法准确性和框架忠实度三个维度评估。在联邦学习三个框架、12 篇论文上，94-100% 的实现可成功运行，最终精度与官方代码差距在 3.1% 以内，对做科研复现与 Agent 代码生成的研究者有参考价值。",
+  "tags": [
+    "paper-to-code",
+    "coding-agents",
+    "framework-integration",
+    "federated-learning",
+    "code-generation-evaluation"
+  ],
+  "relevance_score": 0.65,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Sungmin Kang, Seok-Ju Hahn, Zhengzhong Tu, Kibaek Kim",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500"
+  }
+}

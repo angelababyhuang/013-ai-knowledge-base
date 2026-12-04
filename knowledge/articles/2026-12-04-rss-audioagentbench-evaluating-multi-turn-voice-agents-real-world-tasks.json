@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.04598v1",
+  "title": "AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.04598",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-04T08:04:29Z",
+  "analyzed_at": "2026-12-04T08:04:30Z",
+  "organized_at": "2026-12-04T08:06:52Z",
+  "summary": "AudioAgentBench 是一个针对实时语音智能体的固定轨迹多轮评测基准，包含六个真实任务（如预约、买菜、活动规划）、221 轮预录音频、金标准工具调用与知识库，并提供 TTS 与真人录音两种匹配版本。它解决了现有基准只看最终数据库状态或单轮工具准确率、掩盖级联错误的问题，通过 LLM 裁判结合重对齐与惩罚吸收机制实现可复现的逐轮评估。评测七个实时语音系统后发现：最佳模型平均通过率 80.3%，但前四名置信区间重叠；含动作轮次的工具使用准确率最高仅 61.4%，有状态任务中错误级联放大达 3.15 倍，30 轮任务后半段准确率骤降 40.5 个百分点，揭示了最终成功率所掩盖的动作、状态与纠错瓶颈。",
+  "tags": [
+    "voice-agents",
+    "agent-benchmark",
+    "multi-turn-dialogue",
+    "tool-use",
+    "evaluation"
+  ],
+  "relevance_score": 0.64,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Gardenia Liu, Yi-Hao Peng, Kamryn Ohly, Oliver Johansson, Hileamlak Yitayew, Jaden Zhang, Grace Li",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500"
+  }
+}

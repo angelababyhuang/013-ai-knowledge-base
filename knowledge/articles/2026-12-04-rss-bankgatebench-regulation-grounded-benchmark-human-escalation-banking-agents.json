@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.04538v1",
+  "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.04538",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-04T08:04:29Z",
+  "analyzed_at": "2026-12-04T08:04:30Z",
+  "organized_at": "2026-12-04T08:06:52Z",
+  "summary": "BankGateBench 是面向银行智能体的监管合规基准，核心问题是判断单笔银行操作（如支付、争议、房贷服务）是否必须转人工审核。作者构建了一条将监管与政策条款翻译为可执行规则的流水线，据此生成 558 个合成场景、83 个扰动集，覆盖 65 条美国监管、卡组织与银行政策规则，并加入 39 条不适用的欧盟/英国规则作为干扰项。评测显示最佳模型仅解出 46.6% 的扰动集，且强模型错误类型分化明显：有的漏判需审批操作，有的过度升级。其价值在于把合规评测从整任务打分细化到单动作级、并强调相关场景间的一致性，暴露了现有 LLM 在监管推理上的不稳定。",
+  "tags": [
+    "banking-agents",
+    "compliance-benchmark",
+    "human-escalation",
+    "regulatory-reasoning",
+    "llm-evaluation"
+  ],
+  "relevance_score": 0.61,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Abdalla Mohamed, Ahmed Abdelmoneim, Shahir Daya, Alexandre Boulenger",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500"
+  }
+}

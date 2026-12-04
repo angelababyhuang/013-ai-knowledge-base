@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.04824v1",
+  "title": "Causal Claim-to-Trust Graph: Calibrating Long-Horizon Trust from Claim-Level Failure Provenance",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.04824",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-04T08:04:29Z",
+  "analyzed_at": "2026-12-04T08:04:30Z",
+  "organized_at": "2026-12-04T08:06:52Z",
+  "summary": "该论文关注长时运行 LLM 多智能体系统中监督者对子代理的信任状态如何随历史累积而校准。作者指出，仅凭“推荐被拒”这一结果信号无法区分失败原因（缺上下文、工具故障、路由错误或真实推理弱点），导致监督者过度惩罚已解决的瞬时故障、低估持续性弱点。为此提出 Causal Claim-to-Trust Graph，在 claim 级溯源上附加失败原因、持续性、作用域与解决状态，并构建 200 任务、800 回合的匹配反事实基准 CausalTrustBench。实验显示原因感知的图状态可将信任校准误差从 0.068 降至 0.024，但下游任务成功率提升有限，收益主要体现在监督决策而非准确率。",
+  "tags": [
+    "llm-agents",
+    "trust-calibration",
+    "multi-agent-systems",
+    "provenance",
+    "benchmark"
+  ],
+  "relevance_score": 0.63,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Anand Ramaswamy Jayshree, Ritvij Sharma, Ekansh Agrawal, Shanduojiao Jiang",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500"
+  }
+}
