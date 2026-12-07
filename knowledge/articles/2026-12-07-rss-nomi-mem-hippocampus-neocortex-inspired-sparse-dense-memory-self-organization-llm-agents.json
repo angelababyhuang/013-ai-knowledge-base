@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.06375v1",
+  "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.06375",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-07T08:05:11Z",
+  "analyzed_at": "2026-12-07T08:05:12Z",
+  "organized_at": "2026-12-07T08:08:58Z",
+  "summary": "Nomi-Mem 是一篇面向 LLM Agent 长期记忆的 arXiv 论文，借鉴海马体-新皮层交互机制，提出稀疏-稠密自组织的记忆框架：用 Sparse Attractor 在主题盆地（topic basins）上做联想索引，用 Dense Representation 对候选片段做细粒度记忆巩固，并通过稀疏到稠密的激活与稠密到稀疏的校准形成双向闭环。它针对的问题是长程交互中相关证据时间跨度大、现有方法将联想组织与细粒度检索割裂导致漏召回。在 LongMemEval、2WikiMultiHopQA、MuSiQue 上取得最佳 R@5 与平均 QA 表现，消融验证各模块均有贡献，对做 Agent 记忆系统的研究者有直接参考价值。",
+  "tags": [
+    "agent-memory",
+    "sparse-dense-retrieval",
+    "brain-inspired",
+    "long-term-memory",
+    "associative-retrieval"
+  ],
+  "relevance_score": 0.63,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Ziyi Shi, Chenlu Wang, Junjie Yang, Xusen Guo, Yuyan Li, Yusong Huang, Xinhu Zheng, Hongliang Lu, Hai Yang",
+    "published": "Mon, 07 Dec 2026 00:00:00 -0500"
+  }
+}

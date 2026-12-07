@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.06379v1",
+  "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.06379",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-07T08:05:11Z",
+  "analyzed_at": "2026-12-07T08:05:12Z",
+  "organized_at": "2026-12-07T08:08:58Z",
+  "summary": "该论文提出将智能划分为识别、行为、决策、预测四个层级，作为解释机器学习模型的组合式框架，并指出当前可解释性工具大多停留在识别与浅层事实回忆层面。作者在四种开放权重前沿架构（稀疏MoE、混合线性注意力、循环MoE、块离散扩散）上做了四项受控实验，发现功能迁移在物理预测上强于社会预测、擦除秩4可供性子空间会损害决策、显式决策中介了73.5%-95.0%的预测偏移，且文本顺序打乱后各架构从识别到预测的准确率逐级下降。值得关注的是它把可解释性从静态特征归因推进到决策与反事实预测层面，并给出跨架构的实证证据，对理解LLM内部决策机制有参考价值。",
+  "tags": [
+    "interpretability",
+    "decision-making",
+    "counterfactual-prediction",
+    "mixture-of-experts",
+    "mechanistic-interpretability"
+  ],
+  "relevance_score": 0.65,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Guang Yang, Fengchen Liu",
+    "published": "Mon, 07 Dec 2026 00:00:00 -0500"
+  }
+}

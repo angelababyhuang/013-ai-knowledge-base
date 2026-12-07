@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.06650v1",
+  "title": "Calibrated Closed-Form Direct Knowledge Editing in Language Models",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.06650",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-07T08:05:11Z",
+  "analyzed_at": "2026-12-07T08:05:12Z",
+  "organized_at": "2026-12-07T08:08:58Z",
+  "summary": "BRaiN 提出一种无需额外训练即可对语言模型进行事实知识编辑的闭式方法：对每层 MLP 输出投影做一次最小二乘求解，并用单个残差流向量上的短梯度搜索定位主体键的目标变化，同时通过校准权重惩罚保留文本与被保留键上的输出偏移，从而在写入新事实时保护既有行为。编辑结果以低秩适配器形式存在，可旁挂或合并进基座模型，还支持擦除事实及把微调模型的知识迁移回基座。论文在五种架构家族上实现并评测，Qwen3-0.6B 上六个虚构事实全部写入成功、留出复述达 71%，Qwen3-4B 同样全部保持，对关注模型知识更新与可控编辑的研究者和工程团队有参考价值。",
+  "tags": [
+    "knowledge-editing",
+    "model-editing",
+    "low-rank-adapter",
+    "closed-form",
+    "llm"
+  ],
+  "relevance_score": 0.63,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Martin Schr\\\"oder",
+    "published": "Mon, 07 Dec 2026 00:00:00 -0500"
+  }
+}

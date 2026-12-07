@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.06387v1",
+  "title": "Unlabeled Prompt Optimization Through Multi-Agent Clustering of Execution Trajectories",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.06387",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-07T08:05:11Z",
+  "analyzed_at": "2026-12-07T08:05:12Z",
+  "organized_at": "2026-12-07T08:08:58Z",
+  "summary": "该论文提出无标签提示优化（UPO），一种无需样本级人工标注的元提示方法：先让执行模型在任务上产生执行轨迹，再对轨迹做多智能体聚类，把相似样本归为\"模式\"，由评审者只对模式而非单条样本给出反馈，从而迭代优化提示或智能体技能。它解决的是人工逐条标注难以扩展、长复杂输入下监督成本过高的问题，在分类、生成、智能体工具调用六项基准上以最多少 195 倍的评审单元达到与 SOTA 基线相当的性能。值得关注的是它把\"评审粒度\"从样本上移到模式，为低成本、可规模化的智能体对齐提供了新思路。",
+  "tags": [
+    "prompt-optimization",
+    "meta-prompting",
+    "multi-agent",
+    "clustering",
+    "agent-alignment"
+  ],
+  "relevance_score": 0.64,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Sean Paul Bergeron, Evgeny Livshits, Konstantin Berlin",
+    "published": "Mon, 07 Dec 2026 00:00:00 -0500"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.06494v1",
+  "title": "Acquiring Formal Temporal-Abstraction and Therapy-Planning Knowledge from Free-Text Clinical Guidelines Using Large Language Models",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.06494",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-07T08:05:11Z",
+  "analyzed_at": "2026-12-07T08:05:12Z",
+  "organized_at": "2026-12-07T08:08:58Z",
+  "summary": "该论文研究如何用大语言模型把自由文本临床指南转换为机器可理解的形式化知识，包括时间抽象知识（TAK）和 Asbru 过程性治疗计划。作者比较了直接抽取、独立本体类型抽取和顺序本体类型抽取三种请求组织方式，并测试了预标注、示例、领域检索、概念发现、语义合并和受控结构修复等增强手段。在房颤和子痫前期两份指南上，顺序流水线将完整性从 82.3% 提升到 94.7%（GPT-5.4 mini），Asbru 计划结构有效率从 12/54 提升到 46/54。该工作值得关注之处在于它把 LLM 生成与确定性软件构建、验证分离，并分别评估知识覆盖、结构正确性和临床正确性，为高风险医疗决策支持中的 LLM 知识获取提供了可审查的工程范式。",
+  "tags": [
+    "clinical-guidelines",
+    "knowledge-acquisition",
+    "temporal-abstraction",
+    "llm-extraction",
+    "decision-support"
+  ],
+  "relevance_score": 0.6,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Nevo Levi, Yuval Shahar",
+    "published": "Mon, 07 Dec 2026 00:00:00 -0500"
+  }
+}

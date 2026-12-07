@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.06385v1",
+  "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.06385",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-07T08:05:11Z",
+  "analyzed_at": "2026-12-07T08:05:12Z",
+  "organized_at": "2026-12-07T08:08:58Z",
+  "summary": "该论文提出 HARNESS-SHIFT 方法，用于在分布偏移下修正 LLM Agent 的决策规则（即 harness 脚手架层），解决同一回归测试通过但决策不同的隐患。方法通过主动选择可容许编辑产生分歧的输入作为诊断查询，并保留原策略共识作为回退，理论上界定了可识别性与精度变化。在 24 个模拟 episode 中 19 个可唯一识别目标，符号决策树用 54 个标签全部恢复，本地语言模型用 59 个标签成功 13 个；离线报销回放中 6 个定向标签修正 10 个假阴性且保留全部 9576 条国内预测。该工作将主动学习与 Agent 自我改进结合，对构建可靠自演化 Agent 有参考价值。",
+  "tags": [
+    "agent-harness",
+    "self-evolving-agents",
+    "distribution-shift",
+    "active-learning",
+    "decision-rules"
+  ],
+  "relevance_score": 0.65,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Muralidhar Kurni, Ramesh Krishnamaneni",
+    "published": "Mon, 07 Dec 2026 00:00:00 -0500"
+  }
+}

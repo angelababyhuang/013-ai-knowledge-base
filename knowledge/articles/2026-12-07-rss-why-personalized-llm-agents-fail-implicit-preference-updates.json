@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.06323v1",
+  "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.06323",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-07T08:05:11Z",
+  "analyzed_at": "2026-12-07T08:05:12Z",
+  "organized_at": "2026-12-07T08:08:58Z",
+  "summary": "该论文提出一个诊断框架，把「从生活事件中推断隐含偏好变更」与常规记忆检索严格区分开，并在 27,720 条样本上评测九个模型。结果显示模型对显式声明的偏好修订几乎全对，但对事件隐含的修订识别率仅 2.2%–13.3%，远低于随机水平，而人类标注者达 93.3%，说明这不是长上下文检索问题，也不是增加测试时计算能解决的瓶颈。作者进一步发现，交互框架（把对话框定为普通聊天而非评测）能提升 52 个百分点，但会诱发模型不当覆盖显式偏好的镜像缺陷，指出偏好更新本质上是用户-智能体耦合系统的动态属性。",
+  "tags": [
+    "personalized-agents",
+    "preference-updates",
+    "llm-evaluation",
+    "implicit-inference",
+    "user-modeling"
+  ],
+  "relevance_score": 0.67,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Zarreen Reza",
+    "published": "Mon, 07 Dec 2026 00:00:00 -0500"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.06327v1",
+  "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.06327",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-07T08:05:11Z",
+  "analyzed_at": "2026-12-07T08:05:12Z",
+  "organized_at": "2026-12-07T08:08:58Z",
+  "summary": "该论文在经典影响图问题 Oil Wildcatter 上系统评测了来自四家厂商的七个大模型能否自主完成决策分析。核心发现是：模型在上下文中做单步计算尚可靠（需修复结构化输出缺陷，即推理字段须先于数值答案），但跨步骤整合会因多种机制失败；而让模型写代码来委托计算，完全正确的比例从 39% 升至 82%，最强四个模型仅凭自然语言规格即可 20/20 写出通过 29 项真值测试的求解器。剩余错误集中在规格层面（如把沉没成本当作决策相关、误用阳性预测值代替敏感度），据此提出“模型决定算什么、代码负责算、检查负责验”的设计原则。",
+  "tags": [
+    "decision-analysis",
+    "llm-reasoning",
+    "code-generation",
+    "influence-diagram",
+    "evaluation-benchmark"
+  ],
+  "relevance_score": 0.61,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Rakshitha Ireddi, Yashwanth Devavarapu, Ross D. Shachter",
+    "published": "Mon, 07 Dec 2026 00:00:00 -0500"
+  }
+}

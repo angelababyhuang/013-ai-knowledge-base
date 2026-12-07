@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.06384v1",
+  "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.06384",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-07T08:05:11Z",
+  "analyzed_at": "2026-12-07T08:05:12Z",
+  "organized_at": "2026-12-07T08:08:58Z",
+  "summary": "该论文针对 LLM-as-judge 在在线场景下错误率难以控制的问题，提出 JASCO 闭环框架：将在线置信度校准、共享错误预算下的自适应级联（JEV cascades）与选择性人工反馈结合，无需部署前校准数据即可实现错误率控制。理论上给出整体级联的条件渐近误差界，在 PPE、RM-Bench、RewardBench 2 上以 83.5%–94.2% 覆盖率将错误率压到 5% 目标以下。对需要在线评估/奖励建模可靠性的团队有直接参考价值。",
+  "tags": [
+    "llm-as-judge",
+    "error-control",
+    "cascades",
+    "online-calibration",
+    "reward-modeling"
+  ],
+  "relevance_score": 0.65,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Yiquan Liu, Sheng Chang, Webo Gao, Zirui Hu, Zheng Zhang",
+    "published": "Mon, 07 Dec 2026 00:00:00 -0500"
+  }
+}

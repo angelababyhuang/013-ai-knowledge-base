@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.06351v1",
+  "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.06351",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-07T08:05:11Z",
+  "analyzed_at": "2026-12-07T08:05:12Z",
+  "organized_at": "2026-12-07T08:08:58Z",
+  "summary": "TRACE 针对开放文本协变量下的平均处理效应（ATE）估计问题，提出 TRACE-Bench 基准，用社会叙事文本评估源域与目标域在协变量和后验机制双重偏移下的因果估计。实验发现通用 LLM Agent（直接估计或规划式）表现不可靠，而结构化统计估计器仍有竞争力；为此作者提出偏移自适应框架 TRACE，含学习自然语言上下文的 TRACE-AGENT 与无 LLM 的因子增强神经网络 TRACE-NN，并证明其双重稳健性。该工作值得关注，因为它把 LLM 文本理解与因果推断的统计严谨性结合，并给出可验证的理论保证。",
+  "tags": [
+    "causal-inference",
+    "llm-agents",
+    "benchmark",
+    "distribution-shift",
+    "doubly-robust"
+  ],
+  "relevance_score": 0.67,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Jianqing Fan, Ruirong Feng, Qishuo Yin",
+    "published": "Mon, 07 Dec 2026 00:00:00 -0500"
+  }
+}

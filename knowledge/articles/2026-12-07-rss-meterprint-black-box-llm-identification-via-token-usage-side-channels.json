@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.06667v1",
+  "title": "MeterPrint: Black-Box LLM Identification via Token-Usage Side Channels",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.06667",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-07T08:05:11Z",
+  "analyzed_at": "2026-12-07T08:05:12Z",
+  "organized_at": "2026-12-07T08:08:58Z",
+  "summary": "MeterPrint 提出一种黑盒识别 LLM 具体版本的方法，用于应对转售商或路由层暗中替换模型的问题。它不依赖随机生成的回复文本，而是利用 prompt 侧 token 计数这一稳定且与供应商计费挂钩的侧信道，通过固定中英文段落的 token 数构造语言指纹，再结合推理深度等五类辅助特征做分类。在 56 个真实商业端点上达到 98.2% 的精确版本识别率，且错误均落在同一模型家族内，为 API 供应链审计提供了低成本、高准确率的实用手段。",
+  "tags": [
+    "llm-identification",
+    "token-side-channel",
+    "model-fingerprinting",
+    "api-security",
+    "tokenizer-analysis"
+  ],
+  "relevance_score": 0.63,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Jiankai Jin, Xiangzheng Zhang, Zhao Liu, Wenzhuo Xu, Dongdong Yang, Deyue Zhang, Quanchen Zou",
+    "published": "Mon, 07 Dec 2026 00:00:00 -0500"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.06564v1",
+  "title": "Bayesian Models for Clinical Decisions over Multi-Modal Data in Oncology",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.06564",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-07T08:05:11Z",
+  "analyzed_at": "2026-12-07T08:05:12Z",
+  "organized_at": "2026-12-07T08:08:58Z",
+  "summary": "该论文提出 BRYCE——一个通过模态专属基础模型整合多模态临床数据的小型贝叶斯网络，并在肿瘤学两个高成本决策场景（ccRCC 术后辅助帕博利珠单抗、GBM 放化疗方案）中与 MedGemma 进行 agentic 对比。核心发现是：MedGemma 虽能较好预测临床结局，但系统性高估风险（ccRCC 治疗率 78% vs 30%，GBM 短程方案 99% vs 26%），且在决定是否付费获取虚拟 RNA/测序 RNA 时每患者多花约 19.6k/2.1k 美元。值得关注的是它揭示了通用医疗 LLM 在'该不该治、值不值得买数据'这类决策层能力上的结构性缺陷，为医疗 Agent 的评估提供了成本敏感的新范式。",
+  "tags": [
+    "clinical-decision-support",
+    "bayesian-networks",
+    "medical-llm",
+    "multimodal-fusion",
+    "agentic-evaluation"
+  ],
+  "relevance_score": 0.6,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Marija Pizurica, Max Van Puyvelde, Ibrahim Gulluk, Olivier Gevaert",
+    "published": "Mon, 07 Dec 2026 00:00:00 -0500"
+  }
+}
