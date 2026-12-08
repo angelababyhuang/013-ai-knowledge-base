@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.06546v1",
+  "title": "Enhancing Reasoning Reliability in LLMs with Tandem Training: Chess as a Model System",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.06546",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-08T08:04:36Z",
+  "analyzed_at": "2026-12-08T08:04:37Z",
+  "organized_at": "2026-12-08T08:07:34Z",
+  "summary": "该论文研究如何提升大模型推理过程与最终答案的一致性（推理可靠性），以国际象棋为实验平台。作者在标准 RLVR 基础上引入 tandem training：让模型与一个冻结的、RL 前的较弱自身副本共同生成 rollout。结果显示推理陈述事实性提升 7.25 个百分点，正确着法记号的负对数似然降低 40.8%，棋力准确率不降，且与弱伙伴配对时准确率比 RLVR 基线高 2.72 个百分点。其价值在于给出一种无需外部标注、仅靠自身弱副本即可改善推理可信度的后训练方案，对需要可解释推理的 Agent 场景有借鉴意义。",
+  "tags": [
+    "reasoning-reliability",
+    "rlvr",
+    "tandem-training",
+    "post-training",
+    "chain-of-thought"
+  ],
+  "relevance_score": 0.61,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Zhixiao Fu, Difan Jiao, Ashton Anderson",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500"
+  }
+}
