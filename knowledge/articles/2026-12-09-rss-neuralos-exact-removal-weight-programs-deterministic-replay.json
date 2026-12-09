@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.11933v1",
+  "title": "NeuralOS: Exact Removal of Weight Programs by Deterministic Replay",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.11933",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-09T08:05:43Z",
+  "analyzed_at": "2026-12-09T08:05:44Z",
+  "organized_at": "2026-12-09T08:08:27Z",
+  "summary": "NeuralOS 把训练好的网络视为承载“权重程序”的运行时机器，解决多个权重程序依次安装后如何精确卸载早期程序的问题：后续更新基于被改过的权重计算，直接减去旧更新会留下“陈旧后继”。作者提出确定性前缀重放，恢复未受影响前缀并重新提交所有存活请求，并证明结果与全新安装完全一致（权重、所有权映射、准入决策），在 ViT 与 ResNet 上验证。该工作为模型编辑的可审计、可撤销性提供了形式化保证，对权重空间编程与模型生命周期管理有参考价值。",
+  "tags": [
+    "weight-space-programming",
+    "model-editing",
+    "deterministic-replay",
+    "unlearning",
+    "model-lifecycle"
+  ],
+  "relevance_score": 0.6,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Adeyinka P. Adedigba, Daison Darlan, Zikun Guo, Rammohan Mallipeddi",
+    "published": "Wed, 09 Dec 2026 00:00:00 -0500"
+  }
+}

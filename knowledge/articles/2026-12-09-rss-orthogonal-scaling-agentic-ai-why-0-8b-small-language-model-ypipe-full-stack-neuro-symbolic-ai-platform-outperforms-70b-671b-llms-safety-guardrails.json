@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.11826v1",
+  "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.11826",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-09T08:05:43Z",
+  "analyzed_at": "2026-12-09T08:05:44Z",
+  "organized_at": "2026-12-09T08:08:27Z",
+  "summary": "该预印本用 BFCL V4 的 11 个测试套件（3829 例）检验一个常见假设：扩大参数量或测试时算力就能带来确定性的 AI 安全。作者发现参数规模与前置条件安全是正交的：Llama-3 从 1B 扩到 70B，Python AST 准确率从 75% 升到 96.2%，但 Live Irrelevance 弃答率反而从 67.3% 降到 40.38%。他们提出五标准分类法区分外挂式方案与全栈神经符号 AI，并在 0.8B CPU 小模型上运行 YPipe，在安全护栏指标上超过 70B-671B 模型。值得关注的是，它给出了一条与“规模至上”相反、可本地部署且可解释的 agent 安全路线，但数据来自厂商自测，需谨慎看待。",
+  "tags": [
+    "neuro-symbolic-ai",
+    "agent-safety",
+    "small-language-models",
+    "function-calling",
+    "abstention"
+  ],
+  "relevance_score": 0.6,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Tim Frey, Christian Schmitt",
+    "published": "Wed, 09 Dec 2026 00:00:00 -0500"
+  }
+}

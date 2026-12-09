@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.12003v1",
+  "title": "Laminar: Querying Biology at Any Scale with Tissue Embedding Fields",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.12003",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-09T08:05:43Z",
+  "analyzed_at": "2026-12-09T08:05:44Z",
+  "organized_at": "2026-12-09T08:08:27Z",
+  "summary": "Laminar 提出 tissue embedding fields：在每条转录本上编码一个单位向量，任意大小或形状的区域只需对该区域内向量求和归一化即可表示，从而把空间分析单元的选择推迟到查询时，避免现有基础模型先池化再学习、把表示绑定到固定尺度的问题。为支撑十亿级转录本，作者设计局部到全局编码器，交互代价随转录本数线性增长，并用多尺度联合嵌入预测与相对丰度预测做自监督预训练，在 632 张公开 iST 切片、222 亿转录本上训练。冻结编码器在七个跨尺度迁移任务上平均排名第一，是唯一全部进入前三的方法，对空间组学基础模型与生物医学 AI 有参考价值。",
+  "tags": [
+    "spatial-transcriptomics",
+    "foundation-model",
+    "self-supervised-learning",
+    "multi-scale-encoder",
+    "computational-biology"
+  ],
+  "relevance_score": 0.65,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Elyas Heidari, Mohammad Tinati, Darui Jin, Vahid Balazadeh-Meresht, Domenico Calafato, Oliver Stegle, Moritz Gerstung",
+    "published": "Wed, 09 Dec 2026 00:00:00 -0500"
+  }
+}

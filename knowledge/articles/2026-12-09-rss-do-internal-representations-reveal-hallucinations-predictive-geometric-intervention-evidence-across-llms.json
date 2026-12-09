@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.11983v1",
+  "title": "Do Internal Representations Reveal Hallucinations? Predictive, Geometric, and Intervention Evidence Across LLMs",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.11983",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-09T08:05:43Z",
+  "analyzed_at": "2026-12-09T08:05:44Z",
+  "organized_at": "2026-12-09T08:08:27Z",
+  "summary": "该论文系统检验 LLM 内部激活是否已编码与事实性相关的信号，从而无需检索、多次采样或外部验证即可检测幻觉。作者以 LLaMA-2-7B 为主干，从预测性探针、神经元消融干预、表征几何三个角度开展实证研究：末层特征的轻量 MLP 探针在 2317 条 QA 语料上达到 AUROC 0.846，迁移到 TruthfulQA 原生标签仍有 0.773；消融实验显示早期与末层敏感度更高；末层嵌入存在弱到中等方向性结构（AUROC 0.624）。价值在于给出同模型跨视角的收敛证据，并提示轻量内部探针可作为低延迟幻觉检测的可行路径，但作者也承认标签与数据差异限制了机理解释。",
+  "tags": [
+    "hallucination-detection",
+    "internal-representations",
+    "probing",
+    "mechanistic-interpretability",
+    "llm-reliability"
+  ],
+  "relevance_score": 0.63,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Hansika Aredla, Shoaib Sadiq Salehmohamed, Jinal Prashant Thakkar, Shaik Mohammed Omar, Naveen Bera, Pulijala Sai Nikhila, Kondaguduru Abhiram, Shaik Gayaz Ali, Shalmali Ayachit",
+    "published": "Wed, 09 Dec 2026 00:00:00 -0500"
+  }
+}

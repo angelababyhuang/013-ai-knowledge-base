@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.11970v1",
+  "title": "One Touch, Two Futures: Counterfactual Evaluation and Calibration for Contact World Models",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.11970",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-09T08:05:43Z",
+  "analyzed_at": "2026-12-09T08:05:44Z",
+  "organized_at": "2026-12-09T08:08:27Z",
+  "summary": "这篇论文针对接触世界模型（contact world model）提出反事实评估方法 SWAP：用同一次观测到的接触，对同一目标动作做两次重放，通过共享或重绘局部摩擦场来隔离局部证据，并用配对分数衡量更新误差相对 oracle 的大小。作者用 Lean 验证总体目标，并在 ManiSkill 上测试，发现状态与冻结 V-JEPA 2.1 读数虽能检测局部证据却高估其幅度，因子化模型仍过冲，配对损失无明显改善；拟合观测似然与按几何门控更新可减小更新幅度并提升匹配分数。价值在于揭示接触世界模型需分别检验更新校准与持久信念，对机器人操作与具身智能建模有方法论意义。",
+  "tags": [
+    "world-models",
+    "contact-modeling",
+    "counterfactual-evaluation",
+    "robot-manipulation",
+    "calibration"
+  ],
+  "relevance_score": 0.61,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Biswa Sengupta, Jinhua Wang",
+    "published": "Wed, 09 Dec 2026 00:00:00 -0500"
+  }
+}

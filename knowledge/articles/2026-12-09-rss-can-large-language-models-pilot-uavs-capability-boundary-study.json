@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.11870v1",
+  "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.11870",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-09T08:05:43Z",
+  "analyzed_at": "2026-12-09T08:05:44Z",
+  "organized_at": "2026-12-09T08:08:27Z",
+  "summary": "该论文提出 AeroLab 基准，系统评估通用大语言模型能否作为无人机（UAV）控制器执行长时程、部分可观测任务，覆盖桥梁巡检、电力线巡检、室内导航与灾害响应四类场景。在统一的 130 次运行协议下，传统持久地图规划器取得 70.6% 加权进度并完成半数任务，而语言模型飞行员进度不足 10%、严格完成数为 0/17，且前沿模型因单次生成需 5-13 秒、仅够 2-3 秒仿真飞行而出现吞吐瓶颈。核心贡献在于把能力边界精确定位在'净空关键的适应性绕行导航'而非底层稳定控制，并主张将 LLM 放在快速控制器之上的慢速语义层，对具身智能与 Agent 架构设计有直接参考价值。",
+  "tags": [
+    "llm-agents",
+    "uav-control",
+    "embodied-ai",
+    "benchmark",
+    "long-horizon-planning"
+  ],
+  "relevance_score": 0.66,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Amara Dinesh Kumar, Naga Sai Priyanka Mallavolu, Amara Pavan Kumar",
+    "published": "Wed, 09 Dec 2026 00:00:00 -0500"
+  }
+}

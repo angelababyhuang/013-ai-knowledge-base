@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.11771v1",
+  "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.11771",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-09T08:05:43Z",
+  "analyzed_at": "2026-12-09T08:05:44Z",
+  "organized_at": "2026-12-09T08:08:27Z",
+  "summary": "CLAD 将 LLM Agent 引入硬件形式化验证：当 IC3 算法在某一帧卡住时，先由 IC3 定位证明缺口，再由 LLM 从 RTL 代码推断设计语义，把缺口分解为辅助性质，引导 IC3 继续搜索。实验在 rIC3 五小时内无法证明的两个 RISC-V 处理器共 66 条性质上全部成功，并借助跨性质证明复用，使 PicoRV32 的 37 条性质平均每条仅需数分钟。该工作展示了 LLM 作为符号推理的语义分解器而非替代求解器，对 EDA 与神经符号结合方向有参考价值。",
+  "tags": [
+    "llm-agent",
+    "hardware-verification",
+    "formal-methods",
+    "ic3",
+    "risc-v"
+  ],
+  "relevance_score": 0.65,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Hongtai Zhu, Runxuan Fang, Yechuan Xia, Jianshuo Xu, Jianwen Li, Geguang Pu",
+    "published": "Wed, 09 Dec 2026 00:00:00 -0500"
+  }
+}

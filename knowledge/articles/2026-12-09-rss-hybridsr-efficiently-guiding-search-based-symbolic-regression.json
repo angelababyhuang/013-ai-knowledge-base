@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.12051v1",
+  "title": "HybridSR: Efficiently Guiding Search-based Symbolic Regression",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.12051",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-09T08:05:43Z",
+  "analyzed_at": "2026-12-09T08:05:44Z",
+  "organized_at": "2026-12-09T08:08:27Z",
+  "summary": "HybridSR 将符号回归中的候选方程搜索与搜索编排解耦：底层集成六种互补搜索策略（含本文新增两种），通过共享方程档案库协同；上层可用静态组合、流水线或 LLM 自适应编排器动态决定运行哪种策略、运行多久、从哪些候选方程出发。它针对现有 LLM 直接生成方程成本高且易复述记忆公式、而传统静态组合难以先验选优的问题，在 SRBench 与 LLM-SRBench 上比最强单一策略恢复率最高提升 18.6 个百分点，分别恢复 91.3% 和 73.6% 任务，每任务仅 0.05-0.08 美元。",
+  "tags": [
+    "symbolic-regression",
+    "llm-orchestration",
+    "search-strategy",
+    "scientific-discovery",
+    "benchmark"
+  ],
+  "relevance_score": 0.66,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Henrik Voigt, Maurice Wenig, Michael Habeck, Joachim Giesen",
+    "published": "Wed, 09 Dec 2026 00:00:00 -0500"
+  }
+}

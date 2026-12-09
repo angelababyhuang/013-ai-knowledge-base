@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.11961v1",
+  "title": "Debugging Tools for Reward Misalignment",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.11961",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-09T08:05:43Z",
+  "analyzed_at": "2026-12-09T08:05:44Z",
+  "organized_at": "2026-12-09T08:08:27Z",
+  "summary": "该论文针对强化学习中奖励函数难以写对、易导致智能体行为偏离设计者意图的问题，提出基于不一致性（discordance）的奖励调试工具：输入候选奖励函数与环境源码，输出可能的奖励错配假设，形式为“候选函数给某选项更高回报，但设计者可能更偏好另一选项”的对比。作者基于智能体编码工具实现两种调试器，在6个流行RL环境中发现已知与新型奖励错配，并在ExploitGym中发现可能已被OpenAI智能体在真实场景利用的漏洞；人类研究显示其假设比两个基线更被认可。值得关注的是它把LLM编码智能体用于对齐工具，支持人工目标设计而非全自动替代。",
+  "tags": [
+    "reward-misalignment",
+    "reinforcement-learning",
+    "reward-design",
+    "agentic-coding",
+    "alignment-tools"
+  ],
+  "relevance_score": 0.64,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Stephane Hatgis-Kessell, Serena Booth, W. Bradley Knox, Emma Brunskill",
+    "published": "Wed, 09 Dec 2026 00:00:00 -0500"
+  }
+}

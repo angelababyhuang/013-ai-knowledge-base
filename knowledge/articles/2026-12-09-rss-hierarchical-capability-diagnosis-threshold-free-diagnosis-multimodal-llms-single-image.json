@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.12011v1",
+  "title": "Hierarchical Capability Diagnosis: Threshold-Free Diagnosis of Multimodal LLMs from a Single Image",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.12011",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-09T08:05:43Z",
+  "analyzed_at": "2026-12-09T08:05:44Z",
+  "organized_at": "2026-12-09T08:08:27Z",
+  "summary": "该论文提出分层能力诊断（HCD），用于在无标注数据、仅给定一张图片和目标多模态大模型（MLLM）的条件下，诊断模型在视觉问答上的能力边界：哪些问题能稳定答对、哪些时对时错、哪些完全不会。作者将问题形式化为“能力-奖励发现”，区别于固定阈值下的失败发现，并设计奖励积分 Vendi 分数（RIVS）衡量各奖励区间内所发现问题能力的多样性；HCD 通过构建能力树（如计数、读小字等技能）并按目标模型奖励决定探索方向来最大化 RIVS。在 10 个数据集和 Qwen-3.5-4B、InternVL3-1B/2B 上，同等 token 预算下优于提示优化、嵌入和扁平能力结构基线，避免生成问题的能力模式坍缩。",
+  "tags": [
+    "multimodal-llm",
+    "model-diagnosis",
+    "vqa",
+    "capability-discovery",
+    "evaluation"
+  ],
+  "relevance_score": 0.62,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Bhrij Patel, Soumya Suvra Ghosal, Ramasuri Narayanam, Ananya Sai, Soumyabrata Pal",
+    "published": "Wed, 09 Dec 2026 00:00:00 -0500"
+  }
+}
