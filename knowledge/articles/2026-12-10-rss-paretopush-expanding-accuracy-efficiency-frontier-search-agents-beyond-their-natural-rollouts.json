@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.14034v1",
+  "title": "ParetoPush: Expanding the Accuracy-Efficiency Frontier of Search Agents Beyond Their Natural Rollouts",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.14034",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-10T08:06:02Z",
+  "analyzed_at": "2026-12-10T08:06:03Z",
+  "organized_at": "2026-12-10T08:08:59Z",
+  "summary": "该论文研究搜索智能体在答案准确率与工具调用成本之间的权衡，发现沿单条推理路径，对金标准答案的置信度往往在中间某步达到峰值后下降，因此策略的真实帕累托前沿位于路径内部而非采样终点。作者提出 ParetoPush，用金答案置信度构造可靠性-效率奖励，只惩罚最可靠停止点之后的调用，并通过 token 级联合梯度更新将早期停止蒸馏进策略，同时用 GRPO 强化最佳自然 rollout。在四个多跳 QA 基准上，它同时提升准确率并大幅减少工具调用，帕累托超体积全面领先，对做搜索/工具调用智能体成本优化的研究者有直接参考价值。",
+  "tags": [
+    "search-agents",
+    "pareto-optimization",
+    "grpo",
+    "tool-call-efficiency",
+    "multi-hop-qa"
+  ],
+  "relevance_score": 0.65,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Ruiying Peng, Jun Li, Baoquan Fan, Yutao Xie, Wenqian Cui",
+    "published": "Thu, 10 Dec 2026 00:00:00 -0500"
+  }
+}

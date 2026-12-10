@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.14237v1",
+  "title": "Rolling KV Caches for Efficient Streaming Inference of Time-Series Foundation Models",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.14237",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-10T08:06:02Z",
+  "analyzed_at": "2026-12-10T08:06:03Z",
+  "organized_at": "2026-12-10T08:08:59Z",
+  "summary": "该论文针对时间序列基础模型（如 TimesFM-3.0）的流式推理开销问题，提出滚动 KV 缓存：将跨窗口复用视为有界陈旧性，用环形缓冲区保存逐层 KV 状态，每次滑动只编码新 patch 并淘汰最旧槽位，每 R 次请求做一次全量刷新以重置误差。作者分析了存活 patch 上下文变化与新 patch 读取陈旧 KV 两类误差来源，并给出条件有限复用界，把缓存误差预算映射为复用年龄。实验显示精度与全量重算相当而延迟降低 5.2–6.6 倍，固定延迟预算下扩大历史窗口可降误差 17%，为流式时序推理提供了可校准的缓存策略。",
+  "tags": [
+    "kv-cache",
+    "time-series-foundation-models",
+    "streaming-inference",
+    "efficient-inference",
+    "cache-reuse"
+  ],
+  "relevance_score": 0.63,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Xiaojian Zhang, Shaoxu Song, Jianmin Wang",
+    "published": "Thu, 10 Dec 2026 00:00:00 -0500"
+  }
+}

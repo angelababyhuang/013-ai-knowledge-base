@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.13965v1",
+  "title": "Aldebaran: Algorithm-system Co-design via Micro-cluster Balancing and Adaptive Query Searching for Retrieval-Augmented Generation",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.13965",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-10T08:06:02Z",
+  "analyzed_at": "2026-12-10T08:06:03Z",
+  "organized_at": "2026-12-10T08:08:59Z",
+  "summary": "Aldebaran 是面向 RAG 分布式向量检索的算法-系统协同设计框架，针对分片负载不均衡和固定搜索参数浪费算力两大瓶颈，提出微簇均衡（将语义分组与物理分片解耦以消除同步屏障上的 GPU 空转）和基于轻量 ML 模型的逐查询自适应 nprobe 选择。在多种数据存储配置和 LLM 架构下，端到端检索延迟较最强分布式基线降低最多 1.61 倍、较单体系统降低 8 倍以上，困难查询召回率从 77.5% 提升至 91%。对构建大规模 RAG 基础设施的工程师有直接参考价值。",
+  "tags": [
+    "rag",
+    "vector-search",
+    "distributed-systems",
+    "load-balancing",
+    "query-optimization"
+  ],
+  "relevance_score": 0.64,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Sanjali Yadav, Udit Gupta, Tom Goldstein, Bahar Asgari",
+    "published": "Thu, 10 Dec 2026 00:00:00 -0500"
+  }
+}

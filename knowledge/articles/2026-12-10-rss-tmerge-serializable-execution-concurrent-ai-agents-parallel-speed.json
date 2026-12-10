@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.14219v1",
+  "title": "TMerge: Serializable Execution for Concurrent AI Agents at Parallel Speed",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.14219",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-10T08:06:02Z",
+  "analyzed_at": "2026-12-10T08:06:03Z",
+  "organized_at": "2026-12-10T08:08:59Z",
+  "summary": "TMerge 针对多 AI Agent 与人类在同一工作区并发执行时的一致性与资源争用问题，提出将每个 Agent 任务 fork 到独立虚拟化环境，再通过“验证式重放”合并结果：在最新提交的工作区上重新执行廉价的工具调用，复用输入未变的昂贵模型调用，仅对输入变化处重新调用模型。在 OSWorld、WorkBench、AppWorld、TerminalBench、WebArena 的 40 个任务组上，比串行执行平均快 32%，比现有方案最高快 61%，且正确性不降。这是 Agent 并发执行与工作区合并方向少见的系统级工作，对构建多 Agent 协作基础设施有直接参考价值。",
+  "tags": [
+    "multi-agent",
+    "concurrency",
+    "workspace-merging",
+    "agent-infrastructure",
+    "deterministic-replay"
+  ],
+  "relevance_score": 0.66,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Yiying Zhang, Yutong Huang",
+    "published": "Thu, 10 Dec 2026 00:00:00 -0500"
+  }
+}

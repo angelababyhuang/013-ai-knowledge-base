@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.14069v1",
+  "title": "Locking and Unlocking Modules: Contextual Inference From Motor Learning for Adaptive Agents",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.14069",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-10T08:06:02Z",
+  "analyzed_at": "2026-12-10T08:06:03Z",
+  "organized_at": "2026-12-10T08:08:59Z",
+  "summary": "这篇论文提出因子化上下文推断（FCI），让感知、动力学、控制等模块各自维护粘性 CRP 上下文记忆，并用联合后验判断哪些模块发生了变化，从而只解锁被改动的模块、保护原本准确的模块，避免共享误差下错误覆盖。作者从理论上刻画了共享通道何时能分离模块变化，并在 LIBERO-spatial 闭环实验和冻结 VLA 策略上验证：去掉记忆、因子化、锁定、门控或跟踪器都会使手部偏差上升，FCI-F 相对独立学习器降低 0.18 cm 偏差，且在分布外成功率领先学习式适应模块 0.17–0.44。值得关注的是它把运动学习中的误差归因与模块锁定机制引入 Agent 在线适应，为持续学习中的灾难性覆盖问题提供了可验证的工程方案。",
+  "tags": [
+    "modular-adaptation",
+    "contextual-inference",
+    "continual-learning",
+    "vision-language-action",
+    "online-adaptation"
+  ],
+  "relevance_score": 0.62,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Tianyu Wang, Xi Vincent Wang, Lihui Wang",
+    "published": "Thu, 10 Dec 2026 00:00:00 -0500"
+  }
+}

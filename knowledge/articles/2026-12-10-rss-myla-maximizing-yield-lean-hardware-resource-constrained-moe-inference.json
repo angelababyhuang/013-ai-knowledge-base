@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.13878v1",
+  "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.13878",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-10T08:06:02Z",
+  "analyzed_at": "2026-12-10T08:06:03Z",
+  "organized_at": "2026-12-10T08:08:59Z",
+  "summary": "Myla 是一个面向资源受限 CPU-GPU 系统的 MoE 推理运行时，核心思路是把 CPU 从被动的 offload 设备升级为一等计算引擎，依据各平台的显存、CPU 吞吐、算术能力和 PCIe 带宽做自适应调度。它通过专家粒度的 GPU 驻留、复用感知的 prefill（决定专家在 CPU 执行还是流式传权重到 GPU）、decode 阶段权重固定避免重复传输，以及 CPU/GPU 融合内核与层粒度协调实现重叠计算。在七类老旧硬件上相对调优后的 llama.cpp 取得 1.35x 几何平均加速，并给出误差 4.8% 的吞吐预测模型。对想让存量老 GPU 跑本地 MoE 的工程团队有直接参考价值。",
+  "tags": [
+    "moe-inference",
+    "heterogeneous-computing",
+    "cpu-gpu-coexecution",
+    "llm-serving",
+    "edge-inference"
+  ],
+  "relevance_score": 0.63,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Sanjali Yadav, Helya Hosseini, Ubaid Bakhtiar, Donghyeon Joo, Rishit Ghosh, Bahar Asgari",
+    "published": "Thu, 10 Dec 2026 00:00:00 -0500"
+  }
+}

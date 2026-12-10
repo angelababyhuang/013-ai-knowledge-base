@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.14093v1",
+  "title": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.14093",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-10T08:06:02Z",
+  "analyzed_at": "2026-12-10T08:06:03Z",
+  "organized_at": "2026-12-10T08:08:59Z",
+  "summary": "这篇论文提出 post-graph-rag，在单一 PostgreSQL 数据库内为长期存活的 Agent 记忆增加三层严格增量的生命周期机制：连续时间衰减信号（精确半衰期、tanh 有界读出、双时态与 hub 安全涟漪、零残留撤回）、三层概念覆盖（无环分类 DAG 与风险分级自审计本体）、以及仅 UPDATE 的墓碑化与批量溯源（满足最小权限审计）。它针对的是索引后记忆失效问题：来源过期或撤回、共享实体跨时代桥接冲突、扁平实体图丢失主题结构、schema 漂移。在 LongMemEval 知识更新实例上关系信号达 97.44% 准确率，并量化了硬过滤导致的历史查询断崖（100%→28.6%）与朴素撤回对共享 hub 的毒化（63.9%），工程与评测都较扎实，值得做 Agent 长期记忆的团队参考。",
+  "tags": [
+    "agent-memory",
+    "postgresql",
+    "graph-rag",
+    "temporal-decay",
+    "knowledge-update"
+  ],
+  "relevance_score": 0.65,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Chandan Rajah",
+    "published": "Thu, 10 Dec 2026 00:00:00 -0500"
+  }
+}
