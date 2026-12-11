@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.15697v1",
+  "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.15697",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-11T08:05:34Z",
+  "analyzed_at": "2026-12-11T08:05:35Z",
+  "organized_at": "2026-12-11T08:08:25Z",
+  "summary": "该论文提出一种架构级的 harness/model 协同设计：harness 不再只能通过文本或音视频 token 与冻结的模型交互，而是动态生成专用子模型，把任意信息编码为激活上下文（输入层嵌入、隐藏层残差或直接写入 KV 缓存），从而在不撑爆上下文窗口的前提下保留原本被摘要或截断的信息。在检索问答、长文档压缩、压缩轨迹续写和多智能体合成四类任务上，它以少 9-19 倍 token 达到或超过文本精度，压缩速度比文本摘要快 5.6 倍，多智能体场景正确率从约 77% 提升到 86.6%。值得关注的是它把“上下文工程”从提示词层面下沉到模型内部表示层面，为长上下文与多智能体系统提供了新思路。",
+  "tags": [
+    "latent-context",
+    "kv-cache",
+    "context-compression",
+    "multi-agent",
+    "harness-design"
+  ],
+  "relevance_score": 0.68,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Amadou Latyr Ngom, Tim Kraska",
+    "published": "Fri, 11 Dec 2026 00:00:00 -0500"
+  }
+}

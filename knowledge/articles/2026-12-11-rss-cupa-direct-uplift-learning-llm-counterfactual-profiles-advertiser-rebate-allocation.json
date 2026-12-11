@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.16098v1",
+  "title": "CUPA: Direct Uplift Learning with LLM Counterfactual Profiles for Advertiser Rebate Allocation",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.16098",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-11T08:05:34Z",
+  "analyzed_at": "2026-12-11T08:05:35Z",
+  "organized_at": "2026-12-11T08:08:25Z",
+  "summary": "CUPA 提出一种 LLM 增强的 uplift 学习框架，用于广告主侧激励分配：平台通过弹窗提醒和条件返点鼓励广告主提高预算，需要识别真正因激励而改变行为的广告主，而非本来就会采纳者。方法上设计直接的后激励响应-uplift 分解，用独立响应头与 uplift 头联合建模，并用 LLM 推理激励/非激励两种情景构造配对反事实画像作为 uplift 监督，再用交叉拟合双稳健得分的事实残差精炼偏好。在 107 万条工业记录和 IHDP 基准上均优于基线，展示了 LLM 生成反事实监督在稀疏因果推断任务中的可行路径。",
+  "tags": [
+    "uplift-modeling",
+    "causal-inference",
+    "llm-counterfactual",
+    "advertising",
+    "treatment-effect"
+  ],
+  "relevance_score": 0.63,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Ke Chen, Kai Wang, Boning Xu, Yi Mao, Xin Zhu, Jie He, Zhangang Lin, Ching Law, Xiaosong Han",
+    "published": "Fri, 11 Dec 2026 00:00:00 -0500"
+  }
+}

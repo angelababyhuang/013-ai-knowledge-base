@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.16090v1",
+  "title": "ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.16090",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-11T08:05:34Z",
+  "analyzed_at": "2026-12-11T08:05:35Z",
+  "organized_at": "2026-12-11T08:08:25Z",
+  "summary": "该论文提出 ExperienceReaderBench（ERB），专门诊断语言模型能否把提供的经验（案例、原则、摘要）转化为正确行动，而非仅仅遵循显式规则。基准包含 128 个虚构团队的 384 对情境，每对仅差一个细节却需不同动作，从而隔离“是否会用经验”这一能力。结果显示规则遵循与规则推断严重脱节：GPT-5.2 给规则时解出 78.9%，给案例时仅 34.6%；不同模型在事实与原则上的差距可达 38 分，且把规则标注为“已验证政策”可带来最高 20 分波动。该工作为 agent 记忆与经验复用提供了细粒度评测视角，值得关注。",
+  "tags": [
+    "experience-reuse",
+    "agent-memory",
+    "benchmark",
+    "rule-inference",
+    "llm-evaluation"
+  ],
+  "relevance_score": 0.63,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Heng Lu, Gang Liu, Hengtao Wu, Yuxuan Hu, Guoli Ye, Bo Ren, Xie Chen, Jian Xue, Huaming Wang, Jinyu Li",
+    "published": "Fri, 11 Dec 2026 00:00:00 -0500"
+  }
+}

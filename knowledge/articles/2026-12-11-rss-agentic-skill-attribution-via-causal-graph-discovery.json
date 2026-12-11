@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.15898v1",
+  "title": "Agentic Skill Attribution via Causal Graph Discovery",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.15898",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-11T08:05:34Z",
+  "analyzed_at": "2026-12-11T08:05:35Z",
+  "organized_at": "2026-12-11T08:08:25Z",
+  "summary": "该论文提出 SACD 框架，把 LLM Agent 与环境的交互建模为任务上下文、技能块、Agent 行为与任务成败之间的异构图，并借助可微分因果发现联合学习因果结构与机制，从而回答“技能文档中哪一段真正有用”这一归因问题。它通过技能级与行为级的干预数据缓解观测轨迹中的混杂偏差，支持事后诊断（识别有益/有害/中性块）与事前预测（执行前估计行为与结果分布）。实验显示，移除有害块平均提升成功率 20.3%，剪除中性块可压缩技能文本 31.5% 而性能几乎不降，为技能文档的审计与优化提供了可量化方法。",
+  "tags": [
+    "skill-attribution",
+    "causal-discovery",
+    "llm-agents",
+    "prompt-compression",
+    "agent-evaluation"
+  ],
+  "relevance_score": 0.68,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Yuzhu Mao, Liang Zhao",
+    "published": "Fri, 11 Dec 2026 00:00:00 -0500"
+  }
+}

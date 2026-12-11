@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.15631v1",
+  "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.15631",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-11T08:05:34Z",
+  "analyzed_at": "2026-12-11T08:05:35Z",
+  "organized_at": "2026-12-11T08:08:25Z",
+  "summary": "该论文提出用可执行代码作为视觉、语言与音频的统一表示，让多模态生成退化为单一代码生成问题：文本用排版字符/书法轮廓表示，图像用路径与渐变描述，视频用对象运动描述，音频则通过改进离散余弦变换（MDCT）量化为余弦系数、增益与频带能量，再由 JavaScript 渲染器合成波形。相比主流将各模态压缩到隐空间再对齐的做法，该方案让每个代码元素显式暴露可控参数，语义更透明。论文在九个任务上验证了统一代码生成范式的可行性，对多模态统一建模与可控生成方向有参考价值。",
+  "tags": [
+    "multimodal-generation",
+    "code-representation",
+    "audio-synthesis",
+    "unified-model",
+    "controllable-generation"
+  ],
+  "relevance_score": 0.65,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Zekai Zhang, Yanran Zhang, Shengming Yin, Kun Yan, Xiao Xu, Dayiheng Liu, Bo Zheng, Chenfei Wu",
+    "published": "Fri, 11 Dec 2026 00:00:00 -0500"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.15841v1",
+  "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.15841",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-11T08:05:34Z",
+  "analyzed_at": "2026-12-11T08:05:35Z",
+  "organized_at": "2026-12-11T08:08:25Z",
+  "summary": "VeriTune 是首个以综合（synthesis）结果为导向的 LLM 偏好对齐框架，用于从自然语言生成可综合的 RTL 代码。现有方法多优化功能正确性或设计质量，却忽视了 LLM 生成代码常常无法通过综合工具这一芯片设计流程的硬性门槛。该工作把综合引擎当作确定性的可验证 oracle，用二值通过/失败信号做偏好对齐，让模型从自身综合失败中学习应规避的结构模式，并通过跨模型知识迁移扩展监督信号。在 Qwen-2.5-7B、Qwen-2.5-Coder-7B 和 Llama-3.1-8B 上验证，综合通过率最高达 96.0%，VerilogEval 上达 98.7%。",
+  "tags": [
+    "rtl-code-generation",
+    "preference-alignment",
+    "llm-for-eda",
+    "synthesis-feedback",
+    "reinforcement-learning"
+  ],
+  "relevance_score": 0.62,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Saeid Rajabi, Chengmo Yang, Satwik Patnaik",
+    "published": "Fri, 11 Dec 2026 00:00:00 -0500"
+  }
+}
