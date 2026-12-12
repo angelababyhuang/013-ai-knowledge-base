@@ -1,0 +1,24 @@
+{
+  "id": "https://lobste.rs/s/apni1v",
+  "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2509.24372",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-12T08:04:49Z",
+  "analyzed_at": "2026-12-12T08:04:50Z",
+  "organized_at": "2026-12-12T08:07:14Z",
+  "summary": "该论文研究将进化策略（ES）扩展到 LLM 微调规模，作为强化学习之外的替代方案。ES 无需反向传播，只依赖前向评估和种群扰动来优化参数，天然适合不可微奖励和并行化训练。值得关注的是它挑战了 RLHF/PPO 在 LLM 对齐中的主导地位，为大规模微调提供了更简单、更易并行的技术路线，但计算效率与可扩展性仍是关键争议点。",
+  "tags": [
+    "evolution-strategies",
+    "llm-fine-tuning",
+    "reinforcement-learning",
+    "black-box-optimization",
+    "scalability"
+  ],
+  "relevance_score": 0.69,
+  "meta": {
+    "feed_name": "lobsters-ai",
+    "author": "arxiv.org via ndr",
+    "published": "Fri, 11 Dec 2026 18:40:38 -0600"
+  }
+}

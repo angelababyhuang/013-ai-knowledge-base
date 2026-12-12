@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.15968v1",
+  "title": "MEMO: Memory-Guided Error Momentum for Prompt Optimization in Long-Context Reasoning",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.15968",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-12T08:04:49Z",
+  "analyzed_at": "2026-12-12T08:04:50Z",
+  "organized_at": "2026-12-12T08:07:14Z",
+  "summary": "MEMO 针对长上下文推理场景下的自动提示优化（APO）难题：上下文过长导致无法批量联合反思，只能逐样本更新，从而引入大量优化噪声。该工作引入错误频率记忆单元，跨迭代累积文本反馈并作为先验注入后续反思，同时仅在重复错误超过阈值时才触发提示更新，类比梯度优化中的动量机制来抑制样本特异性噪声。在 Oolong 长上下文基准上，MEMO 在多种骨干模型上稳定优于现有 APO 方法，平均提升 1%–4%，对关注测试时学习与提示自动优化的研究者有参考价值。",
+  "tags": [
+    "prompt-optimization",
+    "long-context-reasoning",
+    "test-time-learning",
+    "memory-augmented",
+    "error-feedback"
+  ],
+  "relevance_score": 0.6,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Hang Li, Yichi Zhang, Chenyang Zhu, Anoop Kumar, Daben Liu",
+    "published": "Sat, 12 Dec 2026 00:00:00 -0500"
+  }
+}
