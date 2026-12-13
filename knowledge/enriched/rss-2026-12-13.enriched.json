@@ -1,0 +1,1250 @@
+{
+  "source": "rss",
+  "collected_at": "2026-12-13T08:04:49Z",
+  "analyzed_at": "2026-12-13T08:06:15Z",
+  "count": 40,
+  "items": [
+    {
+      "id": "https://lobste.rs/s/apni1v",
+      "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "feed_name": "lobsters-ai",
+      "author": "arxiv.org via ndr",
+      "published": "Fri, 11 Dec 2026 18:40:38 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/apni1v/evolution_strategies_at_scale_llm_fine\">Comments</a></p>",
+      "summary": "该论文研究将进化策略（Evolution Strategies, ES）扩展到 LLM 微调规模，探索在强化学习之外用无梯度的种群搜索方法优化大模型。核心价值在于 ES 天然支持不可微奖励、高度并行且无需反向传播，可绕开 RLHF/PPO 的复杂性与显存瓶颈，为对齐与后训练提供一条替代技术路线。对关注 LLM 后训练范式和分布式训练效率的研究者与工程师有参考意义。",
+      "tags": [
+        "evolution-strategies",
+        "llm-fine-tuning",
+        "reinforcement-learning",
+        "post-training",
+        "scalability"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.68,
+      "score_breakdown": {
+        "tech_depth": 0.9,
+        "practical_value": 0.5,
+        "timeliness": 0.75,
+        "community_heat": 0.45,
+        "domain_match": 0.9,
+        "_override": {
+          "practical_value": "原值 0.55 超出 paper-or-talk 上限 0.5，已截断"
+        }
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://lobste.rs/s/qtl2h5",
+      "title": "A Statement from Cryptography Researchers",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://cryptography-letter.ai/",
+      "feed_name": "lobsters-ai",
+      "author": "cryptography-letter.ai via connorboyle",
+      "published": "Fri, 11 Dec 2026 11:05:35 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/qtl2h5/statement_from_cryptography\">Comments</a></p>",
+      "summary": "这是一封由密码学研究者联合发布的公开声明，针对 AI 安全与密码学的交叉议题发声（具体内容需访问原文确认）。其价值在于：密码学界作为安全基础设施的守门人，对 AI 系统（尤其是 LLM 与 Agent）的安全假设、密钥管理、模型窃取与对抗攻击等议题的集体表态，往往预示监管与技术路线的风向。值得关注的是它可能对 AI 安全工程实践和合规预期产生的影响。",
+      "tags": [
+        "ai-security",
+        "cryptography",
+        "llm-security",
+        "policy-statement",
+        "agent-safety"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.5,
+      "score_breakdown": {
+        "tech_depth": 0.5,
+        "practical_value": 0.3,
+        "timeliness": 0.75,
+        "community_heat": 0.45,
+        "domain_match": 0.7,
+        "_override": {
+          "tech_depth": "原值 0.55 超出 article-or-news 上限 0.5，已截断",
+          "practical_value": "原值 0.4 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://lobste.rs/s/fibogi",
+      "title": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "feed_name": "lobsters-ai",
+      "author": "web.eecs.umich.edu via runxiyu",
+      "published": "Tue, 08 Dec 2026 21:39:36 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/fibogi/un_cri_de_coeur_chiffre_why_restricting\">Comments</a></p>",
+      "summary": "密歇根大学研究者撰写的评论文章，反对在密码学研究与教学中一刀切限制 LLM 使用。作者认为密码学分析高度依赖形式化推理与代码审计，LLM 恰能在协议审查、攻击面枚举和教学辅助上放大研究者能力，简单禁用既不可执行也会加剧资源不平等。文章为 LLM 在安全敏感科研领域的合理使用政策提供了少见的一线视角，适合关注 AI 治理与科研规范的人阅读。",
+      "tags": [
+        "llm-policy",
+        "cryptography",
+        "research-governance",
+        "ai-ethics",
+        "security"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.39,
+      "score_breakdown": {
+        "tech_depth": 0.35,
+        "practical_value": 0.3,
+        "timeliness": 0.55,
+        "community_heat": 0.3,
+        "domain_match": 0.6
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://lobste.rs/s/hrz9tm",
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "feed_name": "lobsters-ai",
+      "author": "vitalik.eth.limo via andyc",
+      "published": "Mon, 07 Dec 2026 18:14:13 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/hrz9tm/what_ai_math_is_like_look_into_sub_n_log_n\">Comments</a></p>",
+      "summary": "Vitalik 以近期出现的次 n log n 整数乘法算法为切入点，讨论 AI 辅助数学研究的工作方式：AI 能快速检索、组合并验证已知技巧，但在需要真正新洞察的环节仍显薄弱。文章既科普了该算法的核心思路，也反思了 AI 在数学发现中的能力边界，对理解 AI for Science 的真实水平有参考价值。",
+      "tags": [
+        "ai-for-math",
+        "algorithm-design",
+        "llm-reasoning",
+        "ai-for-science",
+        "integer-multiplication"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.44,
+      "score_breakdown": {
+        "tech_depth": 0.5,
+        "practical_value": 0.25,
+        "timeliness": 0.6,
+        "community_heat": 0.45,
+        "domain_match": 0.55,
+        "_override": {
+          "tech_depth": "原值 0.65 超出 article-or-news 上限 0.5，已截断"
+        }
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://lobste.rs/s/biy6xo",
+      "title": "Understanding is Compression, Problem-Solving is Search, Intuition is Pattern-Matching",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+      "feed_name": "lobsters-ai",
+      "author": "ncase.me via Rexxar",
+      "published": "Mon, 07 Dec 2026 18:11:48 -0600",
+      "summary_raw": "<p>Abstract:</p>\n<blockquote>\n<p>To discover what deep learning is missing, let’s see how far we can go with deep learning missing.</p>\n</blockquote>\n<blockquote>\n<p>We present ALEXNOT: a minimalist experiment in pure-symbolic AI — no neural nets — to tackle ARC-AGI,\na test of fluid reasoning. AlexNot is a discrete program inductor, inspired by Global Workspace Theory and\n3 universal principles from Cognitive Science: understanding is compression, problem-solving is search,\nintuition is pattern-matching. [...]</p>\n</blockquote>\n<p><a href=\"https://lobste.rs/s/biy6xo/understanding_is_compression_problem\">Comments</a></p>",
+      "summary": "ALEXNOT 是一个纯符号主义（无神经网络）的极简实验，用离散程序归纳方法挑战 ARC-AGI 流体推理测试。它受全局工作空间理论和认知科学三原则启发：理解即压缩、解题即搜索、直觉即模式匹配。其价值在于反向探索——通过剥离深度学习来揭示当前神经网络范式缺失的能力，为 AGI 研究提供符号推理与神经方法互补的对照视角。",
+      "tags": [
+        "arc-agi",
+        "symbolic-ai",
+        "program-induction",
+        "cognitive-science",
+        "fluid-reasoning"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.59,
+      "score_breakdown": {
+        "tech_depth": 0.85,
+        "practical_value": 0.3,
+        "timeliness": 0.7,
+        "community_heat": 0.45,
+        "domain_match": 0.8
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://lobste.rs/s/l0g9fr",
+      "title": "Test of 19 LLMs for compliance with AGENTS.md to stop AI-slop",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://blog.goose.love/posts/agents-md-benchmarks/",
+      "feed_name": "lobsters-ai",
+      "author": "blog.goose.love by blyxyas",
+      "published": "Mon, 07 Dec 2026 05:15:07 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/l0g9fr/test_19_llms_for_compliance_with_agents_md\">Comments</a></p>",
+      "summary": "作者针对 AGENTS.md 规范做了一次 19 个 LLM 的合规性横评，检验模型在编码代理场景下是否会遵守项目级指令、抑制“AI-slop”（低质冗余输出）。这类基准填补了“指令遵循”与“代理行为规范”之间的空白，对使用 AGENTS.md/CLAUDE.md 类约定的团队有直接参考价值，也揭示了不同厂商模型在长上下文规则遵守上的差异。",
+      "tags": [
+        "agents-md",
+        "llm-benchmark",
+        "instruction-following",
+        "coding-agents",
+        "ai-slop"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.51,
+      "score_breakdown": {
+        "tech_depth": 0.45,
+        "practical_value": 0.3,
+        "timeliness": 0.8,
+        "community_heat": 0.4,
+        "domain_match": 0.85,
+        "_override": {
+          "practical_value": "原值 0.7 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://lobste.rs/s/k23mxz",
+      "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
+      "feed_name": "lobsters-ai",
+      "author": "carette.xyz by LucidLynx",
+      "published": "Sun, 06 Dec 2026 05:46:49 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/k23mxz/intel_xe3_vs_apple_m2_bfloat16_gap\">Comments</a></p>",
+      "summary": "作者在 Intel Xe3 核显与 Apple M2 GPU 上对比 bfloat16 矩阵乘法的性能差异，试图解释两者在 BF16 吞吐上的巨大差距。文章从硬件规格、指令集支持与编译器代码生成角度切入，属于少见的跨平台 GPU 底层性能剖析，对关注本地推理硬件选型与 BF16 算子优化的工程师有参考价值。",
+      "tags": [
+        "bfloat16",
+        "gpu-performance",
+        "intel-xe3",
+        "apple-silicon",
+        "benchmarking"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.44,
+      "score_breakdown": {
+        "tech_depth": 0.5,
+        "practical_value": 0.3,
+        "timeliness": 0.6,
+        "community_heat": 0.35,
+        "domain_match": 0.55,
+        "_override": {
+          "tech_depth": "原值 0.75 超出 article-or-news 上限 0.5，已截断",
+          "practical_value": "原值 0.45 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://lobste.rs/s/yeiued",
+      "title": "The Riemann Hypothesis for humans",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://arxiv.org/html/2612.03144v1",
+      "feed_name": "lobsters-ai",
+      "author": "arxiv.org via bitshift",
+      "published": "Thu, 03 Dec 2026 13:45:25 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/yeiued/riemann_hypothesis_for_humans\">Comments</a></p>",
+      "summary": "这是一篇面向非专业读者的黎曼猜想科普论文（arXiv 2612.03144），试图用直观方式解释这一千禧年难题的陈述、意义与相关背景。它与 AI/LLM/Agent 领域没有直接关联，属于纯数学科普内容，对关注数学基础或形式化推理的研究者可能有间接参考价值，但对绝大多数 AI 工程师而言实用性和时效性都很低。",
+      "tags": [
+        "riemann-hypothesis",
+        "mathematics",
+        "expository",
+        "number-theory"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.2,
+      "score_breakdown": {
+        "tech_depth": 0.55,
+        "practical_value": 0.05,
+        "timeliness": 0.1,
+        "community_heat": 0.15,
+        "domain_match": 0.03
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://lobste.rs/s/qinm2c",
+      "title": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
+      "feed_name": "lobsters-ai",
+      "author": "datadoghq.com via joomy",
+      "published": "Thu, 03 Dec 2026 13:21:28 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/qinm2c/ephyra_new_agentic_property_based\">Comments</a></p>",
+      "summary": "Datadog 开源了 Ephyra，一个将 LLM Agent 与基于属性的测试（property-based testing）结合的测试库，目标是自动发现传统单元测试和人工编写属性容易遗漏的边界 bug。它让 Agent 参与生成、迭代和收缩测试属性与输入，把形式化测试的严谨性与 LLM 的探索能力结合，对需要提升测试覆盖率的工程团队有直接参考价值。",
+      "tags": [
+        "property-based-testing",
+        "llm-agent",
+        "automated-testing",
+        "bug-detection",
+        "datadog"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.51,
+      "score_breakdown": {
+        "tech_depth": 0.5,
+        "practical_value": 0.3,
+        "timeliness": 0.8,
+        "community_heat": 0.45,
+        "domain_match": 0.7,
+        "_override": {
+          "tech_depth": "原值 0.55 超出 article-or-news 上限 0.5，已截断",
+          "practical_value": "原值 0.75 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://lobste.rs/s/bi3qf0",
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://8e9f.github.io/amber_eye/",
+      "feed_name": "lobsters-ai",
+      "author": "8e9f.github.io via aw1621107",
+      "published": "Wed, 02 Dec 2026 12:31:50 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/bi3qf0/amber_eye_slay_spire_engine_approaching\">Comments</a></p>",
+      "summary": "Amber Eye 是一个针对卡牌游戏《杀戮尖塔》(Slay the Spire) 的 AI 引擎，目标是达到顶尖人类玩家水平。该项目展示了如何将搜索/规划算法与游戏状态建模结合，在具有随机性和长程决策的复杂卡牌对战环境中做决策，对研究 LLM/Agent 在不确定环境下的规划与决策有参考价值。",
+      "tags": [
+        "game-ai",
+        "planning",
+        "search-algorithm",
+        "decision-making",
+        "agent"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.43,
+      "score_breakdown": {
+        "tech_depth": 0.5,
+        "practical_value": 0.3,
+        "timeliness": 0.55,
+        "community_heat": 0.4,
+        "domain_match": 0.5,
+        "_override": {
+          "tech_depth": "原值 0.7 超出 article-or-news 上限 0.5，已截断",
+          "practical_value": "原值 0.35 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://lobste.rs/s/qtjgym",
+      "title": "An Introduction to Probabilistic Programming (2021)",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://arxiv.org/abs/1809.10756",
+      "feed_name": "lobsters-ai",
+      "author": "arxiv.org via priime",
+      "published": "Mon, 30 Nov 2026 12:47:51 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/qtjgym/introduction_probabilistic\">Comments</a></p>",
+      "summary": "这是 van de Meent 等人 2018 年发布、2021 年更新的概率编程综述论文，系统介绍了概率编程语言的核心概念、推理算法与实现范式。它把贝叶斯建模、可编程推断（MCMC、变分推断、重要性采样）和语言设计统一在一个框架下讲解，是进入概率编程领域的经典入门材料。虽然与当前 LLM 热点不直接相关，但其推断与生成建模思想对理解贝叶斯深度学习、不确定性量化和概率生成模型仍有基础价值。",
+      "tags": [
+        "probabilistic-programming",
+        "bayesian-inference",
+        "variational-inference",
+        "mcmc",
+        "survey"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.47,
+      "score_breakdown": {
+        "tech_depth": 0.85,
+        "practical_value": 0.4,
+        "timeliness": 0.2,
+        "community_heat": 0.35,
+        "domain_match": 0.45
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://lobste.rs/s/4mt9fz",
+      "title": "The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://arxiv.org/html/2605.10754",
+      "feed_name": "lobsters-ai",
+      "author": "arxiv.org via saulshanabrook",
+      "published": "Sun, 29 Nov 2026 12:42:55 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/4mt9fz/agent_use_agent_beings_agent_cybernetics\">Comments</a></p>",
+      "summary": "该文提出「Agent Cybernetics（智能体控制论）」作为基础智能体（Foundation Agents）缺失的科学分支，主张借鉴控制论中的反馈、目标调节与系统自稳概念来理解和设计由 LLM 驱动的自主智能体。它试图回答当前 Agent 研究缺乏统一理论框架的问题——现有工作多为工程拼装与经验调优，缺少对智能体行为、边界与多智能体交互的形式化刻画。对关注 Agent 架构与理论基础的读者，提供了一个可能整合感知-决策-反馈闭环的跨学科视角，但属于概念性论述而非可验证方法。",
+      "tags": [
+        "agent-theory",
+        "cybernetics",
+        "foundation-agents",
+        "multi-agent-systems",
+        "llm-agents"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.47,
+      "score_breakdown": {
+        "tech_depth": 0.72,
+        "practical_value": 0.22,
+        "timeliness": 0.55,
+        "community_heat": 0.18,
+        "domain_match": 0.85
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://lobste.rs/s/kn0pmh",
+      "title": "Matrix Multiplication is Θ(n^2.25)",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+      "feed_name": "lobsters-ai",
+      "author": "raw.githubusercontent.com via kchanqvq",
+      "published": "Tue, 24 Nov 2026 21:15:59 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/kn0pmh/matrix_multiplication_is_n_2_25\">Comments</a></p>",
+      "summary": "这是 OpenAI 数学团队预印本，宣称证明了矩阵乘法指数为 9/4（即 Θ(n^2.25)），若成立将刷新自 Strassen 以来长期停滞的矩阵乘法复杂度上界认知。该结果属于理论计算机科学与数值线性代数交叉的重大突破，对算法设计、科学计算及深度学习底层算子优化有潜在深远影响，但需经同行评审验证，且与工程实践距离较远。",
+      "tags": [
+        "matrix-multiplication",
+        "computational-complexity",
+        "algorithm-theory",
+        "openai-research",
+        "theoretical-cs"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.61,
+      "score_breakdown": {
+        "tech_depth": 0.97,
+        "practical_value": 0.12,
+        "timeliness": 0.9,
+        "community_heat": 0.72,
+        "domain_match": 0.45
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://lobste.rs/s/gn5qb1",
+      "title": "Rebuilding my local voice assistant pipeline",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://blog.platypush.tech/article/Rewriting-my-voice-assistant-pipeline",
+      "feed_name": "lobsters-ai",
+      "author": "blog.platypush.tech by blacklight",
+      "published": "Thu, 19 Nov 2026 13:50:25 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/gn5qb1/rebuilding_my_local_voice_assistant\">Comments</a></p>",
+      "summary": "作者重构了自建的本地语音助手流水线，覆盖唤醒词、语音识别、意图理解与语音合成等环节，强调完全本地化、隐私可控与低延迟。文章分享了组件选型、管线编排与踩坑经验，对想搭建离线语音 Agent 的开发者有参考价值，但更偏个人实践而非通用方案。",
+      "tags": [
+        "voice-assistant",
+        "local-inference",
+        "speech-recognition",
+        "pipeline",
+        "privacy"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.41,
+      "score_breakdown": {
+        "tech_depth": 0.45,
+        "practical_value": 0.3,
+        "timeliness": 0.5,
+        "community_heat": 0.3,
+        "domain_match": 0.6,
+        "_override": {
+          "practical_value": "原值 0.55 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://lobste.rs/s/svneem",
+      "title": "The sleep framework: A new way for LLMs to retain knowledge in continual learning",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/",
+      "feed_name": "lobsters-ai",
+      "author": "research.google via snej",
+      "published": "Wed, 18 Nov 2026 15:53:43 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/svneem/sleep_framework_new_way_for_llms_retain\">Comments</a></p>",
+      "summary": "Google Research 提出的 Sleep Framework 借鉴生物睡眠中的记忆巩固机制，让 LLM 在持续学习新知识时通过离线'睡眠'阶段回放与整合旧知识，缓解灾难性遗忘。它针对的是持续学习中稳定性与可塑性的核心矛盾，为模型长期增量更新提供了一条不同于正则化或重放缓冲的架构级思路，对关注 LLM 终身学习与知识编辑的研究者值得一读。",
+      "tags": [
+        "continual-learning",
+        "catastrophic-forgetting",
+        "llm-training",
+        "memory-consolidation",
+        "google-research"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.53,
+      "score_breakdown": {
+        "tech_depth": 0.5,
+        "practical_value": 0.3,
+        "timeliness": 0.8,
+        "community_heat": 0.4,
+        "domain_match": 0.9,
+        "_override": {
+          "tech_depth": "原值 0.75 超出 article-or-news 上限 0.5，已截断",
+          "practical_value": "原值 0.45 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://lobste.rs/s/8mbnbd",
+      "title": "Energy-Based Reasoners: Your Recurrent Reasoner Should Be an Energy-Based Model",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://energy-based-reasoners.github.io/",
+      "feed_name": "lobsters-ai",
+      "author": "energy-based-reasoners.github.io via xyproto",
+      "published": "Wed, 18 Nov 2026 08:45:20 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/8mbnbd/energy_based_reasoners_your_recurrent\">Comments</a></p>",
+      "summary": "该工作提出将循环推理器（recurrent reasoner）建模为能量基模型（EBM），用能量函数替代传统的前向计算图来刻画推理状态，通过能量最小化实现迭代式推理与收敛判定。它针对的是现有循环架构缺乏明确推理目标、难以保证收敛与一致性的问题，为推理过程提供可解释的能量景观视角。对关注推理架构、迭代计算与能量模型的研究者有参考价值，属于偏理论的方法论提案。",
+      "tags": [
+        "energy-based-models",
+        "recurrent-networks",
+        "reasoning",
+        "iterative-inference",
+        "deep-learning-theory"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.58,
+      "score_breakdown": {
+        "tech_depth": 0.85,
+        "practical_value": 0.35,
+        "timeliness": 0.7,
+        "community_heat": 0.3,
+        "domain_match": 0.75
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://lobste.rs/s/qkalae",
+      "title": "Program-as-Weights: A Programming Paradigm for Fuzzy Functions",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://arxiv.org/abs/2607.02512",
+      "feed_name": "lobsters-ai",
+      "author": "arxiv.org via lr0",
+      "published": "Tue, 17 Nov 2026 06:55:46 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/qkalae/program_as_weights_programming_paradigm\">Comments</a></p>",
+      "summary": "该论文提出“Program-as-Weights”编程范式，主张将难以用传统确定性代码表达的模糊函数（如自然语言判断、感知类任务）直接编译为模型权重，而非以提示词或外部工具调用实现。其价值在于为LLM时代提供一种新的软件抽象：把模糊逻辑内嵌进模型参数，使程序行为可部署、可版本化，并可能降低推理时的上下文开销。对关注LLM编程模型、神经符号融合与Agent架构的研究者具有参考意义。",
+      "tags": [
+        "program-as-weights",
+        "fuzzy-functions",
+        "llm-programming",
+        "neural-symbolic",
+        "software-paradigm"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.62,
+      "score_breakdown": {
+        "tech_depth": 0.85,
+        "practical_value": 0.45,
+        "timeliness": 0.7,
+        "community_heat": 0.3,
+        "domain_match": 0.9
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://lobste.rs/s/0aungk",
+      "title": "The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://arxiv.org/abs/2605.29713",
+      "feed_name": "lobsters-ai",
+      "author": "arxiv.org via GrayGnome",
+      "published": "Fri, 13 Nov 2026 22:51:14 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/0aungk/little_book_generative_ai_foundations\">Comments</a></p>",
+      "summary": "这是一本面向生成式 AI 基础的系统性数学入门读物，以 arXiv 预印本形式发布，旨在用直观方式讲清生成模型背后的数学原理，覆盖概率建模、变分推断、扩散过程等核心概念。它解决的是工程实践者与初学者在阅读生成式 AI 论文时数学门槛过高、公式推导跳跃的问题，强调直觉而非形式化证明。值得关注之处在于它把分散在大量论文中的数学基础整合为可循序阅读的教材式材料，适合作为进入扩散模型、VAE 等方向的垫脚石。",
+      "tags": [
+        "generative-ai",
+        "mathematical-foundations",
+        "diffusion-models",
+        "educational",
+        "primer"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.54,
+      "score_breakdown": {
+        "tech_depth": 0.7,
+        "practical_value": 0.45,
+        "timeliness": 0.5,
+        "community_heat": 0.3,
+        "domain_match": 0.85
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://lobste.rs/s/u2h9as",
+      "title": "You could have invented transformers from memory",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://alexwang.ai/posts/associative-memory/",
+      "feed_name": "lobsters-ai",
+      "author": "alexwang.ai via GrayGnome",
+      "published": "Fri, 13 Nov 2026 22:49:47 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/u2h9as/you_could_have_invented_transformers\">Comments</a></p>",
+      "summary": "这篇文章从联想记忆（associative memory）的视角出发，逐步推导出 Transformer 的核心机制，试图说明注意力机制并非凭空发明，而是从记忆检索这一朴素需求自然演化而来。它面向想理解 Transformer 本质而非仅会调用的读者，用第一性原理的推导路径替代常见的\"先讲公式再解释\"教学法，有助于建立对注意力、键值存储与残差结构之间关系的直觉。",
+      "tags": [
+        "transformer",
+        "attention-mechanism",
+        "associative-memory",
+        "first-principles",
+        "deep-learning-education"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.45,
+      "score_breakdown": {
+        "tech_depth": 0.5,
+        "practical_value": 0.3,
+        "timeliness": 0.4,
+        "community_heat": 0.45,
+        "domain_match": 0.85,
+        "_override": {
+          "tech_depth": "原值 0.7 超出 article-or-news 上限 0.5，已截断",
+          "practical_value": "原值 0.35 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://lobste.rs/s/rnmylu",
+      "title": "e-means: 10x faster k-means at equal loss",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://e-means.github.io/",
+      "feed_name": "lobsters-ai",
+      "author": "e-means.github.io via Mateon1",
+      "published": "Fri, 13 Nov 2026 02:37:31 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/rnmylu/e_means_10x_faster_k_means_at_equal_loss\">Comments</a></p>",
+      "summary": "e-means 提出一种加速 k-means 的新方法，宣称在损失（聚类质量）与标准 k-means 持平的前提下实现约 10 倍加速。k-means 是向量检索、嵌入聚类、数据去重和训练数据清洗等 LLM 流水线中的常见基础算子，其性能提升能直接降低大规模嵌入处理成本。该工作值得关注的点在于它强调“equal loss”而非以牺牲聚类质量为代价换速度，但具体算法机制需进一步阅读原文验证。",
+      "tags": [
+        "k-means",
+        "clustering",
+        "vector-quantization",
+        "performance-optimization",
+        "embeddings"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.44,
+      "score_breakdown": {
+        "tech_depth": 0.5,
+        "practical_value": 0.3,
+        "timeliness": 0.6,
+        "community_heat": 0.35,
+        "domain_match": 0.55,
+        "_override": {
+          "tech_depth": "原值 0.6 超出 article-or-news 上限 0.5，已截断",
+          "practical_value": "原值 0.7 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "title": "Introducing GPT‑6.3 Astra",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Fri, 11 Dec 2026 19:00:00 GMT",
+      "summary_raw": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "summary": "OpenAI 发布新一代旗舰模型 GPT‑6.3 Astra，定位为处理最困难任务的主力模型，通过官方博客正式对外公布。作为旗舰迭代，它通常意味着推理能力、长任务执行与可靠性上的整体提升，是观察前沿模型能力边界和后续 API 生态变化的重要信号。值得关注的是其能力定位如何影响 Agent 工作流、复杂编码与研究类任务的产品选型。",
+      "tags": [
+        "gpt-6-3-astra",
+        "openai",
+        "frontier-model",
+        "model-release",
+        "llm"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.61,
+      "score_breakdown": {
+        "tech_depth": 0.45,
+        "practical_value": 0.3,
+        "timeliness": 0.95,
+        "community_heat": 0.8,
+        "domain_match": 0.95,
+        "_override": {
+          "practical_value": "原值 0.6 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "summary_raw": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "summary": "OpenAI 官方客户案例，介绍 Mozilla 用 GPT-6 Cyber 在三周内发现 146 个 Firefox 漏洞，并由浏览器工程师人工评估与修复后再发布。它展示了 LLM 在真实大型 C++ 代码库中做漏洞挖掘的落地效果，值得关注的是厂商自述的发现效率与「AI 发现 + 人工审核」协作流程，但缺乏误报率、漏洞严重度分布等细节，需谨慎看待宣传口径。",
+      "tags": [
+        "llm-security",
+        "vulnerability-detection",
+        "browser-security",
+        "ai-code-review",
+        "case-study"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.52,
+      "score_breakdown": {
+        "tech_depth": 0.35,
+        "practical_value": 0.3,
+        "timeliness": 0.85,
+        "community_heat": 0.6,
+        "domain_match": 0.8,
+        "_override": {
+          "practical_value": "原值 0.55 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://openai.com/index/investing-in-san-francisco-housing",
+      "title": "Investing in San Francisco",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Thu, 10 Dec 2026 15:00:00 GMT",
+      "summary_raw": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "summary": "OpenAI 宣布向旧金山住房加速基金提供最高 1 亿美元贷款，用于推动当地停滞的住房项目开工。这是 OpenAI 的企业社会责任与社区投资举措，而非技术产品发布，与 AI/LLM/Agent 技术本身无直接关联，仅反映头部 AI 公司以资本方式介入所在城市公共议题、缓解基建与人才留存压力的动向。",
+      "tags": [
+        "openai",
+        "corporate-investment",
+        "housing",
+        "san-francisco",
+        "civic-impact"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.21,
+      "score_breakdown": {
+        "tech_depth": 0.05,
+        "practical_value": 0.05,
+        "timeliness": 0.6,
+        "community_heat": 0.35,
+        "domain_match": 0.1
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://openai.com/index/honoring-human-rights-defenders",
+      "title": "Honoring human rights defenders",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Thu, 10 Dec 2026 14:00:00 GMT",
+      "summary_raw": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "summary": "OpenAI 在世界人权日发布面向人权捍卫者的资源指南，内容聚焦账号安全加固、数据管理与风险上报渠道，属于企业社会责任与安全合规类公告。它不涉及模型能力或技术方案，对 AI/LLM/Agent 工程实践几乎没有直接参考价值，但反映了前沿模型厂商在敏感用户群体上的安全治理与政策姿态，适合关注 AI 治理、信任与安全（Trust & Safety）方向的人了解。",
+      "tags": [
+        "ai-governance",
+        "trust-and-safety",
+        "account-security",
+        "data-privacy",
+        "policy"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.21,
+      "score_breakdown": {
+        "tech_depth": 0.1,
+        "practical_value": 0.15,
+        "timeliness": 0.5,
+        "community_heat": 0.15,
+        "domain_match": 0.2
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://openai.com/policies/au-privacy-information",
+      "title": "Additional privacy information for Australian users",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Thu, 10 Dec 2026 12:00:00 GMT",
+      "summary_raw": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "summary": "OpenAI 面向澳大利亚用户发布的隐私补充说明，交代其程序在账户管理与服务个性化中可能使用的个人信息范围。属于合规披露类政策文本，不涉及模型能力或技术实现，对 AI 工程实践无直接指导意义，仅在涉及澳洲用户数据合规、隐私政策梳理时可作参考。",
+      "tags": [
+        "privacy-policy",
+        "data-governance",
+        "openai",
+        "compliance",
+        "user-data"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.18,
+      "score_breakdown": {
+        "tech_depth": 0.05,
+        "practical_value": 0.15,
+        "timeliness": 0.45,
+        "community_heat": 0.1,
+        "domain_match": 0.2
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "title": "Reconstructing molecular structures with AI",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "summary_raw": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "summary": "OpenAI 与 Ligo Biosciences 联合发布 CryoAnalysisBench，用 100 个冷冻电镜任务评测 AI 的分子结构解析能力，结果显示 GPT-6.2 Astra 在部分较简单结构上达到专家水平。该工作把 LLM 能力延伸到结构生物学实验数据处理环节，为 AI 辅助科研提供了可量化的基准，值得关注 AI for Science 方向的人了解模型在专业科学任务上的真实边界。",
+      "tags": [
+        "cryo-em",
+        "ai-for-science",
+        "benchmark",
+        "molecular-structure",
+        "gpt"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.54,
+      "score_breakdown": {
+        "tech_depth": 0.5,
+        "practical_value": 0.3,
+        "timeliness": 0.85,
+        "community_heat": 0.6,
+        "domain_match": 0.7,
+        "_override": {
+          "tech_depth": "原值 0.55 超出 article-or-news 上限 0.5，已截断",
+          "practical_value": "原值 0.4 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Wed, 09 Dec 2026 18:00:00 GMT",
+      "summary_raw": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "summary": "OpenAI 与反网络暴力非营利组织 Moonshot 合作，在 ChatGPT 中引入更早的干预机制：当对话出现暴力相关风险信号时，模型会在会话内直接给出警示，并可能临时暂停账户，而非等到事态升级后才处理。这属于 AI 安全与信任治理的落地实践，展示了前沿模型厂商如何把滥用防控从被动审核转向对话内实时干预，对做 LLM 产品风控、内容安全策略的团队有参考价值。",
+      "tags": [
+        "ai-safety",
+        "content-moderation",
+        "chatgpt",
+        "harm-prevention",
+        "trust-and-safety"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.41,
+      "score_breakdown": {
+        "tech_depth": 0.25,
+        "practical_value": 0.3,
+        "timeliness": 0.7,
+        "community_heat": 0.35,
+        "domain_match": 0.7,
+        "_override": {
+          "practical_value": "原值 0.45 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Wed, 09 Dec 2026 16:00:00 GMT",
+      "summary_raw": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "summary": "OpenAI 官方博客披露与马自达的合作案例：双方用基于 Astra 的 AI Agent 在汽车设计流程中做仿真，测试碰撞部件、优化空气动力学，并探索后续研究方向。价值在于展示了 LLM Agent 从文本任务走向工程仿真闭环的一种落地范式——由 Agent 驱动参数化建模与仿真迭代，而非单纯生成内容。对关注 Agent 在垂直工业场景落地、以及 AI 辅助 CAD/CAE 的读者有参考意义，但内容偏宣传性，缺少具体架构与量化指标。",
+      "tags": [
+        "ai-agents",
+        "automotive-design",
+        "simulation",
+        "industrial-ai",
+        "openai"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.47,
+      "score_breakdown": {
+        "tech_depth": 0.35,
+        "practical_value": 0.3,
+        "timeliness": 0.75,
+        "community_heat": 0.45,
+        "domain_match": 0.7,
+        "_override": {
+          "practical_value": "原值 0.4 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "title": "How much water and electricity does AI use?",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Wed, 09 Dec 2026 09:00:00 GMT",
+      "summary_raw": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "summary": "OpenAI 官方博客发布研究，估算回答 ChatGPT 与 Codex 单次查询所消耗的电力、水资源与碳排放，并公开了测算方法与局限。它把常被泛泛讨论的 AI 环境成本落到具体查询粒度，为能耗争议提供可引用的官方数据，但方法论边界也意味着结论需谨慎外推。",
+      "tags": [
+        "ai-energy-consumption",
+        "sustainability",
+        "chatgpt",
+        "carbon-emissions",
+        "benchmark-methodology"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.52,
+      "score_breakdown": {
+        "tech_depth": 0.45,
+        "practical_value": 0.3,
+        "timeliness": 0.8,
+        "community_heat": 0.6,
+        "domain_match": 0.7,
+        "_override": {
+          "practical_value": "原值 0.35 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://openai.com/index/vulnerability-response-with-ai",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Tue, 08 Dec 2026 18:00:00 GMT",
+      "summary_raw": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "summary": "OpenAI 官方博客介绍其如何用 Codex 协调漏洞响应流程：在补丁发布前跨多个软件产品评估风险、验证防御措施。核心价值在于展示 LLM 编码代理从代码生成延伸到安全运营（漏洞分诊、影响面分析、防御验证）的落地范式，对关注 AI 赋能 DevSecOps 与 Agent 实际生产部署的团队有参考意义。",
+      "tags": [
+        "ai-security",
+        "codex",
+        "vulnerability-management",
+        "llm-agents",
+        "devsecops"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.51,
+      "score_breakdown": {
+        "tech_depth": 0.45,
+        "practical_value": 0.3,
+        "timeliness": 0.75,
+        "community_heat": 0.5,
+        "domain_match": 0.8,
+        "_override": {
+          "practical_value": "原值 0.6 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "summary_raw": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "summary": "OpenAI 官方客户案例，介绍 Perplexity 如何用 GPT-6 Astra/Sol 支撑用户复杂任务、并用 Codex 与 Daybreak 构建与加固自身 AI 搜索产品。价值在于展示前沿模型在搜索类产品中的真实落地方式与工程协作范式，但属厂商营销叙事，缺少可复现的技术细节与量化指标。",
+      "tags": [
+        "perplexity",
+        "openai-codex",
+        "ai-search",
+        "customer-case-study",
+        "llm-product"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.43,
+      "score_breakdown": {
+        "tech_depth": 0.25,
+        "practical_value": 0.3,
+        "timeliness": 0.75,
+        "community_heat": 0.35,
+        "domain_match": 0.8
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://openai.com/index/millennium-expands-openai-access",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Tue, 08 Dec 2026 05:00:00 GMT",
+      "summary_raw": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "summary": "OpenAI 宣布与对冲基金 Millennium 达成多年期协议，扩大其内部对 ChatGPT 与 Codex 的访问权限，并安排 OpenAI 工程师持续驻场与 Millennium 团队协作。这是 OpenAI 面向金融投资机构的企业级落地案例，重点不在模型能力发布，而在“模型+工程支持”的交付模式，反映前沿实验室正把专家服务作为企业销售的一部分。对关注 AI 在量化投资、研究流程中落地的读者有一定参考价值。",
+      "tags": [
+        "openai",
+        "enterprise-ai",
+        "codex",
+        "chatgpt",
+        "finance"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.29,
+      "score_breakdown": {
+        "tech_depth": 0.1,
+        "practical_value": 0.25,
+        "timeliness": 0.6,
+        "community_heat": 0.2,
+        "domain_match": 0.45
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Sat, 05 Dec 2026 09:00:00 GMT",
+      "summary_raw": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "summary": "OpenAI 与 Anthropic 罕见发布联合声明，称在部分现行在线加密算法中发现弱点，并呼吁加速采用 NIST 后量子密码标准（这些标准本身不受影响）。该声明并非发布新模型或新算法，而是两大前沿实验室就密码学安全风险联合表态，信号意义在于 AI 实验室开始主动介入基础安全基础设施议题，值得关注其对后量子迁移时间表与行业合规预期的推动。",
+      "tags": [
+        "post-quantum-cryptography",
+        "ai-safety",
+        "nist-standards",
+        "industry-collaboration",
+        "security"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.51,
+      "score_breakdown": {
+        "tech_depth": 0.45,
+        "practical_value": 0.3,
+        "timeliness": 0.9,
+        "community_heat": 0.6,
+        "domain_match": 0.35,
+        "_override": {
+          "practical_value": "原值 0.5 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://openai.com/index/expanding-ai-access-california-government",
+      "title": "Expanding AI access for California’s public servants",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Fri, 04 Dec 2026 16:00:00 GMT",
+      "summary_raw": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "summary": "OpenAI 面向加州州与地方政府机构推出 ChatGPT Enterprise 优惠：免收每用户月度平台费，用量费用五折，符合条件的机构可申请报价。这是 OpenAI 拓展政府客户、推动公共部门 AI 落地的商业动作，反映其以价格让利换取政府市场份额的策略。对关注 AI 采购、政务合规与定价趋势的从业者有参考价值，但技术信息量有限。",
+      "tags": [
+        "openai",
+        "chatgpt-enterprise",
+        "government-ai",
+        "pricing",
+        "public-sector"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.34,
+      "score_breakdown": {
+        "tech_depth": 0.1,
+        "practical_value": 0.3,
+        "timeliness": 0.7,
+        "community_heat": 0.3,
+        "domain_match": 0.45,
+        "_override": {
+          "practical_value": "原值 0.35 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "summary_raw": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "summary": "OpenAI 官方发布的客户案例，介绍 AI 客服公司 Sierra 如何用 Codex 构建内部 AI 平台，让员工查资料、准备会议、写代码，并宣称三个月工作量两天完成。内容属于厂商营销型案例，缺乏技术细节与可复现数据，但可作为观察企业级 Codex 落地场景、内部知识助手与编码代理结合的参考样本。",
+      "tags": [
+        "codex",
+        "enterprise-ai",
+        "internal-tools",
+        "coding-agent",
+        "customer-story"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.38,
+      "score_breakdown": {
+        "tech_depth": 0.2,
+        "practical_value": 0.3,
+        "timeliness": 0.6,
+        "community_heat": 0.3,
+        "domain_match": 0.7,
+        "_override": {
+          "practical_value": "原值 0.35 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/intuit",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Thu, 03 Dec 2026 14:00:00 GMT",
+      "summary_raw": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "summary": "OpenAI 官方博客发布的客户案例，介绍 Intuit 与 OpenAI 合作构建 NightFalcon：将 Intuit 的业务上下文与 OpenAI 的网络安全能力结合，自动执行安全调查并引导修复。它展示了大模型在复杂企业安全工作流中的落地方式，对关注 LLM 企业级应用与安全自动化的团队有参考价值，但属于厂商宣传性质，缺少技术细节与量化效果。",
+      "tags": [
+        "llm-security",
+        "enterprise-ai",
+        "security-automation",
+        "openai",
+        "case-study"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.37,
+      "score_breakdown": {
+        "tech_depth": 0.25,
+        "practical_value": 0.3,
+        "timeliness": 0.6,
+        "community_heat": 0.3,
+        "domain_match": 0.55,
+        "_override": {
+          "practical_value": "原值 0.35 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://openai.com/index/how-we-measure-alignment",
+      "title": "How we measure alignment",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Thu, 03 Dec 2026 12:00:00 GMT",
+      "summary_raw": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "summary": "OpenAI 官方博客介绍其对齐（alignment）评估体系：静态评测、训练与部署期间的监控、对抗性审计三类手段，并说明各自能揭示什么、局限在哪。文章的价值在于把'对齐'从抽象概念拆成可操作的测量流程，帮助理解前沿实验室如何判断模型行为是否安全、如何发现训练中未被静态测试覆盖的失效模式。对做模型评测、安全红队或 Agent 上线监控的团队有参考意义。",
+      "tags": [
+        "alignment",
+        "model-evaluation",
+        "ai-safety",
+        "monitoring",
+        "red-teaming"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.52,
+      "score_breakdown": {
+        "tech_depth": 0.45,
+        "practical_value": 0.3,
+        "timeliness": 0.7,
+        "community_heat": 0.6,
+        "domain_match": 0.9,
+        "_override": {
+          "practical_value": "原值 0.55 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/pillsbury",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "summary_raw": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "summary": "OpenAI 官方博客发布的企业客户案例，介绍律所 Pillsbury 的首席 AI 官 Oz Benamram 如何借助 AI 让律师复用事务所过往工作成果，同时把法律判断保留在律师手中。它本质上是一篇营销性质的落地故事，价值在于展示知识密集型专业服务中“集体知识检索+人类把关”的 Agent/RAG 应用范式，可作为法律行业 AI 落地的参考样本，但缺乏技术细节与量化效果。",
+      "tags": [
+        "legal-ai",
+        "enterprise-adoption",
+        "knowledge-management",
+        "human-in-the-loop",
+        "openai"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.33,
+      "score_breakdown": {
+        "tech_depth": 0.15,
+        "practical_value": 0.3,
+        "timeliness": 0.6,
+        "community_heat": 0.2,
+        "domain_match": 0.55,
+        "_override": {
+          "practical_value": "原值 0.35 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "title": "The demand for frontier intelligence",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Wed, 02 Dec 2026 20:00:00 GMT",
+      "summary_raw": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "summary": "OpenAI 经济研究团队基于企业使用数据，分析前沿推理模型在商业场景中的采用增长趋势，以及不同岗位和任务类型的使用差异。核心价值在于用真实使用数据刻画推理模型的落地路径，而非单纯性能评测，为判断企业级 AI 需求走向、评估推理模型 ROI 提供实证参考。对关注 AI 商业化与组织采用的研究者和产品决策者值得一读。",
+      "tags": [
+        "frontier-models",
+        "reasoning-models",
+        "enterprise-adoption",
+        "ai-economics",
+        "usage-analysis"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.45,
+      "score_breakdown": {
+        "tech_depth": 0.25,
+        "practical_value": 0.3,
+        "timeliness": 0.8,
+        "community_heat": 0.45,
+        "domain_match": 0.7,
+        "_override": {
+          "practical_value": "原值 0.5 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/leave-a-nest",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "source": "rss",
+      "collected_at": "2026-12-13T08:04:49Z",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Wed, 02 Dec 2026 20:00:00 GMT",
+      "summary_raw": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "summary": "这是 OpenAI 官网发布的一篇客户案例，讲述日本 Leave a Nest 公司 CIO George Yoshida 使用一款名为“dot”的 AI 设备（或助手）在研讨会前一天发现过时幻灯片，并在 Slack 中处理 IT 请求。内容属于营销性质的客户故事，展示 AI 助手在办公协作与 IT 支持场景中的实际应用，技术细节有限，但可了解 OpenAI 企业级产品的落地方式与用户反馈。",
+      "tags": [
+        "openai",
+        "enterprise-ai",
+        "ai-assistant",
+        "workplace-productivity",
+        "customer-story"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.32,
+      "score_breakdown": {
+        "tech_depth": 0.15,
+        "practical_value": 0.3,
+        "timeliness": 0.55,
+        "community_heat": 0.2,
+        "domain_match": 0.5
+      },
+      "analyzed_at": "2026-12-13T08:04:50Z"
+    }
+  ]
+}
