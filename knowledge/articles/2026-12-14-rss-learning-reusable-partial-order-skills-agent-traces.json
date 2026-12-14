@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.17451v1",
+  "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.17451",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-14T08:05:48Z",
+  "analyzed_at": "2026-12-14T08:05:48Z",
+  "organized_at": "2026-12-14T08:08:18Z",
+  "summary": "该论文提出 Reusable Partial-Order Skills (RPOS)，一种从 agent 执行轨迹中联合推断技能边界、技能分配与共享偏序约束的概率模型。它突破了传统将轨迹视为严格序列的假设，允许同一技能内动作存在多种合法顺序、重复与修复，并用半马尔可夫动态规划精确枚举所有可行分段与技能分配。在 TaskBench 与 τ3-Retail 上，RPOS 比全序/序列模型更好地预测未见过的合法动作顺序，且学到的显式技能库使执行器在线 token 消耗降低约 87%，同时满足严格任务成功率的非劣效边界。该工作对 agent 技能复用、轨迹压缩与可解释流程学习有直接参考价值。",
+  "tags": [
+    "agent-traces",
+    "skill-discovery",
+    "partial-order",
+    "probabilistic-model",
+    "token-efficiency"
+  ],
+  "relevance_score": 0.64,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Dongqing Li, Geoff K. Nicholls, Songqi Li, Jeong Lee, Zheqiao Cheng, You Luo, Quyu Kong",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500"
+  }
+}

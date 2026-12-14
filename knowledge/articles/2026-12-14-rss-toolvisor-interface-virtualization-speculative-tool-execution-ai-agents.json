@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.17637v1",
+  "title": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.17637",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-14T08:05:48Z",
+  "analyzed_at": "2026-12-14T08:05:48Z",
+  "organized_at": "2026-12-14T08:08:18Z",
+  "summary": "ToolVisor 提出一种面向 AI Agent 工具调用的\"接口虚拟化\"方案，用于安全地投机执行写操作：不真正写入外部服务、也不复制服务状态，而是把每次写操作的效果记录在会话私有日志中，并合并进后续读响应，使依赖调用能看到投机后的状态。该方案已在微软 Copilot Tuning 生产部署，覆盖 26 个工具服务器的 713 个工具，单租户月调用量达 1228 万次；相比 mock 方案，模型调优通过率从 66.7% 提升到 83.3%，推理时树搜索 pass@1 从 48.6% 提升到 77.0%。值得关注的是它把\"投机执行\"从纯计算扩展到有副作用的真实工具，并给出了精确重建的可行性边界分析。",
+  "tags": [
+    "speculative-execution",
+    "tool-use",
+    "agent-infrastructure",
+    "interface-virtualization",
+    "production-deployment"
+  ],
+  "relevance_score": 0.69,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Suman Nath, Shilpa Prabandham, Leonardo de Oliveira Nunes, Ranveer Chandra, Gabriel Batista de Almeida, Anita Rajan, Prakul Gupta, Aditi Jain, Loc Huynh, Angels de Luis Balaguer, Khushboo Aggarwal, Alina Zaieva, Tusher Chakraborty",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500"
+  }
+}

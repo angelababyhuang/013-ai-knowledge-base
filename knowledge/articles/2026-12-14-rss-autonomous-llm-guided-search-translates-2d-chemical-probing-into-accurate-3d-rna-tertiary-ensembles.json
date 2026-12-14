@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.17689v1",
+  "title": "Autonomous LLM-Guided Search Translates 2D Chemical Probing into Accurate 3D RNA Tertiary Ensembles",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.17689",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-14T08:05:48Z",
+  "analyzed_at": "2026-12-14T08:05:48Z",
+  "organized_at": "2026-12-14T08:08:18Z",
+  "summary": "该论文提出用冻结的大语言模型驱动自主智能体，将高通量2D化学探测得到的核苷酸柔性数据转化为3D距离约束，从而重建RNA三级结构。由于PDB中RNA结构仅约2000个（蛋白近20万），AlphaFold类端到端模型在RNA上失效，作者把生物物理建模重构为LLM引导的约束搜索，智能体自主调用工具完成柔性量化、约束推导与迭代验证。在148个RNA数据集上，生成结构与目标PDB的重原子RMSD最低达3.18Å，并把近三年的手工启发式工程压缩为三个月的自主开发。其价值在于展示LLM智能体在科学发现流程中编排多步推理、从廉价实验数据中挖掘新建模方法的范式意义。",
+  "tags": [
+    "llm-agent",
+    "rna-structure",
+    "scientific-discovery",
+    "tool-use",
+    "biophysics"
+  ],
+  "relevance_score": 0.64,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Tristan Melfi, Irina Espejo Morales, Alan Chen, Alisha N. Jones",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500"
+  }
+}

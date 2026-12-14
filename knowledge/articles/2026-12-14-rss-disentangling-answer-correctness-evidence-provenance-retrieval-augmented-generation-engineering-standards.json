@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.17422v1",
+  "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.17422",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-14T08:05:48Z",
+  "analyzed_at": "2026-12-14T08:05:48Z",
+  "organized_at": "2026-12-14T08:08:18Z",
+  "summary": "该论文指出 RAG 系统常用检索性能和答案正确性来评估，但答案正确并不代表模型能生成软件可验证的引用。作者用 Qwen3-14B 做 2x2 对照实验，发现启用 RAG 后基础模型与领域 SFT 模型的严格答案正确率分别为 83% 和 80%，但端到端溯源成功率却为 90% 和 4%，主要失败原因是 SFT 模型对结构化引用协议遵循不稳定。论文据此把高约束 RAG 的可靠性拆为证据可得性、答案正确性、溯源完整性三层，并提出让模型只返回答案与局部引用 ID、由软件解析正式来源的确定性溯源设计，附带分层评估方法与合成参考实现。",
+  "tags": [
+    "rag",
+    "citation-provenance",
+    "evaluation",
+    "fine-tuning",
+    "traceability"
+  ],
+  "relevance_score": 0.62,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Qingchuan Zhu, Shuyue Tong, Pengju Ren",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500"
+  }
+}

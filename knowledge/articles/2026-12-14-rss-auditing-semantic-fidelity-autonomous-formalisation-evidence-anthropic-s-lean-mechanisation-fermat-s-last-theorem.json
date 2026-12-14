@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.17398v1",
+  "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.17398",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-14T08:05:48Z",
+  "analyzed_at": "2026-12-14T08:05:48Z",
+  "organized_at": "2026-12-14T08:08:18Z",
+  "summary": "这篇论文对 Anthropic 用 Lean 形式化费马大定理的产物做了一次“语义保真度”审计，关注的不只是证明是否正确，还包括中间形式化对象是否忠实表达了原本的数学含义。作者先通过两个探索性案例确定审计协议，再冻结协议，前瞻性地审计 3 个试点和 40 个锚定声明，覆盖陈述、假设、定义、桥接与使用五个维度；随后让 Claude 与 Gemini 在隐藏标签的条件下交叉复评。结果显示，45 个冻结案例均低于严重度 2，扩展案例中 33 个为 N/0、7 个为历史严重度 1，且多为可读性或溯源问题，而非语义错配；三模型在严重度 2 阈值上的一致率为 9/10 至 10/10。该工作为“自主形式化是否可信”提供了可复用的审计方法论，并提示需要把辅助性可读性观察与语义严重度分开报告。",
+  "tags": [
+    "formal-verification",
+    "lean",
+    "semantic-fidelity",
+    "llm-evaluation",
+    "autoformalization"
+  ],
+  "relevance_score": 0.66,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Jim Woodcock",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500"
+  }
+}

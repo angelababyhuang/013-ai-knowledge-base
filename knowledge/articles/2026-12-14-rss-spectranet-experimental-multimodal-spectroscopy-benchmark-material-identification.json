@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.17756v1",
+  "title": "SpectraNet: An Experimental Multimodal Spectroscopy Benchmark for Material Identification",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.17756",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-14T08:05:48Z",
+  "analyzed_at": "2026-12-14T08:05:48Z",
+  "organized_at": "2026-12-14T08:08:18Z",
+  "summary": "SpectraNet 是一个面向材料识别的多模态光谱实验基准，汇集了 241,194 条拉曼、XRD、红外与质谱实验谱图，覆盖 50,046 个材料身份，并构建了带独立查询测量与完整参考库的拉曼/XRD 检索基准。其核心发现颇具警示性：确定性峰匹配在拉曼/XRD 上 Recall@1 约 60-67%，而轻量 CNN 在材料不重叠测试集上明显更差，拉曼-XRD 双编码器接近随机；Claude Opus 4.5、Gemini 2.5 Pro、GPT-5.2 在 840 次开放式识别中仅 19 次（2.26%）被裁定正确。该工作为多模态对齐、检索式识别与基础模型科学应用提供了可追溯的实验评测平台，也揭示了当前 LLM 在真实光谱材料鉴定上的严重短板。",
+  "tags": [
+    "multimodal-benchmark",
+    "spectroscopy",
+    "materials-science",
+    "retrieval",
+    "llm-evaluation"
+  ],
+  "relevance_score": 0.61,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Yijun Gu, Jingyun Yang, Yongtao Liu, Haozhe Wang",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500"
+  }
+}
