@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.22966v1",
+  "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.22966",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-16T08:03:53Z",
+  "analyzed_at": "2026-12-16T08:03:54Z",
+  "organized_at": "2026-12-16T08:06:31Z",
+  "summary": "该论文提出一个面向长周期机械设计的证据约束多智能体框架，用主设计智能体协调 CAD 建模与 CAE 分析智能体，并通过 MCP 桥接 Autodesk Inventor 与 ANSYS Workbench。核心创新是把 RAG 检索证据、参数来源与生命周期、依赖感知的递归失效标记、代码级硬门控从提示词约束升级为可审计的结构性机制，从而阻止过期参数向下游传播。实验显示递归失效机制将陈旧值泄漏降低 86.9% 且无误报，代码门控把错误工具调用序列成功率从 9.2% 降至 2.6%，对工程 Agent 的可审计性与可靠性设计有直接参考价值。",
+  "tags": [
+    "multi-agent",
+    "llm-agents",
+    "auditability",
+    "cad-cae",
+    "mcp"
+  ],
+  "relevance_score": 0.6,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Haoxuan Liu, Mingjiu Yang, Yaxuan Bo, Xuesong Shen, Liyuan Jiang, Ming Kong",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500"
+  }
+}

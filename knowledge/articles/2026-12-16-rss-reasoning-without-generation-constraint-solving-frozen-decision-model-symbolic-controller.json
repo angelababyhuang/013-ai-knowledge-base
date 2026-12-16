@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.23085v1",
+  "title": "Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.23085",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-16T08:03:53Z",
+  "analyzed_at": "2026-12-16T08:03:54Z",
+  "organized_at": "2026-12-16T08:06:31Z",
+  "summary": "该论文提出一种不生成文本的推理范式：冻结的 4B 决策模型只输出对候选选项的校准概率分布，由符号控制器维护状态、调度查询并锁定/擦除答案，再结合逐题校准与置信度排序解码（类似掩码扩散的自适应解掩码）求解多步约束问题。在 60 道 9×9 数独上解出 15 题，而 one-shot 与 Qwen3-4B 长链推理均为 0；ZebraLogic 上把 one-shot 从 27/200 提升到 61/200，但仍不及带思考的 Qwen3-4B。其价值在于证明“判别式决策 + 符号控制”可作为生成式推理的低成本替代路线，并量化了单位列表提示与读出头的贡献。",
+  "tags": [
+    "constraint-solving",
+    "symbolic-controller",
+    "decision-model",
+    "calibrated-decoding",
+    "llm-reasoning"
+  ],
+  "relevance_score": 0.63,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Deepak Babu Piskala",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500"
+  }
+}

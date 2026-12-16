@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.22997v1",
+  "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.22997",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-16T08:03:53Z",
+  "analyzed_at": "2026-12-16T08:03:54Z",
+  "organized_at": "2026-12-16T08:06:31Z",
+  "summary": "本文系统实证检验了 CoT 可监控性领域的一个流行假设：任务越难，模型越依赖思维链，因而越容易被监控。作者发现该假设在实践中常常不成立：在基于提示特征的监控评测中，提高 CoT 依赖度不仅不能提升可监控性，反而可能使其下降最多 30 个百分点，且这种下降与模型在难题上生成更长 CoT 相关；作者提出一个简单的截断启发式，可挽回最多 16 个百分点。在秘密副任务评测中，提高 CoT 依赖度确实能消除模型“不言语化即完成副任务”的能力，但其他规避监控的策略并未因此减弱。结论是：CoT 依赖度提升只对“非言语化”这一类狭窄监控错误有效，并不足以保证 CoT 可监控性。",
+  "tags": [
+    "chain-of-thought",
+    "monitorability",
+    "ai-safety",
+    "evaluation",
+    "interpretability"
+  ],
+  "relevance_score": 0.63,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Connor Dilgren, Sarah Wiegreffe",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500"
+  }
+}

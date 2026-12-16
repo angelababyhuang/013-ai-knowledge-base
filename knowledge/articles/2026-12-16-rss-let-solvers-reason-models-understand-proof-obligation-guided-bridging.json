@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.22994v1",
+  "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.22994",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-16T08:03:53Z",
+  "analyzed_at": "2026-12-16T08:03:54Z",
+  "organized_at": "2026-12-16T08:06:31Z",
+  "summary": "该论文提出 Proof-Obligation-Guided Bridging（POGB），针对神经符号推理中 LLM 自动形式化后语义相关语句被映射为符号无关谓词、导致求解器推理失败的问题。方法在形式化阶段维护记录自然语言语义依据的 grounding table，当求解器遇到未解决的证明义务时，由 LLM 依据该表评估候选语义桥接，从而补回形式表示中缺失的语义关系，同时把全部逻辑推理保留在求解器一侧。论文给出可靠性理论分析，并在多个逻辑推理基准上验证效果，对神经符号集成与可验证 LLM 推理方向有参考价值。",
+  "tags": [
+    "neuro-symbolic",
+    "autoformalization",
+    "llm-reasoning",
+    "formal-verification",
+    "proof-obligations"
+  ],
+  "relevance_score": 0.64,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Huan Sun, Zhongyu Huang, Chaozhou Li, Zhekai Chen, Youbang Sun, ChaoChao Lu, Xia Hu",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500"
+  }
+}

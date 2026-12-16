@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.22969v1",
+  "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.22969",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-16T08:03:53Z",
+  "analyzed_at": "2026-12-16T08:03:54Z",
+  "organized_at": "2026-12-16T08:06:31Z",
+  "summary": "SkillRefiner 提出一种离线技能精炼方法：不再依赖可重放环境或在线 rollout，而是从已部署 Agent 的历史执行轨迹与结果中挖掘改进信号。它先对长轨迹做摘要，聚类反复出现的行为与失败模式，再针对每个簇生成定向编辑——成功簇强化有效行为，失败簇产出护栏与流程修正，并用证据校验。在表格操作、数学推理和真实 PR 评审三类任务上均优于 LLM 与人工编写的技能，且精炼 token 消耗比对比方法少 1.4–42 倍，对无法重放环境的生产 Agent 场景很有参考价值。",
+  "tags": [
+    "agent-skills",
+    "offline-learning",
+    "trace-mining",
+    "skill-refinement",
+    "self-improvement"
+  ],
+  "relevance_score": 0.63,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Anirudh Khatry, Calvin Smith, Greg Durrett, Isil Dillig, Graham Neubig",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500"
+  }
+}

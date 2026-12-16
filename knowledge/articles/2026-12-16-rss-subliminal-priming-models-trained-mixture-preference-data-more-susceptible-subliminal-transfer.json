@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.23123v1",
+  "title": "Subliminal Priming: Models Trained on Mixture Preference Data are More Susceptible to Subliminal Transfer",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.23123",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-16T08:03:53Z",
+  "analyzed_at": "2026-12-16T08:03:54Z",
+  "organized_at": "2026-12-16T08:06:31Z",
+  "summary": "该论文研究「潜意识学习」（subliminal learning）的数据成本问题：以往通过语义无关数据（如数字序列）从教师模型向学生模型迁移行为特质，通常需要上万条唯一数据。作者提出「潜意识预激活」（subliminal priming）机制——先用 50 个偏好不同物品的教师模型混合数字数据微调，再接入目标特质教师，在 Llama-3.1-8B 与 Qwen2.5-7B 上把所需数据量降低 10 倍以上，且一次预激活可同时降低多个目标特质的阈值。激活空间分析显示所有有偏教师的偏移向量对齐到共享偏好方向，预激活缓慢累积该分量、安装阶段快速放大。这揭示了模型对潜意识迁移的易感性取决于其微调历史，对数据投毒防御与模型安全评估有直接启示。",
+  "tags": [
+    "subliminal-learning",
+    "model-finetuning",
+    "activation-analysis",
+    "data-poisoning",
+    "llm-safety"
+  ],
+  "relevance_score": 0.64,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Yitian Sun, Yuxiao Li",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500"
+  }
+}
