@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.25198v1",
+  "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.25198",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-17T08:04:10Z",
+  "analyzed_at": "2026-12-17T08:04:11Z",
+  "organized_at": "2026-12-17T08:07:49Z",
+  "summary": "该论文研究如何让一个生成评分细则（rubric）的 Agent 通过经验自我改进，以自动化替代 PaperBench 中昂贵的人工专家标注。方法从极简的单轮生成器出发，由编辑模块提出对共享生成策略的修订（模型权重固定），并用验证门控只接受在 Code Development 投影分数校准、需求覆盖率与匹配叶子一致性三项指标上提升的候选。在 20 篇论文的固定划分上 30 轮内接受 4 次更新，最终在 330 份留出提交上把 MAE 从 0.1276 降到 0.0943、Spearman 从 0.8269 升到 0.8950，说明验证门控的自改进可产出可迁移的评分策略。",
+  "tags": [
+    "self-improving-agents",
+    "rubric-generation",
+    "paper-reproduction",
+    "agent-evaluation",
+    "prompt-optimization"
+  ],
+  "relevance_score": 0.62,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Zheng Zhang, Dewei Feng, Kefei Wang, Ruijie Xi, Xiaoshan Lin, Balakrishnan Varadarajan",
+    "published": "Thu, 17 Dec 2026 00:00:00 -0500"
+  }
+}

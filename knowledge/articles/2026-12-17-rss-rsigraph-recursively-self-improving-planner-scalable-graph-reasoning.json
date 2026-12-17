@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.25152v1",
+  "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.25152",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-17T08:04:10Z",
+  "analyzed_at": "2026-12-17T08:04:11Z",
+  "organized_at": "2026-12-17T08:07:49Z",
+  "summary": "RSIGraph 针对 LLM 在图算法任务上随图规模与拓扑复杂度上升而失效的问题，提出一种递归自我改进的规划器：它根据执行反馈迭代演化显式的 agent 技能，生成任务感知的图划分与子图级问题分解，再交由专门 agent 局部推理、由主 agent 融合跨子图信息重建全局解。其价值在于把「如何切分与分解」本身变成可学习、可演化的对象，而非固定启发式，从而在更大规模实例上保持全局推理所需的结构关系。",
+  "tags": [
+    "graph-reasoning",
+    "multi-agent",
+    "self-improving",
+    "task-decomposition",
+    "llm-planning"
+  ],
+  "relevance_score": 0.6,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Amal Alamri, Jiaming Cui",
+    "published": "Thu, 17 Dec 2026 00:00:00 -0500"
+  }
+}

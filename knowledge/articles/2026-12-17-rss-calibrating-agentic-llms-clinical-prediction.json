@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.25160v1",
+  "title": "Calibrating Agentic LLMs for Clinical Prediction",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.25160",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-17T08:04:10Z",
+  "analyzed_at": "2026-12-17T08:04:11Z",
+  "organized_at": "2026-12-17T08:07:49Z",
+  "summary": "该论文聚焦 agentic LLM 在临床预测中的校准（calibration）问题：现有研究多关注区分度（discrimination），而预测概率能否准确反映绝对临床风险仍缺乏系统分析，这限制了其在治疗决策等高风险场景的落地。作者给出条件性理论分析，说明 agent 架构、任务知识与工具调用如何影响校准，并提出 C²Align 框架，通过对齐任务同质 agent 集成与临床任务启发式 agent 两条分支，配合区分度-校准感知损失来优化校准。在 MIMIC-III/IV 四个临床基准及独立医院 TJH 队列上验证了校准提升且区分度不降，为可信临床 agent 提供了理论与基准参考。",
+  "tags": [
+    "agentic-llm",
+    "calibration",
+    "clinical-prediction",
+    "medical-ai",
+    "llm-evaluation"
+  ],
+  "relevance_score": 0.64,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Zheqi Lv, Fuying Ding, Meihan Wei, Haoyang Li, Christos Faloutsos, Fei Wang, Chengxi Zang",
+    "published": "Thu, 17 Dec 2026 00:00:00 -0500"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.25630v1",
+  "title": "AgenticGlobalizer: LLM-Assisted Recovery of Global Constraints from MIP Models",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.25630",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-17T08:04:10Z",
+  "analyzed_at": "2026-12-17T08:04:11Z",
+  "organized_at": "2026-12-17T08:07:49Z",
+  "summary": "该论文提出 AgenticGlobalizer：用 LLM 智能体循环读取 MPS 格式的 MIP 模型与求解器日志，自动归纳出可复用的确定性规则，把线性化模型反编译为使用全局约束、对称性破除和预求解化简的 MiniZinc 模型，并用 Lean 形式化证明每条规则的可靠性。规则生成后无需再调用 LLM，解由精确有理数校验。在 MIPLIB 2017 开放问题上关闭 24 个问题，改进 8 个最优解与 81 个下界，展示了 LLM 辅助建模与形式化验证结合的潜力。",
+  "tags": [
+    "llm-agents",
+    "constraint-programming",
+    "mip",
+    "formal-verification",
+    "model-reformulation"
+  ],
+  "relevance_score": 0.64,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Jip J. Dekker, Edward Lam, Pierre Le Bodic, Peter J. Stuckey, Allen Z. Zhong",
+    "published": "Thu, 17 Dec 2026 00:00:00 -0500"
+  }
+}

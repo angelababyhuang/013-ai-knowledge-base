@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.25449v1",
+  "title": "Learning Latent Specifications from Structural Peers",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.25449",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-17T08:04:10Z",
+  "analyzed_at": "2026-12-17T08:04:11Z",
+  "organized_at": "2026-12-17T08:07:49Z",
+  "summary": "该论文提出一种神经符号方法，从代码库中结构相似的实现（structural peers）推断未文档化的潜在规范：先用符号程序分析聚类结构对等体，再由 LLM agent 综合对等体、文档与领域知识，判断实现差异是合理变体还是偏离意图的缺陷。在 wolfSSH 固定版本上召回 5/5 CVE 与 72.8% 的上游修复缺陷，显著优于无结构 LLM 基线的 4/5 与 47.2%，展示了用代码库内部一致性替代缺失规范来检测功能缺陷的可行性。",
+  "tags": [
+    "specification-inference",
+    "neuro-symbolic",
+    "llm-agents",
+    "program-analysis",
+    "bug-detection"
+  ],
+  "relevance_score": 0.61,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Leyi Cui, Saikat Chakraborty, Madanlal Musuvathi, Sarah Fakhoury",
+    "published": "Thu, 17 Dec 2026 00:00:00 -0500"
+  }
+}

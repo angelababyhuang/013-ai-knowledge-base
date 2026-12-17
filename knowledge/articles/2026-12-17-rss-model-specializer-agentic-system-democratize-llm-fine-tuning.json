@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.25603v1",
+  "title": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.25603",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-17T08:04:10Z",
+  "analyzed_at": "2026-12-17T08:04:11Z",
+  "organized_at": "2026-12-17T08:07:49Z",
+  "summary": "该论文提出 Model Specializer，一个面向领域专家（生物医学、法律、气候等）的 agentic 系统，通过自然语言交互完成 LLM 微调全流程：自动数据分析、数据划分、指标选择、基线评估，再路由到 SFT 或自动提示优化（APO）。其核心创新是用状态门控的验证步骤约束 agent 行为，在 150 次对抗性模拟用户测试中把失败率从 15% 降到 5%，并在 14 个数据集上使开放模型平均提升 11.7 个百分点、API 模型提升 7.5，达到人类 ML 专家配置水平。值得关注的是它把\"方法学正确性\"而非仅\"配置便利\"作为 agent 的设计目标，为低代码微调提供了可验证的范式。",
+  "tags": [
+    "agentic-system",
+    "llm-fine-tuning",
+    "automated-ml",
+    "verification",
+    "prompt-optimization"
+  ],
+  "relevance_score": 0.62,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Chufan Gao, Timo Kohlberger, Tiffany Chen, Maddie Traverse, Fayaz Jamil, Liron Yatziv, Dave Steiner, Mike Schaekermann, Yun Liu, Tiya Tiyasirichokchai, Shravya Shetty, Kavi Goel, Dale Webster, Avinatan Hassadim, Yossi Matias, Katherine Chou, Quang Duong, Daniel Golden, Peggy Bui",
+    "published": "Thu, 17 Dec 2026 00:00:00 -0500"
+  }
+}

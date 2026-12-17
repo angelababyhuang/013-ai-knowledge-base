@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.25471v1",
+  "title": "Can LLMs Plan Without PDDL Post-Training?",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.25471",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-17T08:04:10Z",
+  "analyzed_at": "2026-12-17T08:04:11Z",
+  "organized_at": "2026-12-17T08:07:49Z",
+  "summary": "该论文直接检验一个被广泛假设的问题：LLM 在经典规划（PDDL）上的能力提升是否依赖 PDDL 专属的后训练数据。作者审计了 Olmo 3 系列（7B/32B）的公开基座与后训练语料，确认 IPC 2023 学习赛道任务在训练数据中无匹配，后训练提示中仅两条含 PDDL 且与解题无关；但在 977 个任务上，7B 推理模型平均解决 21.9%（基座 0.0%、直接回答模型 0.4%），32B 从 0.6% 升至 49.4%。结论是通用 CoT 监督与 RL 后训练即可带来显著规划增益，无需 PDDL 专项训练，对规划基准评测的公平性与数据污染讨论有直接价值。",
+  "tags": [
+    "pddl-planning",
+    "post-training",
+    "chain-of-thought",
+    "data-contamination",
+    "reasoning-models"
+  ],
+  "relevance_score": 0.64,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Augusto B. Corr\\^ea, Alexander Tuisov, Alexander Shleyfman, Andr\\'e G. Pereira",
+    "published": "Thu, 17 Dec 2026 00:00:00 -0500"
+  }
+}

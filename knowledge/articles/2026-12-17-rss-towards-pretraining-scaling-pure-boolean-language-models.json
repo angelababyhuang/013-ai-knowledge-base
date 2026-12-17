@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.25444v1",
+  "title": "Towards Pretraining and Scaling Pure Boolean Language Models",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.25444",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-17T08:04:10Z",
+  "analyzed_at": "2026-12-17T08:04:11Z",
+  "organized_at": "2026-12-17T08:07:49Z",
+  "summary": "BoolGPT 探索用纯布尔逻辑电路替代 Transformer 中的稠密线性层：主干全部由四输入 LUT-4 门构成，仅用整数与位运算、无浮点参数，训练时通过近似梯度传播与按 token 分块累积证据来原地重连门与更新真值表。作者在 FineWeb 上从零预训练至 20M token、155M 门规模，验证了随数据与电路规模的一致扩展性，并比浮点训练降低 72.5% 峰值显存（4.18 GiB）。该工作为离散逻辑直接预训练语言模型提供了首个可扩展的实证路径，值得关注其内存效率与硬件友好性。",
+  "tags": [
+    "boolean-circuits",
+    "discrete-training",
+    "pretraining",
+    "memory-efficiency",
+    "scaling-laws"
+  ],
+  "relevance_score": 0.63,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Huzi Cheng, Jiachen Zhao",
+    "published": "Thu, 17 Dec 2026 00:00:00 -0500"
+  }
+}

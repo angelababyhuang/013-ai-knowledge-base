@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.25625v1",
+  "title": "Aligning scientific language-model agents at methodological decision points",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.25625",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-17T08:04:10Z",
+  "analyzed_at": "2026-12-17T08:04:11Z",
+  "organized_at": "2026-12-17T08:07:49Z",
+  "summary": "该论文指出，基于 LLM 的科研智能体即使选错方法也能跑通流程并给出看似合理的结果，导致数值严重错误与科学误读；这种错配随真实使用而放大，表面可行但科学上不恰当的方法会压过正确选项。作者从文献中挖掘领域特定、确定性的可执行检查作为科学最佳实践，并在 LLM 权重层面针对方法决策点做监督微调，在长上下文下显著提升正确方法选择率，优于同等训练轨迹与梯度步数下的标准拒绝采样微调。",
+  "tags": [
+    "scientific-agents",
+    "llm-alignment",
+    "fine-tuning",
+    "method-selection",
+    "agent-reliability"
+  ],
+  "relevance_score": 0.62,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Matthew Cox, Bowen Deng, Bohan Li, Abhirup Patra, Anirban Chandra, Detlef Hohl, Ju Li, Rafael G\\'omez-Bombarelli, Connor W. Coley",
+    "published": "Thu, 17 Dec 2026 00:00:00 -0500"
+  }
+}

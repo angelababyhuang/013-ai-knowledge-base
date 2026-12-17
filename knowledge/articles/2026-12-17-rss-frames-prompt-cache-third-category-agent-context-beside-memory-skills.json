@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.25352v1",
+  "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.25352",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-17T08:04:10Z",
+  "analyzed_at": "2026-12-17T08:04:11Z",
+  "organized_at": "2026-12-17T08:07:49Z",
+  "summary": "这篇论文提出把 prompt cache 视为 agent 上下文的第三类对象（Frames），与 Memory（知道什么）和 Skills（怎么做）并列。作者基于单个开发者生产环境中 206,753 次模型调用、14,022 个会话的实测数据发现：89.9% 的 prompt token 来自缓存命中，但仅占 9.3% 的缓存写入却消耗了 54-68% 的输入成本，而常规命中率仪表盘会掩盖这一成本结构。Frame 被定义为具名、版本化、字节稳定的 prompt 前缀，附带共享与生命周期策略、逐调用成本与重置账本，以及可在历史流量上回放评估策略变更的机制，以 FRAME.md 形式由用户声明式管理。",
+  "tags": [
+    "prompt-caching",
+    "agent-context",
+    "cost-optimization",
+    "llm-agents",
+    "context-management"
+  ],
+  "relevance_score": 0.64,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Bing Dai, Junlin Liu",
+    "published": "Thu, 17 Dec 2026 00:00:00 -0500"
+  }
+}
