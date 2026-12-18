@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.27557v1",
+  "title": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.27557",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-18T08:04:01Z",
+  "analyzed_at": "2026-12-18T08:04:02Z",
+  "organized_at": "2026-12-18T08:06:13Z",
+  "summary": "Refit 提出用 LLM 自动完成 MAPF（多智能体路径规划）算法对新智能体模型的适配：给定一个留出单一决策函数的 MAPF 算法实现和描述智能体的代码，LLM 在固定进化循环中反复生成并优化该决策函数。实验覆盖多种 MAPF 算法与仓库机器人模型（含一个开发期留出的模型），生成的规划器在成功率上匹配或超越现有最强方案，仅手工调优的 MAPF-LNS2 在小规模车队上更强。该工作把 LLM 代码生成与进化搜索结合用于算法适配，为减少人工移植成本提供了可复用的范式。",
+  "tags": [
+    "llm-code-generation",
+    "multi-agent-path-finding",
+    "evolutionary-search",
+    "algorithm-adaptation",
+    "warehouse-robotics"
+  ],
+  "relevance_score": 0.64,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Eyal Weiss, Yulun Zhang, Philip Huang, He Jiang, Jiaoyang Li",
+    "published": "Fri, 18 Dec 2026 00:00:00 -0500"
+  }
+}

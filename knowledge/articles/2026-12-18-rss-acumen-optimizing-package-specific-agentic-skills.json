@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.27552v1",
+  "title": "acumen: optimizing package-specific agentic skills",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.27552",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-18T08:04:01Z",
+  "analyzed_at": "2026-12-18T08:04:02Z",
+  "organized_at": "2026-12-18T08:06:13Z",
+  "summary": "该论文提出 acumen 框架，用于为特定软件包开发并迭代优化 agent skills（写给编码 agent 的指令文档），核心问题是：现成的技能文档是否真的能提升 agent 表现、agent 是否会主动加载它们。作者在生物信息学 Python 包 decoupler 上做了实证：单次提示生成的技能相比无技能基线没有显著提升，而经 acumen 迭代优化后的技能把跨 7 个模型的平均任务成功率从 54% 提升到 93%、技能加载率从 45% 提升到 85%，且未增加单次运行成本；结果还强烈依赖用于优化的模型（GPT-6 Astra 优化出的技能仅达 62%）。这为“如何量化验证并分发可靠的包级技能”提供了可复用的方法论。",
+  "tags": [
+    "agent-skills",
+    "coding-agents",
+    "skill-optimization",
+    "evaluation-framework",
+    "scientific-software"
+  ],
+  "relevance_score": 0.64,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Pau Badia-i-Mompel, Severin Dicks, Tim Treis, Fabian J. Theis, Anshul Kundaje",
+    "published": "Fri, 18 Dec 2026 00:00:00 -0500"
+  }
+}

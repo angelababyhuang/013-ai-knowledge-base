@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.27736v1",
+  "title": "Inference Scaling",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.27736",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-18T08:04:01Z",
+  "analyzed_at": "2026-12-18T08:04:02Z",
+  "organized_at": "2026-12-18T08:06:13Z",
+  "summary": "该论文提出一种免训练的推理时扩展算法 Inference Scaling：将生成过程组织为多阶段，每阶段并行探索候选前缀，用基础补全对前缀打分并中途剪枝，同时保留一条已评分的完整响应，从而避免从零重新发现强续写。它只依赖整条响应级分数，可统一接入 verifier、奖励模型或模型内部信号，理论上通过保留完整响应抑制多阶段漂移并给出有限样本保证。在 1.5B–35B 多个开源模型与七个数学、代码、科学基准上，它优于 Best-of-N、Beam Search、Suffix MH 等基线，在不更新权重的情况下达到或超过同起点 RL 模型，竞赛数学最高提升 18.3 个百分点。",
+  "tags": [
+    "test-time-scaling",
+    "inference-compute",
+    "search-and-sampling",
+    "reward-models",
+    "llm-reasoning"
+  ],
+  "relevance_score": 0.69,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Xiangyu Chang, Min Zhao, Zichun Ye, Zili Wang, Jianhai Luan, Yanzhi Yi, Jinye Du, Zuohe Zheng, Renwei Zhang, Xinwei Hu",
+    "published": "Fri, 18 Dec 2026 00:00:00 -0500"
+  }
+}

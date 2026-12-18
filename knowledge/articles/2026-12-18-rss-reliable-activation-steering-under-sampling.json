@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.27282v1",
+  "title": "Reliable Activation Steering under Sampling",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.27282",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-18T08:04:01Z",
+  "analyzed_at": "2026-12-18T08:04:02Z",
+  "organized_at": "2026-12-18T08:06:13Z",
+  "summary": "该论文指出激活引导（activation steering）在重复采样下存在严重的尾部风险：现有方法多基于静态数据推导干预方向，且只在单次响应上评估，掩盖了低概率失败在部署规模下的累积影响。作者评测六种引导方法后发现其可靠性不足，且加大引导强度会损害自由形式回答质量。为此提出用强化学习在采样响应分布上联合优化引导方向与逐 token 调整强度的轻量 MLP，在保持良性输入行为的同时，将同一提示八次独立采样全部成功的概率从 30.1% 提升至 85.6%（拒绝移除）和从 64.8% 提升至 81.0%（MASK 诚实性）。",
+  "tags": [
+    "activation-steering",
+    "reinforcement-learning",
+    "llm-reliability",
+    "tail-risk",
+    "model-control"
+  ],
+  "relevance_score": 0.66,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Kristiyan Sakalyan, Niklas Herbster, Tommaso Tosato, Gauthier Gidel, Leo Schwinn",
+    "published": "Fri, 18 Dec 2026 00:00:00 -0500"
+  }
+}

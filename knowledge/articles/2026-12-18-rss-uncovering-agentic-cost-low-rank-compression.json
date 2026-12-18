@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.27611v1",
+  "title": "Uncovering the Agentic Cost of Low-Rank Compression",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.27611",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-18T08:04:01Z",
+  "analyzed_at": "2026-12-18T08:04:02Z",
+  "organized_at": "2026-12-18T08:06:13Z",
+  "summary": "该论文提出 LACE 评测框架，系统考察低秩分解压缩对 LLM Agent 五项能力（工作流生成、工具调用、复杂指令遵循、长上下文理解、交互式真实应用）的影响。实验发现压缩会显著损害 Agent 能力，尤其在长上下文与交互场景；行为分析显示压缩模型无法复用历史信息、重复失败动作，注意力权重分布也偏离全模型。作者进一步提出 AttnAlign，通过在解码时对齐注意力分布来缓解性能损失，且不增加参数或推理开销。",
+  "tags": [
+    "low-rank-compression",
+    "agent-evaluation",
+    "attention-alignment",
+    "model-compression",
+    "llm-agents"
+  ],
+  "relevance_score": 0.66,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Daniel Agyei Asante, Yang Li",
+    "published": "Fri, 18 Dec 2026 00:00:00 -0500"
+  }
+}
