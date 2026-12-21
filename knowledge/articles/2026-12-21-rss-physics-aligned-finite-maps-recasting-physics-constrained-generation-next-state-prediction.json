@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.29840v1",
+  "title": "Physics-aligned finite maps: Recasting physics-constrained generation as next-state prediction",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.29840",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-21T08:04:58Z",
+  "analyzed_at": "2026-12-21T08:04:58Z",
+  "organized_at": "2026-12-21T08:07:15Z",
+  "summary": "该论文提出 Physics-Aligned Finite Maps（PAFM），把物理约束生成从「训练时平衡生成损失与物理损失」改为「逐步下一状态预测」：每一步先在自由物理坐标上向数据分布推进，再用已知物理约束补全为可行场，使两个目标在每个 teacher 状态上天然兼容。作者用由粗到细的热桥构造先验到数据的序列，并把离线物理补全蒸馏为轻量转移恢复网络以抑制 rollout 漂移，无需在推理中反复求解物理方程。三个基准上实现低物理残差、有竞争力的分布保真度与毫秒级推理，对科学仿真与逆问题生成有参考价值。",
+  "tags": [
+    "physics-constrained-generation",
+    "generative-modeling",
+    "scientific-computing",
+    "next-state-prediction",
+    "distillation"
+  ],
+  "relevance_score": 0.6,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Yibo Lyu, Kun Zhan",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500"
+  }
+}

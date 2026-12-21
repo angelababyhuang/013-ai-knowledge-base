@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.29783v1",
+  "title": "Cut Generation with Large Language Models and Formal Verification",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.29783",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-21T08:04:58Z",
+  "analyzed_at": "2026-12-21T08:04:58Z",
+  "organized_at": "2026-12-21T08:07:15Z",
+  "summary": "该论文提出神经符号割平面生成框架 NSCG，用 LLM 自动设计割平面族及其分离算法，并借助 Lean 4 形式化验证保证每条割的数学有效性，从而避免无效割进入求解器。作者在容量约束车辆路径问题（CVRP）与最大边不相交路径问题上验证，生成的割可提升 Gurobi 求解效率，经求解器反馈迭代后甚至可与 CVRP 成熟分离器竞争。其价值在于把 LLM 的生成能力与形式化证明的可靠性结合，为优化求解器中的割平面自动发现提供了可验证的新范式。",
+  "tags": [
+    "llm-for-optimization",
+    "formal-verification",
+    "cutting-planes",
+    "neuro-symbolic",
+    "lean4"
+  ],
+  "relevance_score": 0.67,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Yuan Sun, Andreas T. Ernst, Xiaodong Li, Angus Kenny, Simon Bowly",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500"
+  }
+}

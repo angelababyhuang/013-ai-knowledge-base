@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.29806v1",
+  "title": "DuoGate: Action and Context Control for Reliable Language Agents",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.29806",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-21T08:04:58Z",
+  "analyzed_at": "2026-12-21T08:04:58Z",
+  "organized_at": "2026-12-21T08:07:15Z",
+  "summary": "DuoGate 是一个面向 LLM Agent 的框架，针对 Agent 未真正执行任务所需动作却报告成功的问题，将动作控制与选择性上下文自适应结合起来。动作分支用执行证据校验候选动作并引导恢复，同时保留纠错反馈；上下文分支则通过反思与筛选流程，决定哪些经验值得写入 playbook。在 AppWorld、τ²-Bench 和 Terminal-Bench 2 上，它的平均完成率均高于自适应上下文基线；其中 AppWorld 任务完成率从 60.7% 提升到 69.2%。该工作说明，执行纠错信号是 Agent 从运行中学习的重要来源。",
+  "tags": [
+    "llm-agents",
+    "action-control",
+    "context-adaptation",
+    "self-reflection",
+    "agent-benchmarks"
+  ],
+  "relevance_score": 0.65,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Han Guo, Mingshi Chen, Pengtao Xie",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500"
+  }
+}

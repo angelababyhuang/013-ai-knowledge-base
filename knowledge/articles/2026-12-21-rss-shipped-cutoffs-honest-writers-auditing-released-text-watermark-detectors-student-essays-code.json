@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.29805v1",
+  "title": "Shipped Cutoffs, Honest Writers: Auditing Released Text-Watermark Detectors on Student Essays and Code",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.29805",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-21T08:04:58Z",
+  "analyzed_at": "2026-12-21T08:04:58Z",
+  "organized_at": "2026-12-21T08:07:15Z",
+  "summary": "该论文对四个公开来源的七种已发布文本水印检测判定规则做了实证审计，测试对象是 AI 聊天机器人出现之前的人类写作——英语学习者的美国学校作文及同学作文、编程竞赛通过提交。结果显示，基于重复 token 对计数的规则对诚实文本的误报率远高于其宣称的参考率（Transformers 规则约 1/50 程序、1/100 作文，而名义值为 1/700），且除 SynthID 外误报随重复度上升；同时发现三个发布缺陷：默认关闭的无效去重开关、把多个 4-gram 映射到同一 seed 的播种函数、忽略长度的阈值。修正后测试在几乎不损失干净作文检出率的前提下消除了大部分超额误报，但小生成器下没有任何规则能检出超过一半的干净水印程序。",
+  "tags": [
+    "text-watermarking",
+    "ai-detection",
+    "false-positive-audit",
+    "benchmark-evaluation",
+    "academic-integrity"
+  ],
+  "relevance_score": 0.61,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Ye Ye, Weicheng Wang",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500"
+  }
+}

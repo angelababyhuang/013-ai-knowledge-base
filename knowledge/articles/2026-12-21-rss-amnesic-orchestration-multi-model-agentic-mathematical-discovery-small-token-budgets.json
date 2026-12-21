@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.29781v1",
+  "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.29781",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-21T08:04:58Z",
+  "analyzed_at": "2026-12-21T08:04:58Z",
+  "organized_at": "2026-12-21T08:07:15Z",
+  "summary": "该论文审计了 809 个长上下文会话（74,175 个规划步骤、123,786 次工具调用）与 44 份跨平台记录，发现长会话失效的根因是“Frame Lock”（框架锁定）：超过 20 万字符后，一次未经验证的压缩就会让后续工具调用减少 32.4%，而自动压缩会把已失效的坐标选择与未证明的不可能性断言复制进每次重启。作者提出 Amnesic Orchestration：在 episode 与模型边界丢弃助手散文，用 1.8k token 的零 LLM Carry 种子、50/50 全量/失忆切分、互不重叠的结构视角、多环代码证伪器与零导入 Lean 4 内核校验，在 Gemini、GPT、Claude、Hermes、Qwen 等模型间协同，85 轮内证明 2,032 条 Lean 定理。其价值在于把“上下文工程”从叙事摘要转向可验证的结构化状态，并给出可复现的失效量化证据。",
+  "tags": [
+    "multi-agent",
+    "context-engineering",
+    "lean4",
+    "theorem-proving",
+    "long-context"
+  ],
+  "relevance_score": 0.65,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "T. J. Barton, DX Research Group",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500"
+  }
+}

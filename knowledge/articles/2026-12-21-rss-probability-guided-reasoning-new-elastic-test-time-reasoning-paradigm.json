@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.29759v1",
+  "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.29759",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-21T08:04:58Z",
+  "analyzed_at": "2026-12-21T08:04:58Z",
+  "organized_at": "2026-12-21T08:07:15Z",
+  "summary": "该论文提出 Probability-Guided Reasoning（PGR）测试时推理范式，核心是用两个按需读取的中间概率信号——答案概率（候选正确的可能性）与路径概率（当前推理路径继续后成功的可能性）——来动态调度测试时算力。它支持单路径控制（推理前候选剪枝、高答案概率提前停止、低路径概率提前判失败）与按路径概率加权的多路径融合，从而适配任意预算，并能找回任何完整路径都未产出的正确答案。作者还给出轻量门控 LoRA 校准器，在不改动冻结主干的情况下修正过度自信的原始概率；在 1.7B 到 816B 的八个模型上，PGR 稳定优于投票基线，部分任务以不到 10% 的 token 达到多数投票精度，或平均 3 倍 token 效率。",
+  "tags": [
+    "test-time-compute",
+    "reasoning",
+    "probability-calibration",
+    "lora",
+    "inference-efficiency"
+  ],
+  "relevance_score": 0.67,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Qinsi Wang, Wei Wen, Hancheng Ye, Jinghan Ke, Yifei Wang, Raghuraman Krishnamoorthi, Hai Helen Li, Yiran Chen, Qi Qian",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500"
+  }
+}

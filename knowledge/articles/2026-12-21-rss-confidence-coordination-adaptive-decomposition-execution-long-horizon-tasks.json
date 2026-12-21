@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.29807v1",
+  "title": "Confidence Coordination: Adaptive Decomposition and Execution of Long-Horizon Tasks",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.29807",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-21T08:04:58Z",
+  "analyzed_at": "2026-12-21T08:04:58Z",
+  "organized_at": "2026-12-21T08:07:15Z",
+  "summary": "CONCORD 框架针对 LLM 长时程任务中「分解粒度」的两难：拆得太细会引入协调与状态传递开销，拆得太粗则单步可靠性下降。它用置信度估计与依赖检查自适应地决定子问题边界，并结合蒙特卡洛树搜索探索多条部分解路径，理论上把子问题规模、执行可靠性与最终准确率、成本关联起来。实验在矩阵连乘这一可调 horizon 与复杂度的基准上，以同等预算达到最佳单体模型两倍的任务长度，说明该思路对长链路 Agent 规划与错误控制有参考价值。",
+  "tags": [
+    "long-horizon-tasks",
+    "task-decomposition",
+    "monte-carlo-tree-search",
+    "confidence-estimation",
+    "llm-planning"
+  ],
+  "relevance_score": 0.62,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Ehsan Latif, Hormoz Shahrzad, Babak Hodjat, Risto Miikkulainen, Elliot Meyerson",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500"
+  }
+}

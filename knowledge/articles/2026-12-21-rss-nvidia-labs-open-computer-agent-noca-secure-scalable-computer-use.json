@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.29645v1",
+  "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.29645",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-21T08:04:58Z",
+  "analyzed_at": "2026-12-21T08:04:58Z",
+  "organized_at": "2026-12-21T08:07:15Z",
+  "summary": "NOCA 是 NVIDIA Labs 开源的计算机使用（computer-use）研究框架，核心主张是把「提议」与「授权」分离：模型只负责提出计划、动作和完成判断，而任务运行时在模型之外决定哪些提议生效、维护任务状态并判定任务是否完成。它通过 OpenShell 沙箱、主机侧凭证隔离、基于已记录观测的完成校验，以及动作与观测绑定和中断后对账（而非重放）来约束副作用范围。在 OSWorld 1.0 上取得 90.8% 平均部分分，OSWorld 2.1 上 83.0% 部分分、44.4% 完全成功率，并在 MyPCBench、WeaveBench 上超过同模型不同 harness 的榜单条目，值得关注的是它把「安全可控的 GUI/Shell 代理」从口号变成了可度量、可复现的工程方案。",
+  "tags": [
+    "computer-use-agent",
+    "agent-security",
+    "sandboxing",
+    "osworld",
+    "agent-runtime"
+  ],
+  "relevance_score": 0.71,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Xuelin Li, Abhishek Pillai, Samir Kumar Nayak, Yuan Chen, Samyak Shrimali, Sanjana Somayajula, Michael Fu, Kris Murphy, Nicola Sessions",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500"
+  }
+}
