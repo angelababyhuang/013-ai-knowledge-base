@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.35957v1",
+  "title": "When Power Is the Limit: Power-Aware Planning for LLM Training and Serving on AMD Instinct GPUs",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.35957",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-23T08:04:40Z",
+  "analyzed_at": "2026-12-23T08:04:40Z",
+  "organized_at": "2026-12-23T08:08:15Z",
+  "summary": "该论文针对数据中心 GPU 被限制在额定功率以下运行这一现实约束，提出一个基于规格书参数与实时遥测数据的功耗模型，可预测 LLM 训练/推理在功率上限下的速度与能耗，并据此构建容量规划器，决定部署多少 GPU、采用何种配置以及各自的上限。在 AMD Instinct MI355X/MI325X 上实测显示，训练场景比“少卡满功率”快 1.21-1.46 倍，推理场景通过将 prompt 处理与 token 生成分组并分别设上限，在 40-70% 功率下全部满足延迟目标，吞吐最高提升 1.76 倍；同一模型还被用于 kernel 生成 agent 的能效目标选择，使 kernel 快 1.17 倍、单次调用能耗降 22%。",
+  "tags": [
+    "power-aware-planning",
+    "llm-serving",
+    "llm-training",
+    "amd-instinct",
+    "capacity-planning"
+  ],
+  "relevance_score": 0.61,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Anshu Raina, Rajesh Poornachandran, Yanyuan Qin, Kailash Gogineni, Ravi Gupta, Shiksha Patel, Peyman Razaghi, Lorri Rao, Yao Fu, Meena Arunachalam, Zhenyu Gu, Emad Barsoum",
+    "published": "Wed, 23 Dec 2026 00:00:00 -0500"
+  }
+}

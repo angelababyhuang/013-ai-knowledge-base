@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.35756v1",
+  "title": "DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.35756",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-23T08:04:40Z",
+  "analyzed_at": "2026-12-23T08:04:40Z",
+  "organized_at": "2026-12-23T08:08:15Z",
+  "summary": "DemandKV 是一个面向多轮 LLM 服务（编码 Agent、工具调用、文档助手）的推理系统，解决 KV 缓存超出 GPU HBM 后卸载到主机 DRAM 导致稠密注意力受 PCIe 带宽拖累的问题。它在冻结权重上使用学习式稀疏注意力，只在 HBM 中保留每 token 每 KV head 68 字节的路由索引（约为 BF16 KV 的 6.6%-13.3%），配合按需分页的 host-GPU 缓存、小容量热缓存和并行取页内核，无需微调即可保持全量 KV 的精度。在 4×H200 上覆盖 27B-109B 的混合、MoE 与稠密模型，SLO 合规容量最高提升 1.81x，goodput 相比 SGLang-HiCache 提升 1.23x-3.39x，是长上下文服务系统设计中值得参考的工程方案。",
+  "tags": [
+    "sparse-attention",
+    "kv-cache",
+    "llm-serving",
+    "offloading",
+    "paged-attention"
+  ],
+  "relevance_score": 0.65,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Chao Fei, Panos Kalnis",
+    "published": "Wed, 23 Dec 2026 00:00:00 -0500"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.35887v1",
+  "title": "Do LLMs Have Research Taste? An Analysis Using BoLeBench",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.35887",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-23T08:04:40Z",
+  "analyzed_at": "2026-12-23T08:04:40Z",
+  "organized_at": "2026-12-23T08:08:15Z",
+  "summary": "该论文提出 BoleBench，一个用“事后结果”来评估 LLM 是否具备“研究品味”（即判断哪个研究方向更值得投入）的基准。方法上，它让多个 agent 在相同算力预算下并行尝试改进同一 ML 基线，再由 LLM 阅读去掉结果信息的尝试描述，预测哪个得分更高，并以实际执行结果作为真值，无需人工标注。基准包含 4,059 对盲测样本、五类研究决策和四个信息层级；结果显示，在存在明显“大胆程度”差异的 AI4AI 任务对上，简单的“选更大胆”启发式反而胜过所有完整描述判断器，最佳判断器在十选一任务中仅 36% 正确率（随机为 10%），说明当前 LLM 的研究品味仍远未成熟。",
+  "tags": [
+    "llm-evaluation",
+    "research-taste",
+    "benchmark",
+    "ai4ai",
+    "recursive-self-improvement"
+  ],
+  "relevance_score": 0.65,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Minglai Yang, Rethvick Sriram Yugendra Babu, Haris Riaz, Kelvin Luu, Renxiong Wang, Kejian Shi, Corey Hu, Razvan-Gabriel Dumitru, Sunjie Hou, Jingxuan Fan, Utkarsh Tyagi, Reza Sanayei, Mian Zhang, Tong Zhao, Daniel Yue Zhang, Ying Liu",
+    "published": "Wed, 23 Dec 2026 00:00:00 -0500"
+  }
+}

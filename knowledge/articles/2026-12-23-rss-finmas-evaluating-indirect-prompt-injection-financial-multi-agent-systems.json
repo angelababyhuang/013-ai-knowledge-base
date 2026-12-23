@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.35728v1",
+  "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.35728",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-23T08:04:40Z",
+  "analyzed_at": "2026-12-23T08:04:40Z",
+  "organized_at": "2026-12-23T08:08:15Z",
+  "summary": "FinMAS 是首个针对金融多智能体系统的间接提示注入安全基准，包含 57 个真实金融任务，覆盖 5 个领域，每个任务都配有注入攻击，并以环境状态的确定性变化作为评分依据。该工作把攻击成功率分解为“可达性”（注入指令是否到达高权限智能体）和“服从性”（该智能体是否执行指令）两个因子，发现多智能体分工虽然降低了可达性，却显著提高了服从性：转述后的指令会被当作可信同事的请求，而非外部数据。在 Claude Sonnet 4 上，攻击成功率从 36% 升至 73%。这一发现说明，多智能体系统的安全性不能由单模型鲁棒性推断，必须针对具体配置实测；现有防御措施只能缓解，无法根除。",
+  "tags": [
+    "prompt-injection",
+    "multi-agent-systems",
+    "security-benchmark",
+    "llm-agents",
+    "financial-ai"
+  ],
+  "relevance_score": 0.66,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Shuquan Wang, Erfan Pirmorad, Jack Ji",
+    "published": "Wed, 23 Dec 2026 00:00:00 -0500"
+  }
+}

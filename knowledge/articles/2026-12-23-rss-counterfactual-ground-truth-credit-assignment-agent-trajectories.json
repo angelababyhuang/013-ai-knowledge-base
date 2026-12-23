@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.35807v1",
+  "title": "Counterfactual Ground Truth for Credit Assignment in Agent Trajectories",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.35807",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-23T08:04:40Z",
+  "analyzed_at": "2026-12-23T08:04:40Z",
+  "organized_at": "2026-12-23T08:08:15Z",
+  "summary": "该论文针对 LLM Agent 强化学习中的信用分配（credit assignment）缺乏直接验证手段的问题，提出用反事实真值（counterfactual ground truth）来评估信用分配方法：在 agent harness 与语言模型边界处重放轨迹，在选定步骤后分叉并由同一策略继续执行，用续跑的经验成功率估计状态价值、用相邻步骤差值估计动作优势。作者发布 CreditBench，覆盖 980 条轨迹、2589 个步骤的价值/优势/成本标签及置信区间，评测 12 种信用分配器（含 9 个 LLM judge）。结论指出：给定最终结果时最好的 judge 仅在 77-79% 承诺步骤上判对优势符号、39% 轨迹中定位到决定成败的步骤，且无一能恢复优势大小；无结果信息时多数 judge 退化为随机。人类步骤正确性标签与归因指标排序一致（Kendall 0.6）但与符号准确率不一致（0.06），说明人类标签适合挑“找责任人”的工具，不适合挑训练信号。",
+  "tags": [
+    "credit-assignment",
+    "agent-trajectories",
+    "llm-judge",
+    "benchmark",
+    "reinforcement-learning"
+  ],
+  "relevance_score": 0.68,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Michael Glass, Shankar Subramanian, Gaetano Rossiello, Kavitha Srinivas, Michael Katz",
+    "published": "Wed, 23 Dec 2026 00:00:00 -0500"
+  }
+}

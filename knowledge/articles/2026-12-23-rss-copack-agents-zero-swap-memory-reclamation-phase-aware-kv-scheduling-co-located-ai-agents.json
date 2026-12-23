@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.35695v1",
+  "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.35695",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-23T08:04:40Z",
+  "analyzed_at": "2026-12-23T08:04:40Z",
+  "organized_at": "2026-12-23T08:08:15Z",
+  "summary": "该论文针对在内存受限的 Linux 主机上同时运行大量有状态 AI Agent 与本地开源 LLM 的场景，指出 Linux swap 与 vLLM 默认策略存在三大瓶颈：空闲 microVM 仍占用宿主进程、LRU 卸载忽略 Agent 生命周期、静态优先级队列导致长上下文请求饥饿。作者提出 CoPack-Agents 原型，通过零 swap 的稀疏 NVMe 增量快照回收、基于 ETA 的分层 KV 驱逐（auto_belady）与 VFT 截止时间调度，在 5 GiB 内存内打包 1024 个 microVM 且零 OOM，并在真实 vLLM 上取得 5.9%–13.2% 的 makespan 改善。值得关注的是它把 Agent 生命周期语义引入 KV 缓存与调度层，并诚实揭示了 vLLM 静态 KV 缓冲的结构性上限。",
+  "tags": [
+    "kv-cache",
+    "agent-scheduling",
+    "memory-management",
+    "vllm",
+    "microvm"
+  ],
+  "relevance_score": 0.65,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Avinash Patnala, Sai Srinivas Somarouthu, Reetu Singh",
+    "published": "Wed, 23 Dec 2026 00:00:00 -0500"
+  }
+}

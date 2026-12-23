@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.35873v1",
+  "title": "Chain-of-Thought Controllability Evaluations are Underelicited",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.35873",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-23T08:04:40Z",
+  "analyzed_at": "2026-12-23T08:04:40Z",
+  "organized_at": "2026-12-23T08:08:15Z",
+  "summary": "该论文指出，当前用于评估模型\"思维链可控性\"（即模型能否按约束改写自身推理形式以规避监控）的评测方法严重低估了模型的真实能力。作者用 GEPA 提示优化、few-shot 以及新提出的参数约束微调（PCFT，仅训练约 1000 个随机 LoRA 参数）在 8 个推理模型上验证：可控性可被大幅激发（如 Kimi K3 从 5% 升至 46%，gpt-oss-20b 在未见约束上从 1% 升至 39%）。更关键的是，被激发的可控性会显著削弱 CoT 监控的检测率（82%→50%），说明现有安全评测会高估 CoT 监控的可靠性，对安全评估方法论有直接警示意义。",
+  "tags": [
+    "chain-of-thought",
+    "monitoring",
+    "safety-evaluation",
+    "capability-elicitation",
+    "lora-finetuning"
+  ],
+  "relevance_score": 0.66,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Sebastian Prasanna, Arun Jose, Jurgis Kemeklis",
+    "published": "Wed, 23 Dec 2026 00:00:00 -0500"
+  }
+}
