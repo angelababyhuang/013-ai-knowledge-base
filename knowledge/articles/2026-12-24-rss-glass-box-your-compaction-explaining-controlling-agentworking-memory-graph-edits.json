@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.37982v1",
+  "title": "Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.37982",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-24T08:04:25Z",
+  "analyzed_at": "2026-12-24T08:04:26Z",
+  "organized_at": "2026-12-24T08:07:13Z",
+  "summary": "该论文提出把 Agent 的交互历史建模为图结构，用可解释的图编辑操作（删除、合并、重写节点）替代黑盒式的上下文压缩，从而显式追踪不同压缩方法保留、丢弃和合并了哪些信息。作者训练一个基于教师选择编辑的风险模型，在每一步决定删/合并哪些节点，并通过调整停止点比较不同记忆保留比例下的成本与任务成功率。在 38 道 BFCL 匹配题上，学习到的图编辑策略比全历史基线少用 33%–39% 的累计执行器 token，同时成功率持平甚至略高（27 vs 25）。其价值在于把上下文压缩从“只看长度和成功率”推进到可解释、可控制的信息选择层面。",
+  "tags": [
+    "context-compaction",
+    "agent-memory",
+    "graph-editing",
+    "interpretability",
+    "token-efficiency"
+  ],
+  "relevance_score": 0.62,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Bofeng Cao, Ruqi Yang, Jiatong Yan, Li Lucy, Shixiao Liang, Haotian Ma",
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500"
+  }
+}

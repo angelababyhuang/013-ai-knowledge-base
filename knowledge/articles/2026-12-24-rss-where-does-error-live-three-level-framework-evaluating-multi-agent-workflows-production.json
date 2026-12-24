@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.38007v1",
+  "title": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.38007",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-24T08:04:25Z",
+  "analyzed_at": "2026-12-24T08:04:26Z",
+  "organized_at": "2026-12-24T08:07:13Z",
+  "summary": "该论文提出一个面向生产环境多智能体工作流的三层评估框架，利用人工结案记录作为零标注成本的天然真值：Level1 将推荐与结案结果比对形成质量时间序列，Level2 通过因果图对齐将失败定位到具体智能体并归类为知识/覆盖/注意力/管道四类错误，Level3 在执行前用安全规则校验推理轨迹。作者在含 90+ 步骤、70 个智能体的基础设施诊断系统上实测，发现注意力类失败占比最高，且 LLM 抽取的非确定性（±0.10 F1）是验证器不稳定的主因，并给出确定性分类器（±0.005 方差）作为替代架构。",
+  "tags": [
+    "multi-agent",
+    "evaluation-framework",
+    "failure-localization",
+    "llm-verification",
+    "production-agents"
+  ],
+  "relevance_score": 0.6,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Ahmed Elmokashfi, Stefano Costanzo",
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500"
+  }
+}

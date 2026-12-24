@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.38062v1",
+  "title": "SMASH: Structured Memory from Agent Session Hypergraphs",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.38062",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-24T08:04:25Z",
+  "analyzed_at": "2026-12-24T08:04:26Z",
+  "organized_at": "2026-12-24T08:07:13Z",
+  "summary": "SMASH 提出一种面向 LLM Agent 的结构化记忆方案：直接在原始会话日志之上叠加会话内执行超边与跨会话依赖链接，无需外部向量嵌入。它解决两类痛点——上下文压缩后关键观察难以回溯，以及跨会话状态变更导致旧结论失效。方法上通过超边回溯区分历史观察与并发工具调用，并将读时披露与任务级写授权分离，用 Lean 4 形式化验证了写入安全保证；在 Repo-Compacted-SWE 上定位 F1 提升 12.56 个百分点，MEME v1.1 准确率从 50.73% 升至 88.45%，且不安全写入降为 0。",
+  "tags": [
+    "agent-memory",
+    "hypergraph",
+    "context-compaction",
+    "formal-verification",
+    "long-term-memory"
+  ],
+  "relevance_score": 0.67,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Yi Lin, Guanye Li, Hanyuan Zhu, Kuai Fang",
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500"
+  }
+}

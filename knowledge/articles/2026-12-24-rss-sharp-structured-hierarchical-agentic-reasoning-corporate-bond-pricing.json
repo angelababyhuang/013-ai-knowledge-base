@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.37911v1",
+  "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.37911",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-24T08:04:25Z",
+  "analyzed_at": "2026-12-24T08:04:26Z",
+  "organized_at": "2026-12-24T08:07:13Z",
+  "summary": "SHARP 是一个面向公司债定价的多智能体 LLM 流水线，针对债券流动性差异大、对市场波动敏感的问题，在空间上按流动性分层路由定价智能体（置信度越过阈值即停止），在时间上让每个智能体依据交易密度和市场状态自适应选择回看窗口与时间衰减。每个智能体使用结构化 CoT schema 强制先声明数值中间量再给出预测，并联合预测收益率利差、输入历史预测误差做在线校准。在 LLM 训练截止之后的 TRACE 真实交易数据上，它在各流动性层级与市场状态下普遍优于 LightGBM、Chronos-2、单智能体 CoT-LLM 和 Last Trade，且输出可审计的推理轨迹，对金融领域 Agent 落地和可解释性研究都有参考价值。",
+  "tags": [
+    "multi-agent-llm",
+    "structured-chain-of-thought",
+    "financial-pricing",
+    "online-calibration",
+    "time-series-forecasting"
+  ],
+  "relevance_score": 0.61,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Ni Ma, Chen-Tse Tsai, Yeu-Chern Harn, Chirag Gupta, Prabhanjan Kambadur, Ioana Baldini, David Rosenberg, Camilo Ortiz",
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500"
+  }
+}

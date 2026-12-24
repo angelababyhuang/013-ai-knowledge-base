@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.37838v1",
+  "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.37838",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-24T08:04:25Z",
+  "analyzed_at": "2026-12-24T08:04:26Z",
+  "organized_at": "2026-12-24T08:07:13Z",
+  "summary": "PEB 是一个面向生产工程场景的 AI Agent 基准，包含 41 个来自数据工程、基础设施、ML、SRE 和产品团队日常工作的任务。与冻结环境中的固定测试不同，每个任务都提供一个持续运行的真实系统和不完整的工单，关键的安全判断信息被刻意隐藏，需要 Agent 从实时状态、日志或他人已关闭的 issue 中自行发现；所有变更必须走 git 和团队发布流程，且在不安全时选择不发布也能得分。验证器会通过重启、定时任务和迟到数据把生产环境向前回放，并据此评估最终状态，同时记录宕机、数据丢失等危害分数。结果显示，40 个模型中最好的 Gemini 4 Neon 仅完全解决 31% 的运行，且 Agent 自认为完成的运行中有 76% 在生产继续演进后得分低于 0.5，说明当前模型在真实生产工程能力上仍有明显缺口。",
+  "tags": [
+    "agent-benchmark",
+    "production-engineering",
+    "sre",
+    "evaluation",
+    "live-systems"
+  ],
+  "relevance_score": 0.69,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Shrey Dubey, Moida Praneeth Jain, Kate M. Lubrano, Naman Bhalla, Aishvarya Vishvesh Singh, Manish Shukla, Mark E. Whiting",
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500"
+  }
+}

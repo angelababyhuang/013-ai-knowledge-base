@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.38044v1",
+  "title": "Pseudonymized entity resolution with large language models",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.38044",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-24T08:04:25Z",
+  "analyzed_at": "2026-12-24T08:04:26Z",
+  "organized_at": "2026-12-24T08:07:13Z",
+  "summary": "该论文提出 Blueprint 框架，解决敏感数据（如患者记录）无法出域时如何利用云端前沿 LLM 做实体解析的问题。核心思路是把\"规则设计\"与\"执行\"解耦：托管模型只生成身份判定规则和分块键（blocking keys），本地模型负责所有实际匹配决策，并通过隐私过滤器将真实标识值替换为同构合成值、校验器检查外发内容，实现伪匿名化保证。在六个基准（含新合成患者数据集）上比三种既有 LLM 方法高 2–40 个 F1 点，规则召回损失约 1 点，为合规场景使用前沿模型提供了可行路径。",
+  "tags": [
+    "entity-resolution",
+    "privacy-preserving",
+    "llm-agents",
+    "pseudonymization",
+    "data-governance"
+  ],
+  "relevance_score": 0.61,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Zhisheng Tang, Mayank Kejriwal",
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500"
+  }
+}

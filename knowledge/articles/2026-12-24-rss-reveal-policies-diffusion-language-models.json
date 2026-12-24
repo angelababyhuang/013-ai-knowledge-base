@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.37904v1",
+  "title": "Reveal Policies in Diffusion Language Models",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.37904",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-24T08:04:25Z",
+  "analyzed_at": "2026-12-24T08:04:26Z",
+  "organized_at": "2026-12-24T08:07:13Z",
+  "summary": "该论文指出掩码扩散语言模型（DLM）的\"揭示策略\"（决定下一步预测哪个掩码位置）本身就是解码器规范的一部分：在条件预测完全相同的情况下，不同的因果策略会诱导出不同的最终答案分布。作者递归刻画了可达答案分布的多面体，给出在硬/期望评测预算下的精确 Bellman 与占用测度规划方法，并证明额外响应信息可贡献首个揭示决策近一半的效用范围。实验显示策略混合在 LLaDA-1.5 上比 self-consistency 高 2.0 分，且精确投票公式能预测 70 种四路径组合的排序（秩相关 0.94–0.96）。",
+  "tags": [
+    "diffusion-language-models",
+    "decoding-strategy",
+    "inference-time-planning",
+    "self-consistency",
+    "reasoning"
+  ],
+  "relevance_score": 0.67,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Xingzi Xu, Karim Bouyarmane",
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500"
+  }
+}

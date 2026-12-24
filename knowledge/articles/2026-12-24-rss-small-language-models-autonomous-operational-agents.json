@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.38017v1",
+  "title": "Small Language Models as Autonomous Operational Agents",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.38017",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-24T08:04:25Z",
+  "analyzed_at": "2026-12-24T08:04:26Z",
+  "organized_at": "2026-12-24T08:07:13Z",
+  "summary": "该论文探讨 8B 小模型能否在缺乏公开预训练语料的内部运维场景中承担生产事故响应流水线的规划角色。方法上先做约 10 万篇内部文档的继续预训练，再用基于参考判定的 GRPO/RLVR 强化学习，并先用诊断实验证明瓶颈是推理精度而非知识缺失。在 160 组真实事故上端到端质量从 5.72 提升到 6.53，可执行率从 37% 升至 60%，且消融显示其与检索增强的前沿模型在归因与下一步动作上无显著差异，值得关注的是它给出了小模型替代前沿模型做规划的可行边界。",
+  "tags": [
+    "small-language-models",
+    "rlvr",
+    "grpo",
+    "domain-adaptation",
+    "agent-planning"
+  ],
+  "relevance_score": 0.66,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Ahmed Elmokashfi, Usama Ahmed",
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500"
+  }
+}
