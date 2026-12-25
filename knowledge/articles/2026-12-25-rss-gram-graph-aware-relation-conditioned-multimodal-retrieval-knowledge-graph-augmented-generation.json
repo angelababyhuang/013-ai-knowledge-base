@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.39857v1",
+  "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.39857",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-25T08:04:09Z",
+  "analyzed_at": "2026-12-25T08:04:10Z",
+  "organized_at": "2026-12-25T08:06:58Z",
+  "summary": "GRAM 针对多模态知识图谱检索中稠密检索器对孤立三元组做固定加性融合、忽略候选关系与局部拓扑信号的问题，提出一个免训练、免参数的框架：仅通过对冻结 CLIP 编码器的分数组合，注入结构上下文口语化、关系条件跨模态对齐门控和图约束重排三种机制，并用验证集选择协议为每个图挑选有效子集。它在 MKG-RAG-Bench-G 上 NDCG@5 相对提升最高 9.3%，在 31 万三元组 FB15k-237-IMG 上提升 3.2%，同时严格保持纯文本性能；配合冻结生成器时 Exact Match 最高提升 15.6%，说明答案质量主要由检索正确性而非生成器方差决定。",
+  "tags": [
+    "multimodal-retrieval",
+    "knowledge-graph-rag",
+    "clip",
+    "training-free",
+    "graph-reranking"
+  ],
+  "relevance_score": 0.62,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Haji Gul, Debayan Banerjee, Ricardo Usbeck",
+    "published": "Fri, 25 Dec 2026 00:00:00 -0500"
+  }
+}

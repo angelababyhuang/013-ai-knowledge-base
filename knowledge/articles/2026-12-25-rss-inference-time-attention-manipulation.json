@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.39943v1",
+  "title": "Inference-Time Attention Manipulation",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.39943",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-25T08:04:09Z",
+  "analyzed_at": "2026-12-25T08:04:10Z",
+  "organized_at": "2026-12-25T08:06:58Z",
+  "summary": "该论文提出一种针对开放权重语言模型的白盒威胁模型：在推理时通过区域级注意力操纵（切断或引导对话语义区域之间的注意力）来测试拒绝行为，无需训练或对抗提示优化。实验显示，从决策区域切断对有害请求的注意力即可绕过部分模型的拒绝，而抵抗该操纵的模型在续写阶段仍可被绕过，说明拒绝机制依赖注意力在生成过程中的动态分配。该工作把安全评估从提示鲁棒性扩展到注意力层面，对开源模型安全评测与推理时防御有直接参考价值。",
+  "tags": [
+    "attention-manipulation",
+    "llm-safety",
+    "jailbreak",
+    "white-box-attack",
+    "open-weight-models"
+  ],
+  "relevance_score": 0.66,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Saleh Zare Zade, Xiangyu Zhou, Hui Zhu, Mohammad Amin Roshani, Prashant Khanduri, Dongxiao Zhu",
+    "published": "Fri, 25 Dec 2026 00:00:00 -0500"
+  }
+}

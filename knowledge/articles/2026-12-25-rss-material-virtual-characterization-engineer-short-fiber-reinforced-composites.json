@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.39837v1",
+  "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.39837",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-25T08:04:09Z",
+  "analyzed_at": "2026-12-25T08:04:10Z",
+  "organized_at": "2026-12-25T08:06:58Z",
+  "summary": "MateriAl 是一个面向短纤维增强复合材料的\"虚拟表征工程师\"智能体：本地部署的 MoE 语言模型只负责工具选择与结果汇报，真正的科学推断全部交给可微细观力学代理模型、分阶段物理约束反演求解器和基于 Fisher 信息矩阵的可辨识性分析。它针对 ITAR/EAR 数据无法上云、云端大模型不可用的痛点，用有限实验数据反推缺失的微观结构与材料属性、推荐下一步最优实验，并以带溯源元数据的材料卡形式沉淀结果，全程无外部 API 调用。基准测试中工具路由准确率 100%，正向预测 MAPE 0.18%，良态反演误差低于 0.42%，并能正确标记欠定输入，说明\"把智能卸载到数十年物理研究而非模型规模\"这一路线可行。",
+  "tags": [
+    "llm-agent",
+    "physics-informed-ml",
+    "local-llm",
+    "inverse-problem",
+    "materials-science"
+  ],
+  "relevance_score": 0.61,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Akshay J. Thomas, Eduardo Barocio",
+    "published": "Fri, 25 Dec 2026 00:00:00 -0500"
+  }
+}

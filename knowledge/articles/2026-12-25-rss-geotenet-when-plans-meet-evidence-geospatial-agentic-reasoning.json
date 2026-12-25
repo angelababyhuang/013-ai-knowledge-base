@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.39907v1",
+  "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.39907",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-25T08:04:09Z",
+  "analyzed_at": "2026-12-25T08:04:10Z",
+  "organized_at": "2026-12-25T08:06:58Z",
+  "summary": "GeoTENET 针对地理空间智能体\"工具调用正确但答错问题\"的失效模式，提出 plan-execute-review 三阶段框架：规划器显式给出操作及其依赖，执行器在观测可用时落地工具参数，冻结的审查器对照问题与视觉证据判断是动作级错误（重执行）还是工作流级错误（重规划）。作者基于 OpenEarthAgent 轨迹重建 14,538 条配对样本训练规划与执行角色，并升级感知工具；消融显示审查带来 +7.10 分、工具升级带来 +10.85 分，且在 DORA、Earth-Bench 上零样本迁移取得最高准确率。",
+  "tags": [
+    "geospatial-agents",
+    "agent-planning",
+    "self-review",
+    "tool-use",
+    "benchmark"
+  ],
+  "relevance_score": 0.61,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Mohamed Atef Abouelhadid, Muhammad Akhtar Munir, Fahad Shahbaz Khan, Salman Khan",
+    "published": "Fri, 25 Dec 2026 00:00:00 -0500"
+  }
+}
