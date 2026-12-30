@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.45601v1",
+  "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.45601",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-30T08:04:22Z",
+  "analyzed_at": "2026-12-30T08:04:22Z",
+  "organized_at": "2026-12-30T08:07:28Z",
+  "summary": "该论文研究在资源受限的异构工作站上多租户部署 MoE 大模型时的能耗与延迟权衡问题。作者对 10 个 MoE 模型和 1 个稠密模型进行系统测量，发现延迟最优配置往往能耗更高，且各租户独立优化会损害系统整体效率；在 580 个部署场景中比较传统放置方法与不同知识水平的 LLM Agent，结果显示 GPU 共享在 36% 的功耗最小化场景中至少降低 5% 最优功耗，仅凭硬件与模型规格时 Agent 在 50–63% 场景中达到参考最优功耗 5% 以内，而选择性剖析 4 个配置可将近最优率提升至 70%。",
+  "tags": [
+    "moe-serving",
+    "multi-tenant",
+    "energy-efficiency",
+    "heterogeneous-computing",
+    "llm-agents"
+  ],
+  "relevance_score": 0.61,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Helya Hosseini, Sanjali Yadav, Bahar Asgari",
+    "published": "Wed, 30 Dec 2026 00:00:00 -0500"
+  }
+}

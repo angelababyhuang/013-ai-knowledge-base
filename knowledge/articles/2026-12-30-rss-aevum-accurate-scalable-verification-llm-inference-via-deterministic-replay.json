@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.45611v1",
+  "title": "Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.45611",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-30T08:04:22Z",
+  "analyzed_at": "2026-12-30T08:04:22Z",
+  "organized_at": "2026-12-30T08:07:28Z",
+  "summary": "Aevum 提出一种通过确定性重放验证 LLM 推理完整性的框架，针对云服务商可能在推理时偏离客户指定配置（如量化、采样参数、模型版本）却仍输出看似正确结果的问题。它用单次 prefill 加按需从边界状态选择性重放计算区域，替代逐 token 全量重算，并通过共享运行时协调验证策略、共享证据收集与异步状态传输来保持 CUDA Graph 静态执行，从而降低服务端开销。论文报告其验证吞吐相对现有重算方案约提升 10 倍，对需要审计推理合规性的场景有直接参考价值。",
+  "tags": [
+    "llm-inference",
+    "verification",
+    "deterministic-replay",
+    "trusted-execution",
+    "cuda-graph"
+  ],
+  "relevance_score": 0.64,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "You-Liang Huang, Yi Pan, Cheng Tan, Yigong Hu",
+    "published": "Wed, 30 Dec 2026 00:00:00 -0500"
+  }
+}

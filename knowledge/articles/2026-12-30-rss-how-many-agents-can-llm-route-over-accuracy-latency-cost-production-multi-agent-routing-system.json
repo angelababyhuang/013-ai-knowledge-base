@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.45484v1",
+  "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.45484",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-30T08:04:22Z",
+  "analyzed_at": "2026-12-30T08:04:22Z",
+  "organized_at": "2026-12-30T08:07:28Z",
+  "summary": "该论文研究大规模多智能体系统中的路由瓶颈：当子智能体（工具/技能）数量达到上千时，把所有候选塞进 prompt 或原生 function-calling 接口会因上下文长度、注意力衰减和延迟成本而失效。作者提出无需训练的三阶段方案——语义检索、cross-encoder 重排、LLM 最终选择，全部使用现成模型，并在 AWS Support 生产流量构建的 1.2K+ 子智能体内部数据集上验证。结果显示该方案可让较小的 Haiku 4.5 达到 Opus 4.8 级别的路由效果，成本仅为后者的 10%，在 9.7K+ 子智能体的公开基准上也接近微调模型，并给出 LLM 有效路由容量的消融分析，对工程落地有直接参考价值。",
+  "tags": [
+    "agent-routing",
+    "multi-agent-systems",
+    "tool-selection",
+    "retrieval-reranking",
+    "production-deployment"
+  ],
+  "relevance_score": 0.61,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Yue Zhang, Nhan Nguyen, Radhika Bhargava",
+    "published": "Wed, 30 Dec 2026 00:00:00 -0500"
+  }
+}

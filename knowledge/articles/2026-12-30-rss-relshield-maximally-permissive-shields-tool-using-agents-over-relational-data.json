@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.45692v1",
+  "title": "RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.45692",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-30T08:04:22Z",
+  "analyzed_at": "2026-12-30T08:04:22Z",
+  "organized_at": "2026-12-30T08:07:28Z",
+  "summary": "RelShield 提出一种面向工具调用型语言 Agent 的「屏蔽器」（shield）合成框架：直接从底层关系型应用状态上的一阶安全规约出发，结合工具规格、合法初始状态与不可控环境动作，合成「最大许可」的调用限制集合，即每个状态下仍可放行、且能保证所有执行路径都满足规约的最大 grounded 调用集。作者给出安全博弈不动点刻画，证明关系设定下屏蔽合成不可判定，并给出可靠的符号化合成流程；对可达安全状态有界的一类实例证明可判定并给出完备算法。在三个工具型 Agent 基准构造的实例上，97.6% 成功合成，40% 证明无需额外限制，且 LLM 基线在超过四分之一实例上无法匹配其结果。",
+  "tags": [
+    "agent-safety",
+    "guardrails",
+    "formal-verification",
+    "relational-data",
+    "tool-use"
+  ],
+  "relevance_score": 0.7,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Alejandro J. Mercado, Alessio Lomuscio",
+    "published": "Wed, 30 Dec 2026 00:00:00 -0500"
+  }
+}

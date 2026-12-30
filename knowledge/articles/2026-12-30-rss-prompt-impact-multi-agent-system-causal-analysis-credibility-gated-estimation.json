@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.45560v1",
+  "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.45560",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-30T08:04:22Z",
+  "analyzed_at": "2026-12-30T08:04:22Z",
+  "organized_at": "2026-12-30T08:07:28Z",
+  "summary": "CAUSA 是一个把自然语言问题转成带可信度评分的因果分析报告的多智能体系统，核心创新是「可信度门控」：将连续的识别假设诊断聚合并以最弱环节兜底，当数据不足以支持因果识别时主动拒绝估计，而非默认交给用户判断。所有统计决策由确定性代码而非 LLM 执行，并配有独立审查者。在 628 个标注数据集上，门控判断正确率 94.3%、误放行率仅 1.0%，整体准确率从 52.5% 提升到 90.5%，且决策对超参扰动和三种 LLM 后端均稳定，值得关注的是它把「何时不该做因果推断」变成了可验证的工程机制。",
+  "tags": [
+    "multi-agent-system",
+    "causal-inference",
+    "llm-agents",
+    "abstention",
+    "statistical-reasoning"
+  ],
+  "relevance_score": 0.63,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Xuan Chen, Shuo Wang, Yi Zhang, Wendy Jung, Rui Song, Hengrui Cai, Wei Zhang, Di Zeng, Vincent Gao",
+    "published": "Wed, 30 Dec 2026 00:00:00 -0500"
+  }
+}

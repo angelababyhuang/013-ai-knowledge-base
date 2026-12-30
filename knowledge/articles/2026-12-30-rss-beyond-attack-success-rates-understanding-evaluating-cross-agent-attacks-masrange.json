@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.45723v1",
+  "title": "Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.45723",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-30T08:04:22Z",
+  "analyzed_at": "2026-12-30T08:04:22Z",
+  "organized_at": "2026-12-30T08:07:28Z",
+  "summary": "该论文提出 MASRange，一个面向 LLM 多智能体系统的实时网络靶场，用于评估跨智能体攻击的真实后果而非仅看攻击成功率。它通过重建声明的智能体依赖关系、用调用树串联交互，并依据服务记录对安全属性做结果验证，解决了现有单智能体基准无法刻画攻击传播、多智能体轨迹归因无法证明服务影响的问题。实验在 GPT-4.1 与 Gemini 3.1 Pro 上测试四类攻击，发现记忆投毒可让从未见过原始邮件的 clerk 智能体在 24 次试验中 23 次向未登记账户付款，且基于轨迹的评分与服务判定在 148 次试验中有 1 次不一致，暴露了规则漏检。",
+  "tags": [
+    "multi-agent-security",
+    "llm-agents",
+    "cyber-range",
+    "attack-evaluation",
+    "memory-poisoning"
+  ],
+  "relevance_score": 0.64,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Nahom Birhan, Nanzi Yang, Daniel Takabi",
+    "published": "Wed, 30 Dec 2026 00:00:00 -0500"
+  }
+}
