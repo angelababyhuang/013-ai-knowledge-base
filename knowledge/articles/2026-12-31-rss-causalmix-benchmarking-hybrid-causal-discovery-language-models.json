@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.47348v1",
+  "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.47348",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-31T08:04:25Z",
+  "analyzed_at": "2026-12-31T08:04:26Z",
+  "organized_at": "2026-12-31T08:06:12Z",
+  "summary": "CausalMix 是一个用于评估混合因果发现的模拟与评测套件，旨在区分 LLM 的语义先验知识与数值样本证据各自对因果图恢复的贡献。它通过固定一个信息源、变化另一个信息源，避免了“预测正确却无法判断模型用了哪种信息”的归因困境。基准测试显示，GPT-6-Astra 在加入样本后 F1 从 53.32% 提升至 62.63%，超过纯数据方法 GIES 的 59.48%，但在大图上因上下文窗口限制准确率骤降；匿名标签和误导性变量名实验进一步揭示了 LLM 利用数值证据的边界。该工作为混合因果发现提供了可复现的评测框架，并指出四个开放问题。",
+  "tags": [
+    "causal-discovery",
+    "llm-reasoning",
+    "benchmark",
+    "hybrid-inference",
+    "graph-recovery"
+  ],
+  "relevance_score": 0.65,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Yuen Chen, Hari Sundaram, Han Zhao",
+    "published": "Thu, 31 Dec 2026 00:00:00 -0500"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.47402v1",
+  "title": "Attention Residuals Work Better with Whole Transformer Blocks",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.47402",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-31T08:04:25Z",
+  "analyzed_at": "2026-12-31T08:04:26Z",
+  "organized_at": "2026-12-31T08:06:12Z",
+  "summary": "该论文重新审视 Attention Residuals（AttnRes）中 Full 与 Block 两种粒度之争，发现按 Transformer block 边界分组不仅更省显存和算力，还优于细粒度的 Full 变体：在 FineWeb-Edu 上 27 组配对实验全部取得更低验证损失，GPU 时间每 token 降低 12–26%，350M 参数下四项零样本任务全面提升。关键结论是 block 边界本身比分组粒度更重要，错位一个子层就会损失近一半收益，为深度方向的注意力残差提供了明确的归纳偏置。",
+  "tags": [
+    "attention-residuals",
+    "transformer-architecture",
+    "residual-connections",
+    "mixture-of-experts",
+    "training-efficiency"
+  ],
+  "relevance_score": 0.65,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Yucheng Yuan, Yi Du, Shuying Cao, Yuanbo Pang, Haotian Yuan, Yuanyuan Tan, Peilin Cai, Zhihao Dou, Jing Dong, Wang Bill Zhu, Jieyu Zhao, Yue Zhao, Defu Cao",
+    "published": "Thu, 31 Dec 2026 00:00:00 -0500"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.47560v1",
+  "title": "Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.47560",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-31T08:04:25Z",
+  "analyzed_at": "2026-12-31T08:04:26Z",
+  "organized_at": "2026-12-31T08:06:12Z",
+  "summary": "该论文针对长程 Agent 轨迹在 SFT 中历史膨胀导致显存与算力开销剧增的问题，提出 Summary–Witness 因果历史压缩算法：将已退役的工具调用历史改写为紧凑的状态摘要（Summary）与可溯源证据摘录（Witness），同时保留近期交互及其监督目标。实验显示 Summary+WitnessFill-2048 在联合平均指标上匹配甚至超过 256K 全历史基线，且 64K 压缩窗口在华为 16 卡节点上把单卡峰值显存从 52.91 GiB 降至 46.37 GiB，训练时长几乎不变（4.169 vs 4.108 小时），为显存受限的大模型后训练提供了可直接落地的结构化压缩启发式。",
+  "tags": [
+    "agent-trajectory-compression",
+    "supervised-fine-tuning",
+    "context-management",
+    "memory-efficiency",
+    "post-training"
+  ],
+  "relevance_score": 0.62,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Tai An, Lianrun Zhang, Yifei Yang, Yicheng Shan, Weihua Chen, Wei Tang",
+    "published": "Thu, 31 Dec 2026 00:00:00 -0500"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.47670v1",
+  "title": "Enabling LLM-Guided Algorithm Development in a Production MIP Solver",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.47670",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-31T08:04:25Z",
+  "analyzed_at": "2026-12-31T08:04:26Z",
+  "organized_at": "2026-12-31T08:06:12Z",
+  "summary": "该论文提出一个让 LLM 迭代改进混合整数规划（MIP）求解器搜索规则的框架，并在 HiGHS 中落地：把分支、节点选择、割平面管理中的 8 个决策暴露为可替换的 C++ 函数，求解时无需模型推理。通过四阶段课程逐步扩大搜索空间，并以端到端求解性能（树规模、每节点 LP 工作量）作为反馈筛选程序。在 MIPLIB 2017 上，演化出的规则在 5 个随机种子下均优于原版 HiGHS，封顶求解时间的移位几何均值降低 4.88%，平均多解 4.6 个实例，验证了 LLM 参与底层算法工程的可迁移路径。",
+  "tags": [
+    "llm-code-evolution",
+    "mixed-integer-programming",
+    "solver-optimization",
+    "automated-algorithm-design",
+    "highs"
+  ],
+  "relevance_score": 0.63,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Yuan Chiang, Qianlong Wang, Annan Li, Jianmin Wu, Dawei Yin, Dou Shen, Wenhui Fan",
+    "published": "Thu, 31 Dec 2026 00:00:00 -0500"
+  }
+}

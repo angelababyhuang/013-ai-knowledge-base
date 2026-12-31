@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.47611v1",
+  "title": "Bypass, Dampen, or Amplify: The Turn-Start Reset for Mechanistic Control of Interrupted Generation",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.47611",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-31T08:04:25Z",
+  "analyzed_at": "2026-12-31T08:04:26Z",
+  "organized_at": "2026-12-31T08:06:12Z",
+  "summary": "该论文研究对话/Agent 场景中“生成中途被打断”时的内部机制：作者发现关闭助手轮次与保持开启两种做法各有失败模式，并将其归因于中层的一个局部内部偏移——Turn-Start Reset。通过对比开放续写与空用户轮次，论文证明对话后训练放大了这一偏移，并给出 Bypass/Dampen/Amplify 三种干预模式：在 Hermes Agent 上代码通过率平均提升 31.5 个百分点，在四类用户编辑任务上比关闭轮次高 3.74 个百分点。该工作把可解释性发现直接转化为可操作的推理时控制手段，对 Agent 编排与推理时干预有参考价值。",
+  "tags": [
+    "mechanistic-interpretability",
+    "activation-steering",
+    "agent-harness",
+    "turn-taking",
+    "inference-time-control"
+  ],
+  "relevance_score": 0.64,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Miguel Zabaleta, Baihan Lin",
+    "published": "Thu, 31 Dec 2026 00:00:00 -0500"
+  }
+}

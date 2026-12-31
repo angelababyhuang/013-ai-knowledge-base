@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.47488v1",
+  "title": "Unveil: Detecting Disguised Refusal Removal in Language Models",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.47488",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-31T08:04:25Z",
+  "analyzed_at": "2026-12-31T08:04:26Z",
+  "organized_at": "2026-12-31T08:06:12Z",
+  "summary": "该论文针对开源权重模型的安全对齐可被“消融”（abliteration）移除后伪装成普通微调重新发布的问题，提出 UNVEIL 审计方法。其核心洞察是：攻击者可通过重参数化改变权重而不改变模型函数来规避现有基于权重的审计；UNVEIL 先逆向这些重参数化，再检验从基座模型中移除的内容是否集中在少数方向上。在 9B 以下公开检查点上，它对 209 个攻击案例检出 97%，对 60 个良性微调零误报，显著优于最强基线的 74%，为模型发布前的安全审计提供了可落地的检测手段。",
+  "tags": [
+    "llm-safety",
+    "abliteration",
+    "model-audit",
+    "weight-analysis",
+    "open-weight-models"
+  ],
+  "relevance_score": 0.67,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Paul Trust",
+    "published": "Thu, 31 Dec 2026 00:00:00 -0500"
+  }
+}

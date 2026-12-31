@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.47351v1",
+  "title": "QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.47351",
+  "category": "paper-or-talk",
+  "collected_at": "2026-12-31T08:04:25Z",
+  "analyzed_at": "2026-12-31T08:04:26Z",
+  "organized_at": "2026-12-31T08:06:12Z",
+  "summary": "QuRepair 提出一种面向量子程序的诊断引导式 LLM 修复框架：先用静态 linter 诊断、API 证据和量子语义规则生成结构化类型化诊断，再由修复 LLM 结合电路文本渲染迭代修复代码。作者同时构建了覆盖 Qiskit、Cirq、PennyLane、OpenQASM 的多框架故障注入基准，并引入 Bugs4Q-Robust 真实缺陷做外部验证。在 GPT-4o 下整体修复成功率达 62.83%，比最强基线高 15.79 个百分点，对相对相位、非对易操作顺序等量子语义缺陷尤为有效，说明领域语义证据对 LLM 代码修复有实质增益。",
+  "tags": [
+    "quantum-programming",
+    "llm-code-repair",
+    "program-repair",
+    "benchmark",
+    "static-analysis"
+  ],
+  "relevance_score": 0.61,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Ali Slim, Haydar Hamieh, Jawad Kotaich, Yehya Ghosn, Mahdi Chehimi, Ammar Mohanna",
+    "published": "Thu, 31 Dec 2026 00:00:00 -0500"
+  }
+}
