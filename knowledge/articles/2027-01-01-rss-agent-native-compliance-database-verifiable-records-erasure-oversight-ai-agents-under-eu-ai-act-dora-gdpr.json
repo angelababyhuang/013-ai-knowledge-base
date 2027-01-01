@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.49247v1",
+  "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.49247",
+  "category": "paper-or-talk",
+  "collected_at": "2027-01-01T08:04:16Z",
+  "analyzed_at": "2027-01-01T08:04:17Z",
+  "organized_at": "2027-01-01T08:06:17Z",
+  "summary": "该论文提出并评测了 ZizkaDB——一个面向 AI Agent 的合规原生数据库，针对 EU AI Act 第 12/14 条、DORA 与 GDPR 第 17 条等监管要求，提供可验证的审计记录、防篡改、可证明的删除与人工监督能力。作者通过 11 组实验量化了离线验证器对 17 类写入篡改的检出率、删除后残留字节（WAL、备份、VACUUM FULL 前）、因果链重建、Agent 暂停延迟（中位 5ms）与千万级事件离线验证性能（189s/58MB），并指出 Arize Phoenix、Langfuse 等主流可观测平台无法独立校验记录完整性。对在受监管行业部署 Agent 的团队而言，这是少见的把合规条款落到可测量工程指标上的工作。",
+  "tags": [
+    "ai-governance",
+    "audit-logging",
+    "gdpr-erasure",
+    "agent-observability",
+    "tamper-evident-storage"
+  ],
+  "relevance_score": 0.6,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Mir Arshad Ali Talpur",
+    "published": "Fri, 01 Jan 2027 00:00:00 -0500"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.49633v1",
+  "title": "BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.49633",
+  "category": "paper-or-talk",
+  "collected_at": "2027-01-01T08:04:16Z",
+  "analyzed_at": "2027-01-01T08:04:17Z",
+  "organized_at": "2027-01-01T08:06:17Z",
+  "summary": "BPEByte 提出一种分层字节级语言模型，把预训练 BPE 词表仅当作统计先验来指导 patch 边界划分，而非直接作为输入/预测单元。其 OnlineBPE 解析器在字节 trie 上以 O(1) CPU 开销逐字节因果地确定边界，避免了依赖隐藏状态的神经解析器或脆弱的空白符启发式规则。在 1B 参数规模下，它对字节级扰动最鲁棒，同时在标准下游与检索基准上追平子词 Transformer，并可无手工规则地用于中文与基因组序列。",
+  "tags": [
+    "byte-level-lm",
+    "bpe-tokenization",
+    "tokenization-robustness",
+    "hierarchical-model",
+    "patching"
+  ],
+  "relevance_score": 0.62,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Hyunwoong Bae, Jihwan Kwak, Taesup Moon",
+    "published": "Fri, 01 Jan 2027 00:00:00 -0500"
+  }
+}

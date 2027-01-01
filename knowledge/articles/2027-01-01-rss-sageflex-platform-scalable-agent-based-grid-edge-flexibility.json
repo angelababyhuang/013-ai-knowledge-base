@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.49421v1",
+  "title": "SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.49421",
+  "category": "paper-or-talk",
+  "collected_at": "2027-01-01T08:04:16Z",
+  "analyzed_at": "2027-01-01T08:04:17Z",
+  "organized_at": "2027-01-01T08:06:17Z",
+  "summary": "SAGEflex 是一个基于 JAX 的开源多智能体强化学习平台，用于协调百万级电网边缘柔性设备，解决现有学习平台无法在百万设备规模下同时满足非线性非凸交流潮流约束、且离线训练需反复仿真的瓶颈。它联合编译仿真与学习，在单卡 GPU 上实现稀疏 AC 潮流求解相对 pandapower/OpenDSS 的百倍级加速，并支持稀疏隐式微分以高效训练；在 4 张 GH200 上 1.82 小时训练了 102 万无参数共享智能体。对做大规模多智能体 RL、可微分物理仿真与能源系统优化的研究者很有参考价值。",
+  "tags": [
+    "multi-agent-rl",
+    "power-grid-simulation",
+    "jax",
+    "differentiable-simulation",
+    "scalable-training"
+  ],
+  "relevance_score": 0.66,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Yihong Zhou, Dylan Cope, Hongtai Zeng, Abhishek Dasgupta, James Briant, Jakob Foerster, Thomas Morstyn",
+    "published": "Fri, 01 Jan 2027 00:00:00 -0500"
+  }
+}

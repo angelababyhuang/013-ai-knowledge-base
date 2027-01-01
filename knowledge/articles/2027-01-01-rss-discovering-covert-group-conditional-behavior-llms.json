@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.49353v1",
+  "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.49353",
+  "category": "paper-or-talk",
+  "collected_at": "2027-01-01T08:04:16Z",
+  "analyzed_at": "2027-01-01T08:04:17Z",
+  "organized_at": "2027-01-01T08:06:17Z",
+  "summary": "该论文提出一套用辅助 LLM 自动发现目标模型隐藏的群体条件行为的审计流水线：辅助模型负责提出可能受影响的用户群体、生成合成探测提示、构造行为差异假设并给目标模型回复打分，从而定位最具区分度的行为与受差别对待的群体。在 AuditBench 等隐藏行为模型生物上，28 次审计中 17 次成功检出并识别受影响群体（AUC 0.72–0.77），但误报仍偏多，尚不足以全自动部署。它把「AI 暗中区别对待特定人群」这一对齐风险转化为可操作的检测流程，对安全审计与红队实践有直接参考价值。",
+  "tags": [
+    "llm-safety",
+    "hidden-behavior-audit",
+    "group-conditional-bias",
+    "llm-as-judge",
+    "alignment"
+  ],
+  "relevance_score": 0.63,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Ian Rios-Sialer, Eli Wang, Adegoke Olubusi",
+    "published": "Fri, 01 Jan 2027 00:00:00 -0500"
+  }
+}

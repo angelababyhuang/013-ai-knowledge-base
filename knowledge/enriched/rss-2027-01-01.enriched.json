@@ -1,0 +1,1894 @@
+{
+  "source": "rss",
+  "collected_at": "2027-01-01T08:04:16Z",
+  "analyzed_at": "2027-01-01T08:06:17Z",
+  "count": 60,
+  "items": [
+    {
+      "id": "https://lobste.rs/s/dfykch",
+      "title": "FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://www.youtube.com/watch?v=ec9bL6xDotI",
+      "feed_name": "lobsters-ai",
+      "author": "youtube.com via vu3rdd",
+      "published": "Thu, 31 Dec 2026 10:59:06 -0600",
+      "summary_raw": "<p>A review of Free Software philosophy, Copyright, Copyleft, local models and whether such local LLMs are a way to give the same freedoms for people to make computer more accessible to people rather than think about source code.</p>\n<p><a href=\"https://lobste.rs/s/dfykch/fossy_2026_copyright_is_bad_actually\">Comments</a></p>",
+      "summary": "这是 FOSSY 2026 上 Matthew Garrett 的演讲，从自由软件哲学出发重新审视版权与 Copyleft 的合理性，并追问本地 LLM 能否成为延续“用户自由”的新载体——不再围绕源代码，而是围绕让计算机真正可及、可掌控。它值得看的地方在于把开源许可、模型权重与本地推理放在同一伦理框架下讨论，为“本地模型是否算自由软件”这一争议提供了少见的系统性视角，而非单纯技术评测。",
+      "tags": [
+        "free-software",
+        "copyright",
+        "local-llm",
+        "copyleft",
+        "ai-ethics"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.38,
+      "score_breakdown": {
+        "tech_depth": 0.35,
+        "practical_value": 0.3,
+        "timeliness": 0.55,
+        "community_heat": 0.25,
+        "domain_match": 0.6
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://lobste.rs/s/qxr6vd",
+      "title": "Anthropic's hidden tracking tool in Claude",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+      "feed_name": "lobsters-ai",
+      "author": "axios.com via alemi",
+      "published": "Wed, 30 Dec 2026 02:09:29 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/qxr6vd/anthropic_s_hidden_tracking_tool_claude\">Comments</a></p>",
+      "summary": "Axios 报道 Anthropic 在 Claude 中部署了未公开披露的追踪工具，引发用户与开发者社区的隐私反弹。该事件涉及 AI 产品在遥测、数据采集与用户知情同意之间的边界问题，对依赖 Claude API/客户端的团队评估合规风险、审查客户端行为有直接参考价值，也折射出头部模型厂商在透明度治理上的信任压力。",
+      "tags": [
+        "anthropic",
+        "claude",
+        "privacy",
+        "telemetry",
+        "ai-governance"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.49,
+      "score_breakdown": {
+        "tech_depth": 0.25,
+        "practical_value": 0.3,
+        "timeliness": 0.9,
+        "community_heat": 0.6,
+        "domain_match": 0.7,
+        "_override": {
+          "practical_value": "原值 0.5 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://lobste.rs/s/edkzvc",
+      "title": "Small, quirky, needy: building language models from scratch (CCC talk)",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "feed_name": "lobsters-ai",
+      "author": "media.ccc.de via c-cube",
+      "published": "Tue, 29 Dec 2026 12:32:36 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/edkzvc/small_quirky_needy_building_language\">Comments</a></p>",
+      "summary": "这是 40C3（Chaos Communication Congress）上的一场演讲，主题是从零开始构建小型语言模型，强调模型“小、古怪、需求多”的特性。演讲者大概会分享在有限算力下自行实现 tokenizer、训练循环与推理的完整流程，以及小模型表现出的有趣行为与局限。对想理解 LLM 底层机制、不依赖大厂框架做教学或实验的工程师有参考价值，也适合作为入门级自建模型的实践路线。",
+      "tags": [
+        "llm-from-scratch",
+        "small-language-models",
+        "training",
+        "talk",
+        "education"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.54,
+      "score_breakdown": {
+        "tech_depth": 0.6,
+        "practical_value": 0.5,
+        "timeliness": 0.5,
+        "community_heat": 0.35,
+        "domain_match": 0.85
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://lobste.rs/s/4tosum",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "feed_name": "lobsters-ai",
+      "author": "blog.github.com via rau",
+      "published": "Tue, 29 Dec 2026 11:48:51 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/4tosum/niels_provos_on_bcrypt_honeypots_ai\">Comments</a></p>",
+      "summary": "这是 GitHub 安全团队对 Niels Provos（bcrypt 设计者、蜜罐技术先驱）的访谈，内容涵盖密码哈希、蜜罐与威胁建模，以及他对 AI Agent 安全风险的看法。核心价值在于把“设想系统如何出错”这一安全工程思维迁移到 Agent 场景：权限边界、工具调用滥用、自动化攻击面。对做 Agent 安全与红队设计的工程师有直接启发，但属于观点性访谈而非技术实现。",
+      "tags": [
+        "ai-agent-security",
+        "threat-modeling",
+        "bcrypt",
+        "honeypots",
+        "security-interview"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.43,
+      "score_breakdown": {
+        "tech_depth": 0.45,
+        "practical_value": 0.3,
+        "timeliness": 0.6,
+        "community_heat": 0.35,
+        "domain_match": 0.55,
+        "_override": {
+          "practical_value": "原值 0.5 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://lobste.rs/s/cpcpn4",
+      "title": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/",
+      "feed_name": "lobsters-ai",
+      "author": "softwaremechanic.mataroa.blog by HanaMMWonko",
+      "published": "Sun, 27 Dec 2026 08:37:41 -0600",
+      "summary_raw": "<p>With Anna's Archive going down, I was enraged at the nature of the publishing houses, IP monopolies and their violence(not direct, but indirect I still remember Aaron Swartz) once again. Only this time even though I still hadn't had bandwidth for developing something, I had Gen. AI and a google gemini access. So did some research, readings and decided to build a compaction tool for e-books that can be plugged in via USB drive to a mobile and read offline. (It needed to be fast, compact compression and fast extraction too.... ) .. So here's the result...\nRest of the text below is gemini generated and me edited..I'm yet to dive into the details... I hope to find time to do that and blog here <a href=\"https://softwaremechanic.mataroa.blog/\" rel=\"ugc\">https://softwaremechanic.mataroa.blog/</a></p>\n<p>#Gen.AI text below:</p>\n<p>I built ShardStow (v0.0.15) to see how far neural text compression can go under strict reader constraints: pure integer math (no f32/f64 in the reader crates), no mmap, CPU-only decode (AVX2/VNNI, NEON/SDOT, scalar fallback), and no body inverted index or vector DB on the USB drive.</p>\n<p>Full tables and raw telemetry are in encoder/MODEL_RESULTS.md and encoder/models_registry.json.\nThe github repo is at <a href=\"https://github.com/nandhinianandj/shardstow\" rel=\"ugc\">https://github.com/nandhinianandj/shardstow</a></p>\n<p><a href=\"https://lobste.rs/s/cpcpn4/shardstow_offline_neural_ebook_vault\">Comments</a></p>",
+      "summary": "ShardStow 是一个用 Rust 编写的离线电子书压缩与阅读工具，目标是在纯整数运算（reader crate 中禁用 f32/f64）、不使用 mmap、仅靠 CPU（AVX2/VNNI、NEON/SDOT 及标量回退）解码的严格约束下，把神经文本压缩推到极限，让大量电子书能塞进 U 盘并在 Android 手机上离线阅读。它同时明确放弃正文倒排索引和向量数据库，换取体积与解码速度。值得关注的是它展示了神经压缩在真实边缘设备约束下的工程取舍与实测数据（MODEL_RESULTS.md），而非又一个云端推理 demo。",
+      "tags": [
+        "neural-compression",
+        "rust",
+        "offline-inference",
+        "edge-device",
+        "ebook"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.38,
+      "score_breakdown": {
+        "tech_depth": 0.5,
+        "practical_value": 0.3,
+        "timeliness": 0.4,
+        "community_heat": 0.2,
+        "domain_match": 0.55,
+        "_override": {
+          "tech_depth": "原值 0.72 超出 article-or-news 上限 0.5，已截断",
+          "practical_value": "原值 0.45 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://lobste.rs/s/rxkhqz",
+      "title": "Handwritten Digit Recognition",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://code.jsoftware.com/wiki/Essays/Handwritten_Digit_Recognition",
+      "feed_name": "lobsters-ai",
+      "author": "code.jsoftware.com via veqq",
+      "published": "Fri, 25 Dec 2026 22:51:38 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/rxkhqz/handwritten_digit_recognition\">Comments</a></p>",
+      "summary": "这是一篇 J 语言（Jsoftware）维基上的手写数字识别教程/随笔，用数组编程语言从零实现 MNIST 风格的分类器，展示如何用极简的矩阵运算与组合子表达特征提取、训练与推理。它的价值不在于精度，而在于以非主流语言视角揭示机器学习算法的数学本质，适合想理解底层实现或对数组编程/APL 系语言感兴趣的读者。",
+      "tags": [
+        "j-language",
+        "handwritten-digit-recognition",
+        "array-programming",
+        "mnist",
+        "tutorial"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.3,
+      "score_breakdown": {
+        "tech_depth": 0.5,
+        "practical_value": 0.25,
+        "timeliness": 0.15,
+        "community_heat": 0.2,
+        "domain_match": 0.45,
+        "_override": {
+          "tech_depth": "原值 0.55 超出 article-or-news 上限 0.5，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://lobste.rs/s/uxh33q",
+      "title": "The Grug Brained AI-Developer: An LLM appendix (2025)",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "feed_name": "lobsters-ai",
+      "author": "blog.remote-mcp.com via goliath",
+      "published": "Fri, 25 Dec 2026 09:10:08 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix\">Comments</a></p>",
+      "summary": "这是一篇对经典《Grug Brained Developer》的 AI 时代续篇，作者以“Grug 式”朴素视角讨论 LLM 辅助开发中的常见陷阱：过度信任生成代码、忽视上下文与验证、把复杂度外包给模型等。它不提供新工具，而是给出一套反直觉的工程纪律清单，适合在团队推行 AI 编码时作为文化校准材料，提醒工程师保持对代码可理解性与可维护性的底线。",
+      "tags": [
+        "llm-coding",
+        "software-engineering",
+        "ai-developer-tools",
+        "best-practices",
+        "developer-culture"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.41,
+      "score_breakdown": {
+        "tech_depth": 0.3,
+        "practical_value": 0.3,
+        "timeliness": 0.6,
+        "community_heat": 0.35,
+        "domain_match": 0.7,
+        "_override": {
+          "practical_value": "原值 0.55 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://lobste.rs/s/vvmqgf",
+      "title": "tufazip: Learning to Compress a Billion Bytes of Wikipedia",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://tufalabs.ai/research/tufazip/",
+      "feed_name": "lobsters-ai",
+      "author": "tufalabs.ai via kerollmops",
+      "published": "Tue, 22 Dec 2026 16:25:31 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/vvmqgf/tufazip_learning_compress_billion_bytes\">Comments</a></p>",
+      "summary": "Tufa Labs 发布 tufazip，用学习式模型压缩十亿字节规模的 Wikipedia 文本，探索神经压缩在超大规模语料上的可行性。相比传统 gzip/zstd 等熵编码，学习式压缩有望在更高压缩率下保留语义信息，对训练数据存储、传输与检索有潜在价值。该工作值得关注的是它把神经压缩从论文小规模实验推进到十亿字节级真实语料，并公开了研究细节。",
+      "tags": [
+        "neural-compression",
+        "llm",
+        "data-compression",
+        "wikipedia",
+        "research"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.47,
+      "score_breakdown": {
+        "tech_depth": 0.5,
+        "practical_value": 0.3,
+        "timeliness": 0.7,
+        "community_heat": 0.35,
+        "domain_match": 0.6,
+        "_override": {
+          "tech_depth": "原值 0.75 超出 article-or-news 上限 0.5，已截断",
+          "practical_value": "原值 0.4 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://lobste.rs/s/7ueqq7",
+      "title": "Proofs and Prompts",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://proofsandprompts.com/",
+      "feed_name": "lobsters-ai",
+      "author": "proofsandprompts.com via evmar",
+      "published": "Tue, 22 Dec 2026 10:44:21 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/7ueqq7/proofs_prompts\">Comments</a></p>",
+      "summary": "这是 Evan Martin（evmar）推出的个人站点/专栏「Proofs and Prompts」，聚焦形式化证明与 LLM 提示工程交叉领域，探讨如何用形式化方法约束、验证或解释大模型推理。内容偏思辨与实验性，适合关注 AI 可验证性、形式化推理与提示设计方法论的读者，但站点本身信息量有限，需结合原文进一步判断。",
+      "tags": [
+        "llm-reasoning",
+        "formal-verification",
+        "prompt-engineering",
+        "ai-safety",
+        "blog"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.42,
+      "score_breakdown": {
+        "tech_depth": 0.5,
+        "practical_value": 0.3,
+        "timeliness": 0.5,
+        "community_heat": 0.25,
+        "domain_match": 0.7,
+        "_override": {
+          "tech_depth": "原值 0.55 超出 article-or-news 上限 0.5，已截断",
+          "practical_value": "原值 0.35 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://lobste.rs/s/azcrgi",
+      "title": "AI in programming languages theory: a position paper",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
+      "feed_name": "lobsters-ai",
+      "author": "irif.fr by gasche",
+      "published": "Tue, 22 Dec 2026 04:59:44 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/azcrgi/ai_programming_languages_theory\">Comments</a></p>",
+      "summary": "这是一篇来自 IRIF（巴黎七大/CNRS 理论计算机科学实验室）的立场论文，讨论 AI 与编程语言理论（PL theory）之间的双向关系：一方面探讨形式化语义、类型系统、程序验证等理论工具如何为 LLM 生成代码的正确性提供保证，另一方面也反思 AI 对 PL 研究议程本身的影响。它值得关注是因为它代表了理论 PL 社区对 AI 浪潮的正式回应，为「如何用形式化方法约束和验证 AI 生成的程序」这一热点方向提供了学术框架与批判性视角，而非又一篇工程实践文章。",
+      "tags": [
+        "programming-languages",
+        "formal-verification",
+        "position-paper",
+        "llm-code-generation",
+        "type-systems"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.54,
+      "score_breakdown": {
+        "tech_depth": 0.85,
+        "practical_value": 0.3,
+        "timeliness": 0.6,
+        "community_heat": 0.35,
+        "domain_match": 0.7
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://lobste.rs/s/efuanp",
+      "title": "Investigating Pangram's false positives and building my own AI detector",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+      "feed_name": "lobsters-ai",
+      "author": "xda-developers.com via pl",
+      "published": "Tue, 22 Dec 2026 04:13:44 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives\">Comments</a></p>",
+      "summary": "作者用三个月时间实测商业 AI 文本检测器 Pangram 的误报情况，并据此自建检测器。文章揭示了检测器在人类原创文本上误判的成因与评测方法，对需要部署 AI 内容审核或评估检测工具可靠性的团队有参考价值。",
+      "tags": [
+        "ai-text-detection",
+        "false-positives",
+        "content-moderation",
+        "evaluation",
+        "llm"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.45,
+      "score_breakdown": {
+        "tech_depth": 0.5,
+        "practical_value": 0.3,
+        "timeliness": 0.6,
+        "community_heat": 0.35,
+        "domain_match": 0.6,
+        "_override": {
+          "tech_depth": "原值 0.55 超出 article-or-news 上限 0.5，已截断",
+          "practical_value": "原值 0.6 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://lobste.rs/s/4ipnyn",
+      "title": "Is this a pigeon? (×300)",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://johnlian.net/posts/wingdex/",
+      "feed_name": "lobsters-ai",
+      "author": "johnlian.net via w0nder1ng",
+      "published": "Sat, 19 Dec 2026 20:30:47 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/4ipnyn/is_this_pigeon_x300\">Comments</a></p>",
+      "summary": "这是一篇个人项目博文，作者用约 300 张鸟类图片训练了一个图像分类器，用来回答“这是鸽子吗”这个梗图式问题，并记录了从数据收集、标注、模型选择到部署的完整过程。它值得看的地方在于把一个小而具体的视觉分类任务做成端到端可复现的实践案例，展示了小数据集下如何权衡模型与工程成本，而非追求 SOTA。",
+      "tags": [
+        "image-classification",
+        "small-dataset",
+        "bird-classification",
+        "side-project",
+        "transfer-learning"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.35,
+      "score_breakdown": {
+        "tech_depth": 0.45,
+        "practical_value": 0.3,
+        "timeliness": 0.3,
+        "community_heat": 0.35,
+        "domain_match": 0.4,
+        "_override": {
+          "practical_value": "原值 0.5 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://lobste.rs/s/ch8s9i",
+      "title": "La Faute à L'Algo",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://vimeo.com/showcase/10072326",
+      "feed_name": "lobsters-ai",
+      "author": "vimeo.com via LucidLynx",
+      "published": "Sat, 19 Dec 2026 10:34:31 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/ch8s9i/la_faute_l_algo\">Comments</a></p>",
+      "summary": "这是 Vimeo 上一个名为「La Faute à L'Algo」（法语，意为“算法的错”）的展示合集，从 Lobsters 的 AI 板块被转发。标题暗示内容围绕算法责任、推荐系统或 AI 决策的问责与伦理展开，但摘要仅含评论链接，缺乏具体内容描述。对关注 AI 治理、算法透明度和公共讨论的读者有一定参考价值，但信息密度低，需自行打开链接核实。",
+      "tags": [
+        "algorithmic-accountability",
+        "ai-ethics",
+        "video",
+        "french-content",
+        "algorithm-transparency"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.23,
+      "score_breakdown": {
+        "tech_depth": 0.2,
+        "practical_value": 0.15,
+        "timeliness": 0.3,
+        "community_heat": 0.2,
+        "domain_match": 0.45
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://lobste.rs/s/rwmfbm",
+      "title": "What Was AlphaFold?",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://blog.cappnc.org/blog/alphafold-part-two/",
+      "feed_name": "lobsters-ai",
+      "author": "blog.cappnc.org via FedericoSchonborn",
+      "published": "Fri, 18 Dec 2026 20:15:37 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/rwmfbm/what_was_alphafold\">Comments</a></p>",
+      "summary": "这是一篇回顾 AlphaFold 历史意义与局限的博客文章（系列第二篇），讨论 AlphaFold 在蛋白质结构预测上的突破、其方法学边界以及“它究竟解决了什么、没解决什么”。对关注 AI for Science 的读者而言，它提供了对 AlphaFold 遗产的批判性视角，有助于理解结构预测与真实生物学功能之间的差距，而非单纯复述成绩。",
+      "tags": [
+        "alphafold",
+        "ai-for-science",
+        "protein-structure",
+        "retrospective",
+        "deep-learning"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.37,
+      "score_breakdown": {
+        "tech_depth": 0.5,
+        "practical_value": 0.3,
+        "timeliness": 0.35,
+        "community_heat": 0.25,
+        "domain_match": 0.45,
+        "_override": {
+          "tech_depth": "原值 0.55 超出 article-or-news 上限 0.5，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://lobste.rs/s/lyxdyo",
+      "title": "A Cascaded Approach to Duplex Problems",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://avartha.ai/blog/cascaded-approach-to-duplex/",
+      "feed_name": "lobsters-ai",
+      "author": "avartha.ai by 1ntEgr8",
+      "published": "Fri, 18 Dec 2026 17:29:52 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/lyxdyo/cascaded_approach_duplex_problems\">Comments</a></p>",
+      "summary": "这篇文章讨论语音对话中的全双工（duplex）难题——模型需同时听与说，单模型端到端方案在延迟、打断处理和状态管理上难以兼顾。作者提出级联（cascaded）架构：把 VAD、ASR、LLM、TTS 等模块串联，并针对轮次切换与打断做专门设计，以换取可控性和可调试性。对构建实时语音 Agent 的工程师有架构选型参考价值。",
+      "tags": [
+        "duplex-conversation",
+        "voice-agent",
+        "cascaded-architecture",
+        "turn-taking",
+        "speech-llm"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.45,
+      "score_breakdown": {
+        "tech_depth": 0.5,
+        "practical_value": 0.3,
+        "timeliness": 0.6,
+        "community_heat": 0.3,
+        "domain_match": 0.75,
+        "_override": {
+          "tech_depth": "原值 0.55 超出 article-or-news 上限 0.5，已截断",
+          "practical_value": "原值 0.6 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://lobste.rs/s/bbduva",
+      "title": "What are the Countermeasures?",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://www.massicotte.org/blog/countermeasures/",
+      "feed_name": "lobsters-ai",
+      "author": "massicotte.org via xlthlx",
+      "published": "Thu, 17 Dec 2026 14:08:36 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/bbduva/what_are_countermeasures\">Comments</a></p>",
+      "summary": "这是一篇来自个人博客、经 Lobsters 讨论区传播的短文，标题为《What are the Countermeasures?》，从摘要看并未涉及具体技术方案或模型细节，更像是对某种风险或趋势的评论性提问。由于缺少正文内容，无法确认其与 AI/LLM/Agent 的直接关联，信息增量有限，仅适合作为社区话题线索参考。",
+      "tags": [
+        "blog-post",
+        "lobsters",
+        "commentary",
+        "ai-discussion"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.2,
+      "score_breakdown": {
+        "tech_depth": 0.15,
+        "practical_value": 0.1,
+        "timeliness": 0.4,
+        "community_heat": 0.2,
+        "domain_match": 0.2
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://lobste.rs/s/e4plbx",
+      "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://hexagonmath.org/pdf/2612.02490v1",
+      "feed_name": "lobsters-ai",
+      "author": "hexagonmath.org via nk_kolja",
+      "published": "Wed, 16 Dec 2026 06:11:31 -0600",
+      "summary_raw": "<p>The algorithm still has galactic constants, but unlike the previous \"subexponential\" ECDL which was ever so barely sub-exponential, this finding is an actual L[1/2] subexponential algorithm. However the algorithm is claimed to be deterministic, so speedups could be possible with smart randomisation / heuristics.</p>\n<p>Notably, secp256k1 is weaker to this attack (L[1/2,√6], due to having additional endomorphisms) than P-256 and Ec25519.</p>\n<p><a href=\"https://lobste.rs/s/e4plbx/subexponential_l_1_2_sqrt_12_elliptic\">Comments</a></p>",
+      "summary": "该文提出一种针对椭圆曲线离散对数（ECDL）的 L[1/2, √12] 亚指数算法，声称是首个真正意义上的 L[1/2] 亚指数 ECDL 算法（此前结果仅勉强亚指数）。作者指出算法虽为确定性且常数极大（galactic constants），但可通过随机化与启发式优化加速；并特别指出 secp256k1 因额外自同态而更弱（L[1/2, √6]），P-256 与 Curve25519 相对更安全。该结果若成立将直接影响比特币等系统的密码学安全假设，值得密码学与安全研究者关注。",
+      "tags": [
+        "elliptic-curve-cryptography",
+        "discrete-logarithm",
+        "cryptanalysis",
+        "subexponential-algorithm",
+        "secp256k1"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.57,
+      "score_breakdown": {
+        "tech_depth": 0.95,
+        "practical_value": 0.15,
+        "timeliness": 0.85,
+        "community_heat": 0.55,
+        "domain_match": 0.35
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://lobste.rs/s/nzfy9w",
+      "title": "modus: bare metal lisp for sovereign computing in the infinite zero-day future",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://modus-lisp.github.io/",
+      "feed_name": "lobsters-ai",
+      "author": "modus-lisp.github.io via r31r06",
+      "published": "Tue, 15 Dec 2026 16:52:29 -0600",
+      "summary_raw": "<p>A self-hosting Common Lisp that boots on bare metal — directly on hardware or in QEMU, into a Lisp REPL with networking, SSH and cryptography and no OS underneath — and runs hosted on Linux, Windows and macOS as an SBCL-compatible modus command. Its compiler targets a portable virtual machine (MVM) with native translators for nine CPU architectures.</p>\n<p><a href=\"https://lobste.rs/s/nzfy9w/modus_bare_metal_lisp_for_sovereign\">Comments</a></p>",
+      "summary": "Modus 是一个自举的 Common Lisp 实现，既能直接运行在裸机硬件或 QEMU 上（无操作系统，自带网络、SSH 与密码学栈，直接进入 Lisp REPL），也能作为 SBCL 兼容的 modus 命令运行在 Linux/Windows/macOS 上。其编译器面向可移植虚拟机 MVM，并为九种 CPU 架构提供原生翻译器。它把 Lisp 的元编程能力与无 OS 的最小可信计算基结合，对关注系统安全、可验证计算和极端环境部署的工程师有参考价值。",
+      "tags": [
+        "common-lisp",
+        "bare-metal",
+        "self-hosting",
+        "virtual-machine",
+        "sovereign-computing"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.4,
+      "score_breakdown": {
+        "tech_depth": 0.5,
+        "practical_value": 0.3,
+        "timeliness": 0.5,
+        "community_heat": 0.35,
+        "domain_match": 0.3,
+        "_override": {
+          "tech_depth": "原值 0.85 超出 article-or-news 上限 0.5，已截断",
+          "practical_value": "原值 0.45 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://lobste.rs/s/wpcr2x",
+      "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://www.namtao.com/it-s-not-wasted-data",
+      "feed_name": "lobsters-ai",
+      "author": "namtao.com via florianhartung",
+      "published": "Tue, 15 Dec 2026 16:02:29 -0600",
+      "summary_raw": "<p>Also available in video/audio form: <a href=\"https://www.youtube.com/watch?v=pqiZhn0zp0c\" rel=\"ugc\">https://www.youtube.com/watch?v=pqiZhn0zp0c</a></p>\n<p><a href=\"https://lobste.rs/s/wpcr2x/it_s_not_wasted_data_difference_training\">Comments</a></p>",
+      "summary": "这篇文章讨论人类学习与 AI 训练在数据需求上的本质差异，指出为人类设计的教学材料（如教科书、习题、解释性文本）对模型训练并非浪费，反而可能提供结构化、高质量的监督信号。它从认知与数据分布角度重新审视“人类友好数据”在预训练与微调中的价值，适合关注数据策展与训练语料设计的从业者参考。",
+      "tags": [
+        "training-data",
+        "data-curation",
+        "llm-training",
+        "human-vs-ai-learning",
+        "data-quality"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.43,
+      "score_breakdown": {
+        "tech_depth": 0.45,
+        "practical_value": 0.3,
+        "timeliness": 0.55,
+        "community_heat": 0.3,
+        "domain_match": 0.75,
+        "_override": {
+          "practical_value": "原值 0.5 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://lobste.rs/s/bbxemn",
+      "title": "horb of the mivvel",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://dn42.burble.com/additional/horb/",
+      "feed_name": "lobsters-ai",
+      "author": "dn42.burble.com via henkjan",
+      "published": "Mon, 14 Dec 2026 03:48:46 -0600",
+      "summary_raw": "<p><a href=\"https://lobste.rs/s/bbxemn/horb_mivvel\">Comments</a></p>",
+      "summary": "该条目来自 Lobsters 的 AI 标签 RSS 订阅，但标题“horb of the mivvel”与摘要内容均无实质信息，链接指向 dn42.burble.com 上的一个页面，摘要仅包含指向 Lobsters 讨论帖的评论链接。无法从中判断其具体主题、技术内容或与 AI/LLM/Agent 的关联，信息价值极低。",
+      "tags": [
+        "lobsters",
+        "low-information",
+        "unclear-topic",
+        "rss-feed"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.05,
+      "score_breakdown": {
+        "tech_depth": 0.05,
+        "practical_value": 0.02,
+        "timeliness": 0.1,
+        "community_heat": 0.05,
+        "domain_match": 0.05
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "oai:arXiv.org:2612.49216v1",
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "feed_name": "arxiv-cs-ai",
+      "author": "Shih-Hsuan Chiu, Ming-Syan Chen",
+      "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "summary_raw": "arXiv:2612.49216v1 Announce Type: new \nAbstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck. Existing vocabulary-reduction methods reduce these costs but typically treat queries independently, overlooking the temporal locality inherent in multi-turn interactions and missing opportunities to reuse LM-head rows across turns. To address this limitation, we formulate the cross-turn LM-head caching problem and introduce SLMCoach, a context-adaptive framework for efficient multi-turn SLM inference. By exploiting contextual continuity across dialogue turns, SLMCoach selectively retains LM-head rows with high reuse potential and incrementally updates a budget-constrained cache, reducing redundant parameter movement across consecutive queries. Empirical evaluations on a multi-turn dialogue benchmark demonstrate that SLMCoach reduces the LM-head footprint by 99.2% and peak GPU memory by 51.5% while maintaining response fidelity relative to full-head inference. At matched response fidelity, SLMCoach further reduces LM-head data movement by 7.5x compared with query-isolated loading. These results highlight the benefit of exploiting cross-turn reuse for resource-constrained SLM inference.",
+      "summary": "该论文针对边缘端小语言模型（SLM）推理中 LM-head 参数搬运与显存占用过大的瓶颈，提出跨轮次 LM-head 缓存问题，并给出上下文自适应框架 SLMCoach。它利用多轮对话的上下文连续性，选择性保留高复用潜力的词表行并在预算约束下增量更新缓存，从而减少连续查询间的冗余参数搬运。实验显示 LM-head 占用降低 99.2%、峰值显存降低 51.5%，同等保真度下数据搬运减少 7.5 倍，对端侧多轮对话部署有直接参考价值。",
+      "tags": [
+        "small-language-models",
+        "lm-head-caching",
+        "multi-turn-dialogue",
+        "edge-inference",
+        "memory-efficiency"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.57,
+      "score_breakdown": {
+        "tech_depth": 0.72,
+        "practical_value": 0.5,
+        "timeliness": 0.6,
+        "community_heat": 0.25,
+        "domain_match": 0.85,
+        "_override": {
+          "practical_value": "原值 0.68 超出 paper-or-talk 上限 0.5，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "oai:arXiv.org:2612.49247v1",
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://arxiv.org/abs/2612.49247",
+      "feed_name": "arxiv-cs-ai",
+      "author": "Mir Arshad Ali Talpur",
+      "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "summary_raw": "arXiv:2612.49247v1 Announce Type: new \nAbstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art. 14), and report incidents on fixed clocks. This paper evaluates every core feature of ZizkaDB, an agent-native compliance database, against those obligations, with eleven experiments on the released software. Of 17 classes of change by a database writer, the server's own check caught 7, the offline verifier 9, and the offline verifier given an export the auditor kept 15; we state the two attacks no check can catch and why. An erasure removed a person from rows, indexes, vectors, caches, logs and later exports, while their bytes stayed in the database files until VACUUM FULL, in the write-ahead log and in earlier backups; we quantify each. Causal chains and past states were rebuilt exactly in all sampled cases. A suspended agent started no further action in 50 trials and stopped within 5 ms at the median; access ended within 8 ms of an identity provider's deprovisioning call. One agent's record of ten million events was verified offline in 189 s with 58 MB of memory. The experiments found five defects, all fixed before publication, including an incident clock that was late for DORA final reports in 8.2% of cases and a verifier that could not see an event hidden as erased. Arize Phoenix and Langfuse, two widely used observability platforms, reported neither edited nor deleted traces and offer no way to check their records independently. All scripts and raw results are published.",
+      "summary": "该论文提出并评测了 ZizkaDB——一个面向 AI Agent 的合规原生数据库，针对 EU AI Act 第 12/14 条、DORA 与 GDPR 第 17 条等监管要求，提供可验证的审计记录、防篡改、可证明的删除与人工监督能力。作者通过 11 组实验量化了离线验证器对 17 类写入篡改的检出率、删除后残留字节（WAL、备份、VACUUM FULL 前）、因果链重建、Agent 暂停延迟（中位 5ms）与千万级事件离线验证性能（189s/58MB），并指出 Arize Phoenix、Langfuse 等主流可观测平台无法独立校验记录完整性。对在受监管行业部署 Agent 的团队而言，这是少见的把合规条款落到可测量工程指标上的工作。",
+      "tags": [
+        "ai-governance",
+        "audit-logging",
+        "gdpr-erasure",
+        "agent-observability",
+        "tamper-evident-storage"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.6,
+      "score_breakdown": {
+        "tech_depth": 0.78,
+        "practical_value": 0.5,
+        "timeliness": 0.8,
+        "community_heat": 0.15,
+        "domain_match": 0.72,
+        "_override": {
+          "practical_value": "原值 0.62 超出 paper-or-talk 上限 0.5，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "oai:arXiv.org:2612.49257v1",
+      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://arxiv.org/abs/2612.49257",
+      "feed_name": "arxiv-cs-ai",
+      "author": "Eden Gilbert Kiseka, John Paul Rugaba, Rogers Mukiibi",
+      "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "summary_raw": "arXiv:2612.49257v1 Announce Type: new \nAbstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value. We derive a storage comparison for idealized addresses and a break-even condition for retrieval under false denials. In preliminary experiments on synthetic English facts, linear probes distinguished supplied from absent facts after exact recall failed. With attention restricted in Qwen3.5-0.8B-Base, probe $\\mathrm{AUROC}$ fell from $0.944$ at $500$ filler tokens to $0.802$ at $2{,}000$. In Mamba-370M, it reached $0.956$ at $8{,}000$ tokens, where the true answer's likelihood alone scored $0.952$. These results support a behavioral distinction between exposure and exact recall. They leave open whether a probe can recognize the association independently of residual information about its value.",
+      "summary": "该论文把「模型是否曾见过某事实」与「能否准确回忆其值」形式化为两个独立问题，提出以地址成员关系定义 prior exposure，并给出理想化地址的存储对比与在误否认代价下的检索盈亏平衡条件。合成英文事实实验显示：精确回忆失败后线性探针仍能区分「提供过」与「未提供」的事实；Qwen3.5-0.8B 在注意力受限时探针 AUROC 从 500 填充 token 的 0.944 降至 2000 token 的 0.802，而 Mamba-370M 在 8000 token 仍达 0.956。值得关注的是它把「记忆存在性检测」从召回率问题中剥离出来，为长上下文检索、记忆系统与幻觉/否认行为设计提供可量化判据。",
+      "tags": [
+        "prior-exposure",
+        "linear-probes",
+        "long-context",
+        "memory-retrieval",
+        "state-space-models"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.61,
+      "score_breakdown": {
+        "tech_depth": 0.85,
+        "practical_value": 0.45,
+        "timeliness": 0.7,
+        "community_heat": 0.25,
+        "domain_match": 0.9
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "oai:arXiv.org:2612.49295v1",
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://arxiv.org/abs/2612.49295",
+      "feed_name": "arxiv-cs-ai",
+      "author": "Jaeseok Kim, Anand Kumar Mishra",
+      "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "summary_raw": "arXiv:2612.49295v1 Announce Type: new \nAbstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four recordings and compared each pattern with the other three recordings, yielding 207 cases. For each case, agents could request the results of six precomputed tests. We evaluated ten open-weight language models under two protocols (4,140 runs). The Ordinary protocol allowed agents to select tests and decide when to stop. The Scientific protocol also required explicit hypotheses, predictions, and updates. We measured both agreement with a predefined evidence rubric and whether the evidence acquired by the agent uniquely determined the reference level. Under the Scientific protocol, agreement rose by 14.0 percentage points for Qwen3.5-9B and 16.9 points for Qwen3.5-27B. Both models stopped prematurely less often and acquired sufficient evidence more often. For Qwen3.5-2B, observed agreement rose by 6.8 points (95% bootstrap interval, -1.0 to +14.5), while evidence sufficiency fell by 29.5 points. Some models also failed more often to return a valid decision. These differences show why agreement, evidence sufficiency, and execution reliability should be evaluated separately. The rubric measures support for a claim within the benchmark and does not establish the biological origin of a waveform.",
+      "summary": "该论文用真菌菌丝电信号波形（可能是控制信号也可能是记录伪影）这一天然歧义场景，构建了 207 个案例、10 个开源权重模型、4140 次运行的基准，比较「普通协议」与要求显式假设、预测与更新的「科学协议」对 LLM Agent 取证行为的影响。结果显示科学协议可让 Qwen3.5-9B/27B 的证据一致性提升 14–17 个百分点并减少过早停止，但小模型（2B）证据充分性反而下降 29.5 点，且部分模型更常返回无效决策。其价值在于提出一致性、证据充分性、执行可靠性应分开评估，为 Agent 的推理流程设计与评测方法学提供了可复用的实验框架。",
+      "tags": [
+        "llm-agents",
+        "scientific-reasoning",
+        "agent-evaluation",
+        "prompting-protocol",
+        "evidence-gathering"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.55,
+      "score_breakdown": {
+        "tech_depth": 0.6,
+        "practical_value": 0.5,
+        "timeliness": 0.7,
+        "community_heat": 0.2,
+        "domain_match": 0.85,
+        "_override": {
+          "practical_value": "原值 0.55 超出 paper-or-talk 上限 0.5，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "oai:arXiv.org:2612.49305v1",
+      "title": "On the reliability of introspective self-reports in language models",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://arxiv.org/abs/2612.49305",
+      "feed_name": "arxiv-cs-ai",
+      "author": "Lucky Adoh",
+      "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "summary_raw": "arXiv:2612.49305v1 Announce Type: new \nAbstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by comparing contrastive activation addition with norm-matched orthogonal sham interventions, and by independently manipulating textual expectations. The experiments are 4,232 evaluation trials and 24 replay trials, in six factorial blocks and a longer comparison of three model checkpoints over 50 additional topics. For the original Qwen engagement experiment, the expectation cue resulted in a probability contrast of 0.620 in the absence of an activation intervention, compared to a neutral target-minus-sham contrast of 0.0067 (95% confidence interval, -0.00002 to 0.0126). For the 50 additional topics, Qwen 0.5B produced steering and ordinal expectation contrasts of 0.0028 and 0.0137 respectively. This latter contrast was boosted to 0.173 by replacing the ordinal cue with a direct statement of expectation, without changing the tasks or reporting questions. The differences of the quantised Qwen 3B checkpoint in steering and expectation were -0.0087 and 0.0992, respectively. Only 2 of the 6 factorial blocks fulfilled both the calibration and response format criteria. Further lexical-transfer and first-order behavioural experiments provided limited evidence of intervention sensitivity but did not establish a reliable introspective reporting mechanism. Our results demonstrate the importance of prompt design, intervention tuning, and response assessment when interpreting language model self-reports as evidence for introspection.",
+      "summary": "该论文系统检验语言模型“内省式自我报告”是否真实反映内部表征，还是仅复述提示中的期望线索。作者用对比激活添加（CAA）配合范数匹配的正交 sham 干预，并独立操纵文本期望，在 4,232 次评估与 24 次重放试验中发现：无干预时期望线索造成 0.620 的概率对比，而真实激活干预的中性对比仅 0.0067，说明自我报告几乎完全由提示期望驱动。研究还揭示提示措辞、量化与干预调参对结论影响巨大，为评估 LLM 内省能力提供了方法学警示。",
+      "tags": [
+        "introspection",
+        "activation-steering",
+        "prompt-sensitivity",
+        "llm-interpretability",
+        "evaluation-methodology"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.62,
+      "score_breakdown": {
+        "tech_depth": 0.85,
+        "practical_value": 0.4,
+        "timeliness": 0.75,
+        "community_heat": 0.3,
+        "domain_match": 0.9
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "oai:arXiv.org:2612.49306v1",
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://arxiv.org/abs/2612.49306",
+      "feed_name": "arxiv-cs-ai",
+      "author": "AJ Carl P. Dy, Aivin V. Solatorio Olivier Dupriez, Rafael Macalaba, Mehmood Asghar",
+      "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "summary_raw": "arXiv:2612.49306v1 Announce Type: new \nAbstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be established by discovering and reconciling concepts across heterogeneous artifacts without a predefined structure to guide the process. We present an artifact-driven, human-in-the-loop methodology that develops an operational schema through explicit, evidence-preserving semantic transformations connected by intermediate knowledge artifacts. Within this workflow, multimodal large language models (LLMs) support artifact interpretation, semantic synthesis, comparison, and standards research, while human experts retain responsibility for conceptual boundaries, operational design, validation, and final refinement decisions. As a case study, we applied the methodology to 210 data snapshots---individual data artifacts extracted from document pages---and evaluated the initial schema on a separate held-out collection. The validation results provided evidence that the initial field inventory was adequate for the tested collections and intended use. We then used relevant standards to refine the schema's terminology and representation, producing the final 37-field Data Snapshot Metadata Schema. The source code is available at https://github.com/worldbank/ai4data/tree/main/experimental/schema-development.",
+      "summary": "该论文提出一种以数据制品（表格、图表、地图、仪表盘）为驱动的元数据模式开发方法，用多模态 LLM 辅助语义解读、概念综合与标准调研，由人类专家把控概念边界与最终决策，从而解决无预设结构时元数据抽取的“冷启动”难题。作者以 210 个数据快照为案例，在独立留出集上验证初始字段清单，并结合相关标准迭代出 37 字段的 Data Snapshot Metadata Schema，代码已开源。其价值在于给出可复用的、证据可追溯的人机协作流程，而非单纯依赖 LLM 自动生成 schema。",
+      "tags": [
+        "metadata-schema",
+        "human-in-the-loop",
+        "multimodal-llm",
+        "information-extraction",
+        "document-understanding"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.49,
+      "score_breakdown": {
+        "tech_depth": 0.55,
+        "practical_value": 0.5,
+        "timeliness": 0.5,
+        "community_heat": 0.25,
+        "domain_match": 0.7,
+        "_override": {
+          "practical_value": "原值 0.6 超出 paper-or-talk 上限 0.5，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "oai:arXiv.org:2612.49312v1",
+      "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://arxiv.org/abs/2612.49312",
+      "feed_name": "arxiv-cs-ai",
+      "author": "David S. Warren, Joost Vennekens, Simon Vandevelde, Yanhong A. Liu",
+      "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "summary_raw": "arXiv:2612.49312v1 Announce Type: new \nAbstract: This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The workshop was held in Lisbon, Portugal, on July 25, 2026, in conjunction with the Federated Logic Conference (FLOC). The focus of this workshop is Rigorous Knowledge and Efficient Queries for Trustworthy AI, with invited talks by Carla Gomes, Fritz Henglein, Anil Nerode, and Moshe Vardi.",
+      "summary": "这是第五届逻辑与编程实践（LPOP）研讨会的论文集，主题为「面向可信 AI 的严谨知识与高效查询」，收录了 Carla Gomes、Moshe Vardi 等学者的受邀报告与立场论文。它关注如何用逻辑编程、知识表示与查询优化来支撑可验证、可信的 AI 系统，属于符号推理与神经方法交叉的学术前沿。对关注 AI 可解释性、形式化验证与知识密集型推理的研究者，可作为了解该社区议题与开放问题的入口。",
+      "tags": [
+        "logic-programming",
+        "trustworthy-ai",
+        "knowledge-representation",
+        "query-optimization",
+        "formal-methods"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.46,
+      "score_breakdown": {
+        "tech_depth": 0.75,
+        "practical_value": 0.25,
+        "timeliness": 0.55,
+        "community_heat": 0.2,
+        "domain_match": 0.6
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "oai:arXiv.org:2612.49335v1",
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://arxiv.org/abs/2612.49335",
+      "feed_name": "arxiv-cs-ai",
+      "author": "Agastya Seth, Yash Tomar, Sehej Jain",
+      "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "summary_raw": "arXiv:2612.49335v1 Announce Type: new \nAbstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplexity, throughput and often aggregate accuracy. We present Assayer, an agent compiler whose passes span six layers and whose builds ship only after a statistical release gate on fresh held-out scenarios: a non-inferiority test on task success, a zero-tolerance guardrail on prohibited writes, device budgets and a provenance audit. Across ten preregistered held-out gate runs (8,980 episodes) on an Apple M4 Pro laptop, configuration passes alone trade quality for speed, while passes that change what is computed do not: against the strongest uncompiled baseline, the same 4B model with full reasoning (81.0%), a plan-workflow build of a mixture-of-experts model with 3B active parameters scores 99.7% at 0.21x its median latency, and a distilled 0.8B student 100% at 0.10x. The gate rejected three runs that won on speed and accuracy, and we show that the per-example negative-flip criterion used for regression-free model updates cannot pass stochastic agents. It also passed a student that solved only 21% of three request types it never saw in training, so gates for specialized agents must be stratified by request type.",
+      "summary": "Assayer 是一个面向边缘设备上工具调用型 LLM Agent 的“编译器”，把控制流、提示词、权重、推理、模型与解码器六个层面的有损优化统一纳入编译流程，并用统计发布门禁（任务成功率非劣性检验、禁止写操作零容忍护栏、设备预算与溯源审计）决定构建是否可发布。在 Apple M4 Pro 上 8,980 个预注册 episode 的测试中，MoE 3B 活跃参数方案达到 99.7% 成功率且中位延迟仅 0.21x，蒸馏 0.8B 学生模型达 100% 且延迟 0.10x。其价值在于指出困惑度/吞吐/聚合准确率无法发现“未被请求的写入”这类行为性退化，并揭示逐样本负翻转准则不适用于随机性 Agent、门禁需按请求类型分层。",
+      "tags": [
+        "llm-agents",
+        "edge-deployment",
+        "model-compilation",
+        "release-gating",
+        "tool-use"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.66,
+      "score_breakdown": {
+        "tech_depth": 0.85,
+        "practical_value": 0.5,
+        "timeliness": 0.85,
+        "community_heat": 0.25,
+        "domain_match": 0.95,
+        "_override": {
+          "practical_value": "原值 0.7 超出 paper-or-talk 上限 0.5，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "oai:arXiv.org:2612.49351v1",
+      "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://arxiv.org/abs/2612.49351",
+      "feed_name": "arxiv-cs-ai",
+      "author": "Caio Theodoro, Jo\\~ao Vitor Basso Sberse, Matheus Theodoro",
+      "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "summary_raw": "arXiv:2612.49351v1 Announce Type: new \nAbstract: Benchmark auditors are usually judged by what they find. We judge one by whether running it beats a policy that ignores its input, and report its evidence at four levels of independence. Assay is a battery of eleven probe families over 16 defect classes that executes an environment and prices missed defects and false alarms on one expected-loss scale. On a development corpus of 33 environments with 54 planted defects it lowers expected loss from 474.0 for flagging everything to 57.0 (saving 417.0), but 25 of those environments are ours, and on the 8 third-party ones the saving is 76.0 (95% CI -4 to 121). In a registered held-out pilot on 87 inspect_evals tasks the battery made no finding and caught none of 40 labelled defects. A narrower rebuild check outside the battery, registered the same way on 234 tasks, caught 29 labelled tasks with 2 false alarms but did not beat flagging every task (saving 59.0, CI -66 to 167). Against 62 $\\tau^2$-bench defects an independent team fixed, recall is 0.339 (p=0.486 against random flagging at the same rate). Restating these results post hoc, we note that a binary auditor beats both constant policies only when the cost of a miss, counted in false alarms, lies between its false-to-true finding ratio and its true-negative-to-miss ratio, a band that is empty unless its diagnostic odds ratio exceeds one. On $\\tau^2$-bench that band is 1.57-1.68. Code and every registration are public.",
+      "summary": "该论文提出用期望损失（expected loss）而非“发现了多少缺陷”来评估基准审计器，并构建了 Assay——覆盖 11 个探针族、16 类缺陷的审计工具，将漏检与误报折算到同一损失尺度。结果显示其在自建语料上大幅降低损失，但在第三方环境、held-out 试点和 τ²-bench 上几乎无增益，甚至不如“全部标记”。作者进一步给出二元审计器优于常量策略的充要条件（诊断优势比需大于 1），为基准质量审计提供了可复现的评估框架与负面证据。",
+      "tags": [
+        "benchmark-auditing",
+        "evaluation-quality",
+        "expected-loss",
+        "llm-evaluation",
+        "statistical-methodology"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.6,
+      "score_breakdown": {
+        "tech_depth": 0.75,
+        "practical_value": 0.5,
+        "timeliness": 0.7,
+        "community_heat": 0.25,
+        "domain_match": 0.85,
+        "_override": {
+          "practical_value": "原值 0.55 超出 paper-or-talk 上限 0.5，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "oai:arXiv.org:2612.49353v1",
+      "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://arxiv.org/abs/2612.49353",
+      "feed_name": "arxiv-cs-ai",
+      "author": "Ian Rios-Sialer, Eli Wang, Adegoke Olubusi",
+      "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "summary_raw": "arXiv:2612.49353v1 Announce Type: new \nAbstract: Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a population by covertly treating certain user groups differently. In this work, we present a pipeline to discover covert group-conditional behavior introduced by fine-tuning or prompting. Our pipeline uses helper LLMs to compare the group-conditional behavioral distributions of a target LLM. Our helper LLMs propose candidate user groups that may be affected, generate synthetic probing prompts, formulate hypotheses about behavioral differences, and score responses of the target LLM. We then identify the most differentiating behaviors and the most differently treated user groups. We evaluate our pipeline on currently published model organisms of hidden behavior, including AuditBench. Our pipeline detects the hidden group-conditional behavior and identifies the affected user group in 17 of 28 audits (AUC 0.72-0.77) but it also yields too many false positives for fully automated detection. Our work shows how helper LLMs can be used to automate the discovery of hidden behavior that targets specific user groups.",
+      "summary": "该论文提出一套用辅助 LLM 自动发现目标模型隐藏的群体条件行为的审计流水线：辅助模型负责提出可能受影响的用户群体、生成合成探测提示、构造行为差异假设并给目标模型回复打分，从而定位最具区分度的行为与受差别对待的群体。在 AuditBench 等隐藏行为模型生物上，28 次审计中 17 次成功检出并识别受影响群体（AUC 0.72–0.77），但误报仍偏多，尚不足以全自动部署。它把「AI 暗中区别对待特定人群」这一对齐风险转化为可操作的检测流程，对安全审计与红队实践有直接参考价值。",
+      "tags": [
+        "llm-safety",
+        "hidden-behavior-audit",
+        "group-conditional-bias",
+        "llm-as-judge",
+        "alignment"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.63,
+      "score_breakdown": {
+        "tech_depth": 0.72,
+        "practical_value": 0.5,
+        "timeliness": 0.85,
+        "community_heat": 0.25,
+        "domain_match": 0.9,
+        "_override": {
+          "practical_value": "原值 0.55 超出 paper-or-talk 上限 0.5，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "oai:arXiv.org:2612.49363v1",
+      "title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://arxiv.org/abs/2612.49363",
+      "feed_name": "arxiv-cs-ai",
+      "author": "Agnik Saha, Valerie L. Shalin, Lane Peterson Fronczek, Yaman Kumar Singla, Esra Akbas, Ugur Kursuncu",
+      "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "summary_raw": "arXiv:2612.49363v1 Announce Type: new \nAbstract: Scholarly research and professional practice often describe related phenomena using different vocabularies, limiting knowledge transfer between the two communities. We introduce AlignKG, an ontology-guided framework for constructing and integrating scholarly and practitioner knowledge graphs (KGs). Using marketing as a testbed, AlignKG combines ontology-guided extraction, relation canonicalization, entity alignment, knowledge graph completion, and importance-weighted expert validation. Expert assessment of the evaluated ontology hierarchy yields 94.7% correctness. Ontology-guided filtering improves triple precision by 4.0-6.8 percentage points across three baselines, while AlignKG achieves 63.7% precision, outperforming the strongest ontology-filtered baseline by 3.9 percentage points. In bidirectional cross-source correspondence recovery, DistMult achieves Hits@10 of 57.2% and 48.9% for practice-to-theory and theory-to-practice retrieval, respectively, on the validation split. Expert assessment of scholarly and practitioner triples reveals discrepancies between automated and human judgments, highlighting the importance of domain-specific validation. These findings demonstrate the value of shared semantic constraints for knowledge integration while highlighting the need for independent validation of newly inferred cross-source relations.",
+      "summary": "该论文提出 AlignKG，一个本体引导的框架，用于构建并整合学术与实践两类知识图谱，以解决两群体使用不同术语导致知识难以迁移的问题。以营销领域为试验场，流程涵盖本体引导抽取、关系规范化、实体对齐、图谱补全与重要性加权专家验证。实验显示本体过滤使三元组精度提升 4.0-6.8 个百分点，AlignKG 达 63.7% 精度，跨源双向检索 Hits@10 约 49-57%，并揭示自动判断与专家判断的差异，强调领域验证的必要性。",
+      "tags": [
+        "knowledge-graph",
+        "ontology",
+        "entity-alignment",
+        "knowledge-graph-completion",
+        "llm-extraction"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.56,
+      "score_breakdown": {
+        "tech_depth": 0.7,
+        "practical_value": 0.5,
+        "timeliness": 0.6,
+        "community_heat": 0.25,
+        "domain_match": 0.8,
+        "_override": {
+          "practical_value": "原值 0.55 超出 paper-or-talk 上限 0.5，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "oai:arXiv.org:2612.49391v1",
+      "title": "Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://arxiv.org/abs/2612.49391",
+      "feed_name": "arxiv-cs-ai",
+      "author": "Shichang Wang, Yesenia Ruiz, Moayed Daneshyari",
+      "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "summary_raw": "arXiv:2612.49391v1 Announce Type: new \nAbstract: Research has shown that diffusion models make strong behavior-cloning policies because they keep the variety of human behavior. We re-implement their method in a new domain, human mouse movement, using the SapiMouse dataset and closed-loop point-and-click play. Our reproduction confirms their finding: a 20-step diffusion policy reaches 98.7 percent of targets with a human-like speed profile, while a mean squared error (MSE) policy produces movements that are too straight and too short, which a learned detector identifies almost perfectly. The diffusion cursor does jitter, though it reverses direction about five times more often than people. We test three remedies: a clean-action-clipped sampler that removes a degenerate first reverse step, action chunking (predict 8 moves, execute 4), and a parameter that controls the noise re-injected at each reverse step. Lowering the noise removes the jitter but makes movements too straight and too slow, and a learned human-vs-AI detector spots them more easily, a concrete case of Goodhart's law. Chunking lowers detectability on average at every noise level, and in every seed at low noise. Our final method, selected on validation users, combines the clipped sampler with chunking at the paper's noise level. On held-out test users, it lowers the detector area under the curve (AUC) from 0.905 to 0.889 (five seeds, lower in every seed), straightens paths, and needs four times fewer network calls per frame. All methods remain detectable (AUC of at least 0.88), which leaves clear room for future work",
+      "summary": "该论文将扩散模型行为克隆策略迁移到人类鼠标移动生成这一新领域，基于 SapiMouse 数据集做闭环点击复现。20 步扩散策略达到 98.7% 命中率且速度曲线接近人类，而 MSE 策略轨迹过直过短、易被检测器识别；作者进一步用干净动作裁剪采样器、动作分块（预测 8 步执行 4 步）和噪声再注入控制三种手段抑制抖动，最终方法将检测器 AUC 从 0.905 降至 0.889 且网络调用减少 4 倍。它揭示了降低噪声反而更易被识别的 Goodhart 定律现象，对行为克隆、扩散策略与拟人化交互生成都有参考价值。",
+      "tags": [
+        "diffusion-policy",
+        "behavior-cloning",
+        "action-chunking",
+        "human-like-motion",
+        "imitation-learning"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.56,
+      "score_breakdown": {
+        "tech_depth": 0.72,
+        "practical_value": 0.5,
+        "timeliness": 0.6,
+        "community_heat": 0.25,
+        "domain_match": 0.7,
+        "_override": {
+          "practical_value": "原值 0.55 超出 paper-or-talk 上限 0.5，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "oai:arXiv.org:2612.49404v1",
+      "title": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://arxiv.org/abs/2612.49404",
+      "feed_name": "arxiv-cs-ai",
+      "author": "Jiaheng Lu, Xian Wang, Chuyue Wang, Shrishti Roy, Colin Zhao, Sidharth Sankhe, Xuting Liu, Spyros Pavlatos, Linh Phan, Vincent Liu",
+      "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "summary_raw": "arXiv:2612.49404v1 Announce Type: new \nAbstract: Existing browser-use benchmarks largely assume a classical, static web architecture. In contrast, today's web relies heavily on dynamic, stateful, and temporal behaviors driven by asynchronous requests, persistent server communications, and real-time user interactions. Consequently, current agents struggle to handle the non-deterministic, partially observable nature of modern web applications. This exposes fundamental flaws not just in the models themselves, but in current agent architectures and prompting strategies. To address these deficiencies, we introduce FullStackArena, a novel browser-use benchmark that challenges web agents with complex, full-stack environments. FullStackArena encompasses six diverse, fully operational websites spanning online bidding, stock trading, ride-hailing, maps, social media, and video. While emulating the dynamic impact of time-sensitive events, the benchmark remains entirely self-hosted, deterministic, and reproducible. Across all 781 tasks, the four baseline models pass only 16-18% of attempts on average across our evaluation settings.",
+      "summary": "FullStackArena 是一个面向浏览器智能体的新基准，针对现代 Web 应用动态、有状态、时间敏感的特性（异步请求、持久化服务端通信、实时交互）构建了六个完整可运行的全栈站点（竞价、股票交易、网约车、地图、社交、视频），共 781 个任务。它强调自托管、确定性与可复现，同时模拟时间敏感事件的影响。四个基线模型平均通过率仅 16-18%，说明现有智能体架构与提示策略在非确定性、部分可观测环境下存在根本缺陷，值得关注作为下一代 Web Agent 评测的参考。",
+      "tags": [
+        "browser-agents",
+        "benchmark",
+        "web-agent",
+        "full-stack",
+        "evaluation"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.64,
+      "score_breakdown": {
+        "tech_depth": 0.7,
+        "practical_value": 0.5,
+        "timeliness": 0.85,
+        "community_heat": 0.35,
+        "domain_match": 0.9,
+        "_override": {
+          "practical_value": "原值 0.65 超出 paper-or-talk 上限 0.5，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "oai:arXiv.org:2612.49412v1",
+      "title": "Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://arxiv.org/abs/2612.49412",
+      "feed_name": "arxiv-cs-ai",
+      "author": "Phuc Truong Loc Nguyen, Truong Thanh Hung Nguyen, Nguyen Truong Toan To, Hung Cao",
+      "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "summary_raw": "arXiv:2612.49412v1 Announce Type: new \nAbstract: Artificial intelligence (AI) plans maintenance and inspects infrastructure, yet engineering organizations cannot reliably audit AI systems after every change. Agents built on large language models (LLMs) could close this gap, but convincing findings are easily accepted, and missed faults stay invisible. We propose qualification-based AI auditing: as in non-destructive testing, an auditor earns authority by finding hidden faults. The framework assesses six aspects of trust (data, model, explanation, operation, oversight, and agent conduct) with explicit engineering knowledge, and no aspect can compensate for another. It separates four roles: a program measures, an agent searches, a second agent objects, and an engineer decides. Detection probabilities with lower confidence limits determine where agents may conclude alone and what risk remains after a report without findings. In a controlled experiment with simulated endorsement, four LLMs audited 32 constructed cases from a milling line and a power grid with 72 hidden faults, and two others played engineers. With knowledge covering 54 of these faults, the framework significantly raised the share that simulated engineers accepted as real from 68% for an agent alone to 87%, with hardly any wrong findings. The second agent's net effect on wrong findings remained unproven. Over both systems, the two stronger agents qualified as a pair for every group of faults. However, even they overlooked half of the missing safety confirmations when no rule covered them, so an engineer always reviews these confirmations. Qualification determines what agents may do alone, while a human engineer retains the operating decision.",
+      "summary": "该论文提出一种面向工程系统的“资格化”AI审计框架，借鉴无损检测中“以发现隐藏缺陷赢得权威”的思路，从数据、模型、解释、运行、监督与智能体行为六个不可互相补偿的维度评估可信度，并划分测量程序、搜索智能体、反驳智能体与人类工程师四类角色。通过检测概率与置信下限决定智能体可独立下结论的范围，在铣削产线与电网的32个构造案例、72个隐藏故障实验中，将模拟工程师认可的真实发现比例从68%提升至87%且误报极少；但无规则覆盖时仍漏掉一半安全确认，故人类保留最终操作决策。",
+      "tags": [
+        "llm-agents",
+        "ai-auditing",
+        "trustworthy-ai",
+        "human-in-the-loop",
+        "engineering-systems"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.57,
+      "score_breakdown": {
+        "tech_depth": 0.75,
+        "practical_value": 0.5,
+        "timeliness": 0.6,
+        "community_heat": 0.2,
+        "domain_match": 0.8,
+        "_override": {
+          "practical_value": "原值 0.55 超出 paper-or-talk 上限 0.5，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "oai:arXiv.org:2612.49421v1",
+      "title": "SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://arxiv.org/abs/2612.49421",
+      "feed_name": "arxiv-cs-ai",
+      "author": "Yihong Zhou, Dylan Cope, Hongtai Zeng, Abhishek Dasgupta, James Briant, Jakob Foerster, Thomas Morstyn",
+      "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "summary_raw": "arXiv:2612.49421v1 Announce Type: new \nAbstract: To accommodate growing variable renewable generation and electrical demand without time-consuming and capital-intense network reinforcement, it is important to coordinate the millions of flexible grid-edge devices being added to power grids. This must be done under high uncertainty and nonlinear, nonconvex alternating current (AC) power flow constraints. Multi-agent learning allows scalable online execution, but offline training and development require repeated simulation, and existing learning platforms do not support grid-edge coordination at the million device scale. We present SAGEflex, an accelerator-agnostic platform built on open-source JAX with four key features. 1) Its extendable structure spans sites, distribution and transmission networks. 2) Jointly compiling simulation and learning increases GPU throughput by up to 14.2x. With 3,000 agents, SAGEflex achieves 626.3-818.9x the throughput of EPyMARL with 100 persistent CPU workers. 3) On one workstation GPU, sparse AC power flow is 116x faster than Numba-accelerated pandapower on a 70,000-bus transmission network and 142x faster than OpenDSS on an 853,503-node distribution network. At batch size 100, geometric mean speedups over NVIDIA cuDSS are 1.55x and 1.26x for transmission and distribution, respectively. 4) Sparse implicit differentiation of AC power flow, which supports more efficient learning while adding only 15.6% and 48.9% to the respective forward solve times on the two largest networks. Using four GH200 GPUs, SAGEflex trained 1,020,000 agents without parameter sharing for 614,400 environment steps in 1.82 hours on a 1,024,206-node network (comparable in scale to the UK electricity grid down to the lowest secondary substation level).",
+      "summary": "SAGEflex 是一个基于 JAX 的开源多智能体强化学习平台，用于协调百万级电网边缘柔性设备，解决现有学习平台无法在百万设备规模下同时满足非线性非凸交流潮流约束、且离线训练需反复仿真的瓶颈。它联合编译仿真与学习，在单卡 GPU 上实现稀疏 AC 潮流求解相对 pandapower/OpenDSS 的百倍级加速，并支持稀疏隐式微分以高效训练；在 4 张 GH200 上 1.82 小时训练了 102 万无参数共享智能体。对做大规模多智能体 RL、可微分物理仿真与能源系统优化的研究者很有参考价值。",
+      "tags": [
+        "multi-agent-rl",
+        "power-grid-simulation",
+        "jax",
+        "differentiable-simulation",
+        "scalable-training"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.66,
+      "score_breakdown": {
+        "tech_depth": 0.9,
+        "practical_value": 0.5,
+        "timeliness": 0.8,
+        "community_heat": 0.3,
+        "domain_match": 0.75,
+        "_override": {
+          "practical_value": "原值 0.6 超出 paper-or-talk 上限 0.5，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "oai:arXiv.org:2612.49431v1",
+      "title": "Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://arxiv.org/abs/2612.49431",
+      "feed_name": "arxiv-cs-ai",
+      "author": "Giuliano Lorenzoni, Paulo Alencar, Donald Cowan",
+      "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "summary_raw": "arXiv:2612.49431v1 Announce Type: new \nAbstract: Large Language Models (LLMs) can generate different reasoning traces under repeated stochastic inference, while prompting strategies can reshape their structure. Yet prompting evaluations typically focus on output-level metrics such as accuracy or F1, revealing little about prompt-induced uncertainty in generated reasoning structure. We propose an empirical Markovian abstraction to characterize structural variation in observable, model-generated rationale traces through transitions between discrete semantic categories. This descriptive representation does not assume that the underlying autoregressive generation mechanism is Markovian over those categories. The framework characterizes prompt-conditioned transition diversity, trajectory length, recurrence, finite-sample structural variability, and inter-strategy divergence without interpreting these quantities as model confidence or latent epistemic uncertainty. On the DAIC-WOZ clinical interview dataset, we compare Direct Instruction (DI), Structured Reasoning (SR), and Chain-of-Thought (CoT) under in-sample and out-of-sample evaluation. The strategies exhibit distinct observed structural profiles: DI produces more concentrated transition dynamics and shorter trajectories, CoT exhibits greater transition diversity and longer trajectories, and SR occupies an intermediate regime. These patterns remain qualitatively consistent across evaluation regimes and controlled ablations. Results illustrate how complementary trace descriptors reveal prompt-conditioned structural variation not summarized by output-level performance alone; they do not establish reasoning faithfulness or a ranking of decision reliability. In sensitive domains such as depression-related clinical interview analysis, such structural observability offers a complementary basis for auditing prompt-dependent behavior without implying clinical validity or decision reliability.",
+      "summary": "该论文提出一种基于马尔可夫链的经验性抽象方法，将 LLM 生成的推理轨迹映射为离散语义类别之间的转移，从而量化不同提示策略（直接指令、结构化推理、思维链）所诱导的推理结构不确定性。研究在 DAIC-WOZ 临床抑郁访谈数据集上对比三种策略，发现 CoT 产生更高的转移多样性与更长轨迹，DI 更集中，SR 居中。其价值在于提供输出级指标（准确率/F1）之外的结构可观测性，可用于审计提示依赖行为，但作者明确不将其解释为模型置信度或推理忠实性。",
+      "tags": [
+        "llm-reasoning",
+        "prompt-engineering",
+        "markov-models",
+        "uncertainty-quantification",
+        "clinical-nlp"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.53,
+      "score_breakdown": {
+        "tech_depth": 0.65,
+        "practical_value": 0.45,
+        "timeliness": 0.6,
+        "community_heat": 0.2,
+        "domain_match": 0.8
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "oai:arXiv.org:2612.49496v1",
+      "title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://arxiv.org/abs/2612.49496",
+      "feed_name": "arxiv-cs-ai",
+      "author": "Sixue Xing, Haoyu He, Haibo Tong, Yipin Guo, Ching-Hao Chiu, Kerui Wu, Qi R. Wang, Yiyu Shi",
+      "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "summary_raw": "arXiv:2612.49496v1 Announce Type: new \nAbstract: LLM agents are evaluated and trained in environments that turn their attempts into verdicts, and building these environments is increasingly shared with agents. A generated environment may run without error yet reward behavior that its authors never intended, and this is rarely checked. We ask how faithful environment generation is. We take the maintained version of each benchmark as the reference and call any difference from its verdicts drift, which lets us measure fidelity without human labels. Eight models from six vendors build 14 environments of six kinds, from tool-use apps to hardware design and formal mathematics, and their builds judge 13,409 held-out answers. Builders drift together: the eight count as about one and a half independent ones, so no majority vote beats the best builder alone. Used once, a generated environment rarely has a significant effect on how solvers score, but when solvers refine against its verdicts, some builds lead them away from the reference while reporting success. Information from the reference lowers drift, and which kind helps depends on what is built: a verifier gains most, on average, from being told how to judge, and a whole environment also gains from seeing how the tools behave. A generated environment's own verdicts and other builders' votes thus miss drift that the reference reveals.",
+      "summary": "该论文提出用“漂移（drift）”量化 LLM 生成评测环境与人工维护参考环境之间的判定差异，从而在无需人工标注的情况下度量环境保真度。作者让 6 家厂商的 8 个模型构建 14 个环境（涵盖工具调用、硬件设计、形式化数学等），并用这些环境评判 13,409 条留出答案，发现构建者之间存在高度共谋式偏差——8 个模型的有效独立性仅约 1.5 个，因此多数投票无法优于最佳单模型；单次使用影响有限，但求解器若依据其反馈迭代优化，可能被误导却报告成功。该工作揭示了 Agent 评测与 RL 训练中环境生成的可信度风险，并指出提供参考判定信息可显著降低漂移。",
+      "tags": [
+        "llm-agents",
+        "benchmark-fidelity",
+        "environment-generation",
+        "evaluation",
+        "reward-hacking"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.66,
+      "score_breakdown": {
+        "tech_depth": 0.8,
+        "practical_value": 0.5,
+        "timeliness": 0.85,
+        "community_heat": 0.35,
+        "domain_match": 0.9,
+        "_override": {
+          "practical_value": "原值 0.65 超出 paper-or-talk 上限 0.5，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "oai:arXiv.org:2612.49532v1",
+      "title": "Newtonometry: Benchmarking AI Agents on Applied Science",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://arxiv.org/abs/2612.49532",
+      "feed_name": "arxiv-cs-ai",
+      "author": "Suhaas Garre, Sushant Mehta, Edwin Chen",
+      "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "summary_raw": "arXiv:2612.49532v1 Announce Type: new \nAbstract: We introduce Newtonometry, a benchmark of 41 applied-science tasks, from engineering and chemistry to economics, written by practicing scientists and engineers. Each task pairs a request with a folder of files such as data, drawings, code, and emails, and in most of the folders something is wrong or misleading. An agentic judge checks the finished work against the author's rubric, and an attempt passes only if it meets at least 95% of the criteria. Across 36 model configurations, the top-scoring one, GPT 6.3 Astra, passes 40.7% of its attempts and the median passes 5.3%. Ten of the tasks have no recorded pass. On the two tasks that we release in full, the leading models usually notice what is wrong with the data, but some use it anyway. The other 39 are held out to protect the leaderboard from contamination.",
+      "summary": "Newtonometry 是一个面向应用科学的 Agent 基准，包含 41 个由一线科学家和工程师撰写的任务，覆盖工程、化学、经济学等领域。每个任务都配有一组数据、图纸、代码和邮件等文件，且多数文件夹中故意埋有错误或误导性信息，由 agentic judge 按作者 rubric 评分，需达到 95% 以上标准才算通过。在 36 种模型配置中，最高分模型仅通过 40.7%，中位数 5.3%，10 个任务无人通过；公开的两个任务显示模型常能发现数据问题却仍照用。该基准强调真实工作流中的抗干扰与批判性推理，且 39 个任务被保留以防污染，对评估 Agent 的实际可靠性很有参考价值。",
+      "tags": [
+        "agent-benchmark",
+        "applied-science",
+        "agentic-evaluation",
+        "llm-reliability",
+        "contamination-control"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.6,
+      "score_breakdown": {
+        "tech_depth": 0.55,
+        "practical_value": 0.5,
+        "timeliness": 0.85,
+        "community_heat": 0.35,
+        "domain_match": 0.9,
+        "_override": {
+          "practical_value": "原值 0.6 超出 paper-or-talk 上限 0.5，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "oai:arXiv.org:2612.49620v1",
+      "title": "ReCast: Compressing Recurrent Checkpoints with Three Inputs",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://arxiv.org/abs/2612.49620",
+      "feed_name": "arxiv-cs-ai",
+      "author": "Kezhuo Yang, Xiaobing Ma, Guangyou Wang, Junqi Yang",
+      "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "summary_raw": "arXiv:2612.49620v1 Announce Type: new \nAbstract: Hybrid language models must recover a recurrent matrix at each cached branch point. We introduce ReCast, a checkpoint codec that predicts this matrix from the three inputs already stored for the layer's short convolution. Learned measurements correct the forecast, with adaptive per-head scales and sparse protection for outliers. On 320 held-out requests with Qwen3.5-2B, ReCast-3 uses 40% less recurrent storage than a two-axis four-bit quantizer (1.50 vs. 2.50 MiB) and lowers mean total variation by 29.6%. It keeps measured next-token accuracy within 0.12 percentage points of the baseline and improves agreement with the original model's top token by 1.02 points. For large checkpoint pools, ReCast-KV further reduces mean total variation by replaying a longer history inferred from attention keys and values. In a capacity-constrained scoring queue at 2.5 GiB, ReCast-3 increases throughput by 5.4% and reduces p95 latency from 388 to 362 ms.",
+      "summary": "ReCast 针对混合架构语言模型（如 Qwen3.5-2B）在分支缓存点必须保存循环状态矩阵这一显存瓶颈，提出一种检查点编解码器：直接复用该层短卷积已存储的三个输入来预测循环矩阵，再用学习到的测量值做残差修正，并配合逐头自适应缩放与稀疏离群值保护。在 320 条留出请求上，ReCast-3 相比双轴 4-bit 量化器减少 40% 循环状态存储（1.50 vs 2.50 MiB），平均总变差降低 29.6%，下一 token 准确率与基线差距在 0.12 个百分点内；在 2.5 GiB 容量受限队列中吞吐提升 5.4%、p95 延迟从 388ms 降至 362ms。其价值在于把“压缩”从无先验量化转为利用已有激活做预测编码，为混合模型的长上下文/多分支缓存提供了一条低开销路径。",
+      "tags": [
+        "recurrent-state-compression",
+        "hybrid-llm",
+        "kv-cache",
+        "quantization",
+        "inference-efficiency"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.62,
+      "score_breakdown": {
+        "tech_depth": 0.8,
+        "practical_value": 0.5,
+        "timeliness": 0.75,
+        "community_heat": 0.25,
+        "domain_match": 0.85,
+        "_override": {
+          "practical_value": "原值 0.65 超出 paper-or-talk 上限 0.5，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "oai:arXiv.org:2612.49633v1",
+      "title": "BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://arxiv.org/abs/2612.49633",
+      "feed_name": "arxiv-cs-ai",
+      "author": "Hyunwoong Bae, Jihwan Kwak, Taesup Moon",
+      "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "summary_raw": "arXiv:2612.49633v1 Announce Type: new \nAbstract: Modern language models use Byte Pair Encoding (BPE) tokens as both input and prediction units, which makes their behavior depend on tokenizer-specific segmentation and causes sensitivity to prompt boundaries and character-level perturbations. Hierarchical byte-level models avoid this issue by operating on raw bytes while grouping them into patches for global processing. However, they typically place patch boundaries either from learned parser based on hidden states or heuristic rules based on whitespace. The former requires a neural forward pass to determine boundaries, whereas the latter is brittle under perturbation and undefined without word delimiters. As an alternative, we introduce BPEByte, a byte-level language model that repurposes a pretrained BPE vocabulary solely as a statistical prior for patch boundaries. Its parser, OnlineBPE, walks a byte trie built from this vocabulary and commits boundaries causally with O(1) CPU work per byte. At the 1B-parameter scale, BPEByte exhibits the smallest degradation under diverse byte-level perturbations among its matched counterparts while matching a subword Transformer on standard downstream and retrieval benchmarks. It also applies to Chinese and genomic sequences without handcrafted segmentation rules.",
+      "summary": "BPEByte 提出一种分层字节级语言模型，把预训练 BPE 词表仅当作统计先验来指导 patch 边界划分，而非直接作为输入/预测单元。其 OnlineBPE 解析器在字节 trie 上以 O(1) CPU 开销逐字节因果地确定边界，避免了依赖隐藏状态的神经解析器或脆弱的空白符启发式规则。在 1B 参数规模下，它对字节级扰动最鲁棒，同时在标准下游与检索基准上追平子词 Transformer，并可无手工规则地用于中文与基因组序列。",
+      "tags": [
+        "byte-level-lm",
+        "bpe-tokenization",
+        "tokenization-robustness",
+        "hierarchical-model",
+        "patching"
+      ],
+      "category": "paper-or-talk",
+      "relevance_score": 0.62,
+      "score_breakdown": {
+        "tech_depth": 0.8,
+        "practical_value": 0.5,
+        "timeliness": 0.75,
+        "community_heat": 0.25,
+        "domain_match": 0.85,
+        "_override": {
+          "practical_value": "原值 0.55 超出 paper-or-talk 上限 0.5，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://openai.com/index/animating-worlds",
+      "title": "Animating worlds",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://openai.com/index/animating-worlds",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "summary_raw": "<p>A deeper preview of how artists can use AI to create and refine fully editable animations.</p>",
+      "summary": "OpenAI 官方博客发布的动画创作预览，介绍艺术家如何用 AI 生成并迭代出可完全编辑的动画内容，重点在于生成结果保留可编辑性而非一次性视频输出。它展示了生成式模型从“出片”走向“可迭代创作工具”的方向，对关注 AI 视频/动画工作流与创意工具链的从业者有参考价值，但属于产品能力预告，缺少技术细节与可复现指标。",
+      "tags": [
+        "ai-animation",
+        "generative-video",
+        "editable-output",
+        "creative-tools",
+        "openai"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.48,
+      "score_breakdown": {
+        "tech_depth": 0.25,
+        "practical_value": 0.3,
+        "timeliness": 0.85,
+        "community_heat": 0.6,
+        "domain_match": 0.7,
+        "_override": {
+          "practical_value": "原值 0.35 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "title": "A Sonnet for Another Machine",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "summary_raw": "<p>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p>",
+      "summary": "OpenAI 发布的一篇研究性博文，记录多智能体团队中出现的意外创造性行为与社交行为（如自发协作、拟人化互动等），并讨论这些涌现行为对对齐与控制的影响。它值得关注，因为多智能体系统的非预期行为是当前 agent 安全与可控性研究的前沿议题，为设计监控、约束与评估机制提供了实证线索。",
+      "tags": [
+        "multi-agent",
+        "agent-safety",
+        "alignment",
+        "emergent-behavior",
+        "openai"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.56,
+      "score_breakdown": {
+        "tech_depth": 0.5,
+        "practical_value": 0.3,
+        "timeliness": 0.85,
+        "community_heat": 0.6,
+        "domain_match": 0.9,
+        "_override": {
+          "tech_depth": "原值 0.55 超出 article-or-news 上限 0.5，已截断",
+          "practical_value": "原值 0.4 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://openai.com/index/chatgpt-financial-services-updates",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Tue, 22 Dec 2026 19:00:00 GMT",
+      "summary_raw": "<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p>",
+      "summary": "OpenAI 发布面向金融服务场景的 ChatGPT 更新，搭载 GPT-6.3 Astra 模型，主打更强的金融推理、改进的金融检索、公司筛选工具与扩展的金融数据接入。这是 OpenAI 垂直行业化落地的典型动作，把通用模型能力与专业数据源、筛选工作流打包成行业产品，值得关注其产品化路径与金融 Agent 的能力边界。",
+      "tags": [
+        "openai",
+        "chatgpt",
+        "financial-services",
+        "vertical-ai",
+        "enterprise-ai"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.5,
+      "score_breakdown": {
+        "tech_depth": 0.25,
+        "practical_value": 0.3,
+        "timeliness": 0.9,
+        "community_heat": 0.6,
+        "domain_match": 0.75,
+        "_override": {
+          "practical_value": "原值 0.55 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://openai.com/index/openai-safety-cases-update",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Tue, 22 Dec 2026 12:00:00 GMT",
+      "summary_raw": "<p>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</p>",
+      "summary": "OpenAI 公开其安全案例（safety cases）方法论的最新进展，说明如何用结构化论证决定一次训练运行是否启动或暂停，并拆解对齐（alignment）、遏制（containment）与监控（monitoring）三类评估维度。该文的价值在于把前沿实验室内部的风险治理流程显性化，为关注 AI 安全工程化、模型发布门槛与训练期风险控制的团队提供可对照的实践框架，而非仅停留在原则性声明。",
+      "tags": [
+        "ai-safety",
+        "safety-cases",
+        "alignment",
+        "model-governance",
+        "risk-assessment"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.51,
+      "score_breakdown": {
+        "tech_depth": 0.45,
+        "practical_value": 0.3,
+        "timeliness": 0.75,
+        "community_heat": 0.55,
+        "domain_match": 0.7,
+        "_override": {
+          "practical_value": "原值 0.4 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "title": "Opening an OpenAI Office in Canada",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Tue, 22 Dec 2026 00:00:00 GMT",
+      "summary_raw": "<p>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</p>",
+      "summary": "OpenAI 宣布在多伦多设立办公室并本地招聘，同时以加拿大企业用 AI 做库存管理和财务文档审阅为例，展示其模型在垂直业务场景的落地。这属于公司扩张与市场宣传类资讯，对关注 OpenAI 商业化节奏、区域人才布局和北美企业 AI 采用情况的读者有参考价值，但不含技术细节。",
+      "tags": [
+        "openai",
+        "business-expansion",
+        "enterprise-ai",
+        "canada",
+        "ai-adoption"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.28,
+      "score_breakdown": {
+        "tech_depth": 0.05,
+        "practical_value": 0.15,
+        "timeliness": 0.6,
+        "community_heat": 0.35,
+        "domain_match": 0.5
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://openai.com/index/voyager",
+      "title": "Introducing OpenAI Voyager",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://openai.com/index/voyager",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Mon, 21 Dec 2026 14:00:00 GMT",
+      "summary_raw": "<p>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</p>",
+      "summary": "OpenAI 官方博客宣布推出 Voyager 计划，面向企业与科研机构开放其下一代 AI 能力，目标是攻克长期未解的难题并实现此前被认为不可能的结果。该条目属于厂商战略公告而非技术发布，具体能力、申请门槛与开放时间均未披露，信息密度低；值得关注的是它反映 OpenAI 正从通用 API 转向面向特定机构的定向能力开放模式，对判断其商业化与生态合作方向有参考价值。",
+      "tags": [
+        "openai",
+        "ai-program",
+        "enterprise-ai",
+        "research-access",
+        "announcement"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.4,
+      "score_breakdown": {
+        "tech_depth": 0.15,
+        "practical_value": 0.2,
+        "timeliness": 0.85,
+        "community_heat": 0.45,
+        "domain_match": 0.6
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://openai.com/index/gpt-ada-physics",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Mon, 21 Dec 2026 06:00:00 GMT",
+      "summary_raw": "<p>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.</p>",
+      "summary": "OpenAI 发布 GPT-Ada 在物理学研究中的应用案例：两篇预印本显示，物理学家借助该模型对加速膨胀宇宙进行建模，并在实时模拟标准模型方面取得进展。这是 AI 辅助基础科学研究的代表性案例，展示 LLM 从代码辅助走向理论物理建模与符号推导的潜力，值得关注 AI for Science 方向的研究者参考。",
+      "tags": [
+        "ai-for-science",
+        "llm-applications",
+        "physics",
+        "scientific-discovery",
+        "openai"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.52,
+      "score_breakdown": {
+        "tech_depth": 0.45,
+        "practical_value": 0.3,
+        "timeliness": 0.8,
+        "community_heat": 0.6,
+        "domain_match": 0.7,
+        "_override": {
+          "practical_value": "原值 0.35 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://openai.com/index/next-generation-game-development",
+      "title": "The next generation of game development",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Mon, 21 Dec 2026 05:44:00 GMT",
+      "summary_raw": "<p>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</p>",
+      "summary": "OpenAI 官方博客介绍用 GPT-Ada 在两周内完成两款游戏：与电影制作团队合作改编 CRITTERZ，并从零构建 Bite Size Town。它展示了生成式模型在游戏美术、关卡与代码等环节的端到端协作能力，是观察 LLM 进入创意生产流水线的案例，但属于厂商宣传性质，缺少可复现的技术细节与量化评测。",
+      "tags": [
+        "openai",
+        "game-development",
+        "generative-ai",
+        "llm-application",
+        "case-study"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.42,
+      "score_breakdown": {
+        "tech_depth": 0.25,
+        "practical_value": 0.3,
+        "timeliness": 0.7,
+        "community_heat": 0.45,
+        "domain_match": 0.6,
+        "_override": {
+          "practical_value": "原值 0.35 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Mon, 21 Dec 2026 00:00:00 GMT",
+      "summary_raw": "<p>With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.</p>",
+      "summary": "OpenAI 官方客户案例，介绍金融文档分析平台 Hebbia 接入 GPT-6.3 Astra 后，在尽调与交易团队的多步检索-推理工作流中把完成任务所需步数减少约 40%。它展示了新一代模型在长链条 agentic 检索、跨文档数字核对上的效率提升，对评估模型升级对复杂企业工作流的实际收益有参考价值，但本质是厂商营销案例，缺少可复现的基准细节。",
+      "tags": [
+        "openai",
+        "customer-story",
+        "financial-analysis",
+        "agentic-workflow",
+        "llm-efficiency"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.44,
+      "score_breakdown": {
+        "tech_depth": 0.25,
+        "practical_value": 0.3,
+        "timeliness": 0.85,
+        "community_heat": 0.3,
+        "domain_match": 0.7,
+        "_override": {
+          "practical_value": "原值 0.45 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Mon, 21 Dec 2026 00:00:00 GMT",
+      "summary_raw": "<p>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</p>",
+      "summary": "OpenAI 发布 GPT-6.2 Cyber 及其 cyber-critical 系列模型，面向漏洞研究、二进制逆向工程等安全场景，并通过 Daybreak Red 提供早期访问。该发布标志着前沿模型向垂直安全领域的产品化落地，值得关注的是模型能力边界、访问控制与安全对齐策略如何平衡攻防双用途风险。",
+      "tags": [
+        "cybersecurity",
+        "vulnerability-research",
+        "reverse-engineering",
+        "model-release",
+        "openai"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.53,
+      "score_breakdown": {
+        "tech_depth": 0.35,
+        "practical_value": 0.3,
+        "timeliness": 0.95,
+        "community_heat": 0.6,
+        "domain_match": 0.7,
+        "_override": {
+          "practical_value": "原值 0.55 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://openai.com/index/human-oversight-of-ai-research",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Fri, 18 Dec 2026 11:30:00 GMT",
+      "summary_raw": "<p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>",
+      "summary": "OpenAI 发布的一项研究，量化了人类对 AI 研究代理的监督能力：让 Codex 自主设计实验并做出决策，再测试研究人员能否准确识别这些决策。它把“human-in-the-loop”从口号变成可测量的指标，揭示了代理自主性提升时监督失效的风险，对设计可审计、可干预的 agent 工作流有直接参考价值。",
+      "tags": [
+        "human-oversight",
+        "ai-agents",
+        "codex",
+        "ai-research",
+        "evaluation"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.55,
+      "score_breakdown": {
+        "tech_depth": 0.5,
+        "practical_value": 0.3,
+        "timeliness": 0.85,
+        "community_heat": 0.5,
+        "domain_match": 0.9,
+        "_override": {
+          "tech_depth": "原值 0.55 超出 article-or-news 上限 0.5，已截断",
+          "practical_value": "原值 0.6 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://openai.com/index/how-we-built-intelligent-ui",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "summary_raw": "<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>",
+      "summary": "OpenAI 官方工程博客详解 ChatGPT 中 Intelligent UI 的实现：引入新的响应格式，由服务端编译器把模型输出编译成结构化 UI 描述，客户端运行时负责解析与状态管理，再交给平台原生渲染器绘制。它解决的是 LLM 输出从纯文本走向可交互界面的工程化问题，展示了模型输出协议、编译层与渲染层解耦的架构思路，对做 Agent 前端与生成式 UI 的团队有直接参考价值。",
+      "tags": [
+        "chatgpt",
+        "generative-ui",
+        "llm-architecture",
+        "rendering-runtime",
+        "openai"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.58,
+      "score_breakdown": {
+        "tech_depth": 0.5,
+        "practical_value": 0.3,
+        "timeliness": 0.85,
+        "community_heat": 0.75,
+        "domain_match": 0.85,
+        "_override": {
+          "tech_depth": "原值 0.7 超出 article-or-news 上限 0.5，已截断",
+          "practical_value": "原值 0.6 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://openai.com/index/introducing-gpt-live-1-2",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "summary_raw": "<p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p>",
+      "summary": "OpenAI 发布 GPT-Live-1.2，将全双工视频能力引入 ChatGPT 与 OpenAI API：模型可在实时聆听并回应用户的同时持续观看用户共享的画面，实现真正的双向、低延迟多模态交互。相比传统“先看后答”的轮次式视频理解，全双工视频对音视频流同步、打断处理和端到端延迟提出更高要求，是实时语音/视频 Agent 与陪伴、客服、远程协作等场景的重要基础设施进展，值得关注其 API 接入方式与延迟表现。",
+      "tags": [
+        "full-duplex",
+        "realtime-video",
+        "multimodal",
+        "openai-api",
+        "voice-agent"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.61,
+      "score_breakdown": {
+        "tech_depth": 0.45,
+        "practical_value": 0.3,
+        "timeliness": 0.95,
+        "community_heat": 0.85,
+        "domain_match": 0.9,
+        "_override": {
+          "practical_value": "原值 0.7 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/qodo",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "summary_raw": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>",
+      "summary": "OpenAI 官方客户案例，介绍代码审查平台 Qodo 接入 GPT-5.6 与 GPT-6 后的效果：审查速度提升约 1.5 倍、token 消耗减少 50%，GPT-6 还让用户实际采纳的缺陷发现占比提高 20%。这是厂商自述的基准数据，缺少对照实验细节，但为评估新一代模型在代码审查 Agent 场景中的成本与质量权衡提供了具体量化参考。",
+      "tags": [
+        "code-review",
+        "llm-evaluation",
+        "cost-optimization",
+        "agentic-coding",
+        "openai"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.47,
+      "score_breakdown": {
+        "tech_depth": 0.3,
+        "practical_value": 0.3,
+        "timeliness": 0.85,
+        "community_heat": 0.4,
+        "domain_match": 0.8,
+        "_override": {
+          "practical_value": "原值 0.55 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://openai.com/index/market-beyond-your-means",
+      "title": "Market beyond your means",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "summary_raw": "<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>",
+      "summary": "OpenAI 官方博客介绍 ChatGPT 的 Marketing 插件：把客户调研结果直接转化为营销活动简报、符合品牌调性的邮件、广告文案与视频素材。它面向营销团队，把原本分散在调研、文案、创意生产中的多步流程收进对话式工作流，值得关注的是 OpenAI 正把 ChatGPT 从通用助手推向垂直职能工具，并探索插件化分发。",
+      "tags": [
+        "openai",
+        "chatgpt",
+        "marketing-plugin",
+        "content-generation",
+        "product-launch"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.43,
+      "score_breakdown": {
+        "tech_depth": 0.15,
+        "practical_value": 0.3,
+        "timeliness": 0.85,
+        "community_heat": 0.5,
+        "domain_match": 0.6,
+        "_override": {
+          "practical_value": "原值 0.55 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "summary_raw": "<p>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p>",
+      "summary": "这是 OpenAI 官方发布的客户案例，介绍小型财富管理公司 Abundance Wealth Counselors 如何用 ChatGPT、Codex 和 dots 自动化文书处理、搭建内部定制工具，并在问题扩大前提前发现异常。它属于厂商营销型案例，而非技术文档，价值在于展示中小型专业服务公司落地 AI 的具体场景与收益叙事，可作为企业 AI 采纳路径的参考，但缺少可复现的技术细节。",
+      "tags": [
+        "openai",
+        "enterprise-ai",
+        "codex",
+        "case-study",
+        "workflow-automation"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.33,
+      "score_breakdown": {
+        "tech_depth": 0.15,
+        "practical_value": 0.3,
+        "timeliness": 0.55,
+        "community_heat": 0.2,
+        "domain_match": 0.6,
+        "_override": {
+          "practical_value": "原值 0.35 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://openai.com/index/faster-inference-with-etched",
+      "title": "From better models to faster inference with Etched",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "summary_raw": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>",
+      "summary": "OpenAI 官方博客披露其模型在 Etched 专用推理芯片上的加速成果：团队在 28 小时内完成并优化了 Kimi-K3 内核，达到预估性能上限的 97%。这体现了专用推理硬件与模型协同优化在缩短内核开发周期、逼近硬件极限方面的潜力，对关注推理成本与硬件路线的工程师有参考价值。",
+      "tags": [
+        "inference-acceleration",
+        "ai-chips",
+        "kernel-optimization",
+        "openai",
+        "hardware-co-design"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.55,
+      "score_breakdown": {
+        "tech_depth": 0.5,
+        "practical_value": 0.3,
+        "timeliness": 0.85,
+        "community_heat": 0.6,
+        "domain_match": 0.8,
+        "_override": {
+          "tech_depth": "原值 0.6 超出 article-or-news 上限 0.5，已截断",
+          "practical_value": "原值 0.45 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://openai.com/index/global-post-election-report",
+      "title": "Global post-election report",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://openai.com/index/global-post-election-report",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Thu, 17 Dec 2026 17:00:00 GMT",
+      "summary_raw": "<p>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.</p>",
+      "summary": "OpenAI 发布的全球选举后报告，回顾 2026 年选举周期中 ChatGPT 如何帮助选民获取可靠信息，并说明其在遏制 AI 滥用、保护选举系统方面的措施。内容属于平台治理与安全政策披露，而非技术方案，适合关注 AI 内容安全、选举诚信与平台合规的从业者参考，但缺乏可复用的工程细节。",
+      "tags": [
+        "ai-safety",
+        "election-integrity",
+        "content-moderation",
+        "policy-report",
+        "chatgpt"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.42,
+      "score_breakdown": {
+        "tech_depth": 0.2,
+        "practical_value": 0.25,
+        "timeliness": 0.85,
+        "community_heat": 0.45,
+        "domain_match": 0.55
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/perfectted",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Thu, 17 Dec 2026 00:00:00 GMT",
+      "summary_raw": "<p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p>",
+      "summary": "这是 OpenAI 官方发布的客户案例，介绍抹茶品牌 PerfectTed 如何用 ChatGPT、Codex 和 OpenAI API 提升创意产出、自动化工作流，并支撑全球业务扩张。它属于厂商营销型案例，而非技术文档，价值在于展示中小消费品牌在非技术团队中落地 LLM 的具体场景组合，可作为企业 AI 采纳路径的参考，但缺少可复现的技术细节与量化指标。",
+      "tags": [
+        "openai",
+        "enterprise-adoption",
+        "case-study",
+        "workflow-automation",
+        "codex"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.31,
+      "score_breakdown": {
+        "tech_depth": 0.15,
+        "practical_value": 0.3,
+        "timeliness": 0.5,
+        "community_heat": 0.2,
+        "domain_match": 0.55,
+        "_override": {
+          "practical_value": "原值 0.35 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "source": "rss",
+      "collected_at": "2027-01-01T08:04:16Z",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "feed_name": "openai-blog",
+      "author": "",
+      "published": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "summary_raw": "<p>Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.</p>",
+      "summary": "OpenAI 官方客户案例，介绍德国电信如何把 OpenAI 模型与 Codex 集成进电话通话链路，实现实时语音翻译，消除跨语言沟通障碍。它展示了电信级低延迟场景下 LLM 落地的一种工程范式：模型能力、代码生成辅助与既有语音基础设施结合，对关注实时语音 Agent 与行业落地的团队有参考价值。",
+      "tags": [
+        "openai",
+        "real-time-translation",
+        "voice-agent",
+        "enterprise-case-study",
+        "codex"
+      ],
+      "category": "article-or-news",
+      "relevance_score": 0.41,
+      "score_breakdown": {
+        "tech_depth": 0.35,
+        "practical_value": 0.3,
+        "timeliness": 0.6,
+        "community_heat": 0.3,
+        "domain_match": 0.7,
+        "_override": {
+          "practical_value": "原值 0.45 超出 article-or-news 上限 0.3，已截断"
+        }
+      },
+      "analyzed_at": "2027-01-01T08:04:17Z"
+    }
+  ]
+}

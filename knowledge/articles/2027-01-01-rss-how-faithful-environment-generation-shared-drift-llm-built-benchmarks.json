@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.49496v1",
+  "title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.49496",
+  "category": "paper-or-talk",
+  "collected_at": "2027-01-01T08:04:16Z",
+  "analyzed_at": "2027-01-01T08:04:17Z",
+  "organized_at": "2027-01-01T08:06:17Z",
+  "summary": "该论文提出用“漂移（drift）”量化 LLM 生成评测环境与人工维护参考环境之间的判定差异，从而在无需人工标注的情况下度量环境保真度。作者让 6 家厂商的 8 个模型构建 14 个环境（涵盖工具调用、硬件设计、形式化数学等），并用这些环境评判 13,409 条留出答案，发现构建者之间存在高度共谋式偏差——8 个模型的有效独立性仅约 1.5 个，因此多数投票无法优于最佳单模型；单次使用影响有限，但求解器若依据其反馈迭代优化，可能被误导却报告成功。该工作揭示了 Agent 评测与 RL 训练中环境生成的可信度风险，并指出提供参考判定信息可显著降低漂移。",
+  "tags": [
+    "llm-agents",
+    "benchmark-fidelity",
+    "environment-generation",
+    "evaluation",
+    "reward-hacking"
+  ],
+  "relevance_score": 0.66,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Sixue Xing, Haoyu He, Haibo Tong, Yipin Guo, Ching-Hao Chiu, Kerui Wu, Qi R. Wang, Yiyu Shi",
+    "published": "Fri, 01 Jan 2027 00:00:00 -0500"
+  }
+}

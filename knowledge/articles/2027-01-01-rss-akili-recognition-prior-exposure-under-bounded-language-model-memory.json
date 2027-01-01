@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.49257v1",
+  "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.49257",
+  "category": "paper-or-talk",
+  "collected_at": "2027-01-01T08:04:16Z",
+  "analyzed_at": "2027-01-01T08:04:17Z",
+  "organized_at": "2027-01-01T08:06:17Z",
+  "summary": "该论文把「模型是否曾见过某事实」与「能否准确回忆其值」形式化为两个独立问题，提出以地址成员关系定义 prior exposure，并给出理想化地址的存储对比与在误否认代价下的检索盈亏平衡条件。合成英文事实实验显示：精确回忆失败后线性探针仍能区分「提供过」与「未提供」的事实；Qwen3.5-0.8B 在注意力受限时探针 AUROC 从 500 填充 token 的 0.944 降至 2000 token 的 0.802，而 Mamba-370M 在 8000 token 仍达 0.956。值得关注的是它把「记忆存在性检测」从召回率问题中剥离出来，为长上下文检索、记忆系统与幻觉/否认行为设计提供可量化判据。",
+  "tags": [
+    "prior-exposure",
+    "linear-probes",
+    "long-context",
+    "memory-retrieval",
+    "state-space-models"
+  ],
+  "relevance_score": 0.61,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Eden Gilbert Kiseka, John Paul Rugaba, Rogers Mukiibi",
+    "published": "Fri, 01 Jan 2027 00:00:00 -0500"
+  }
+}

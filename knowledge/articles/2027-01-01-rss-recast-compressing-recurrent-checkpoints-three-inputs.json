@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.49620v1",
+  "title": "ReCast: Compressing Recurrent Checkpoints with Three Inputs",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.49620",
+  "category": "paper-or-talk",
+  "collected_at": "2027-01-01T08:04:16Z",
+  "analyzed_at": "2027-01-01T08:04:17Z",
+  "organized_at": "2027-01-01T08:06:17Z",
+  "summary": "ReCast 针对混合架构语言模型（如 Qwen3.5-2B）在分支缓存点必须保存循环状态矩阵这一显存瓶颈，提出一种检查点编解码器：直接复用该层短卷积已存储的三个输入来预测循环矩阵，再用学习到的测量值做残差修正，并配合逐头自适应缩放与稀疏离群值保护。在 320 条留出请求上，ReCast-3 相比双轴 4-bit 量化器减少 40% 循环状态存储（1.50 vs 2.50 MiB），平均总变差降低 29.6%，下一 token 准确率与基线差距在 0.12 个百分点内；在 2.5 GiB 容量受限队列中吞吐提升 5.4%、p95 延迟从 388ms 降至 362ms。其价值在于把“压缩”从无先验量化转为利用已有激活做预测编码，为混合模型的长上下文/多分支缓存提供了一条低开销路径。",
+  "tags": [
+    "recurrent-state-compression",
+    "hybrid-llm",
+    "kv-cache",
+    "quantization",
+    "inference-efficiency"
+  ],
+  "relevance_score": 0.62,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Kezhuo Yang, Xiaobing Ma, Guangyou Wang, Junqi Yang",
+    "published": "Fri, 01 Jan 2027 00:00:00 -0500"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.49335v1",
+  "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.49335",
+  "category": "paper-or-talk",
+  "collected_at": "2027-01-01T08:04:16Z",
+  "analyzed_at": "2027-01-01T08:04:17Z",
+  "organized_at": "2027-01-01T08:06:17Z",
+  "summary": "Assayer 是一个面向边缘设备上工具调用型 LLM Agent 的“编译器”，把控制流、提示词、权重、推理、模型与解码器六个层面的有损优化统一纳入编译流程，并用统计发布门禁（任务成功率非劣性检验、禁止写操作零容忍护栏、设备预算与溯源审计）决定构建是否可发布。在 Apple M4 Pro 上 8,980 个预注册 episode 的测试中，MoE 3B 活跃参数方案达到 99.7% 成功率且中位延迟仅 0.21x，蒸馏 0.8B 学生模型达 100% 且延迟 0.10x。其价值在于指出困惑度/吞吐/聚合准确率无法发现“未被请求的写入”这类行为性退化，并揭示逐样本负翻转准则不适用于随机性 Agent、门禁需按请求类型分层。",
+  "tags": [
+    "llm-agents",
+    "edge-deployment",
+    "model-compilation",
+    "release-gating",
+    "tool-use"
+  ],
+  "relevance_score": 0.66,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Agastya Seth, Yash Tomar, Sehej Jain",
+    "published": "Fri, 01 Jan 2027 00:00:00 -0500"
+  }
+}

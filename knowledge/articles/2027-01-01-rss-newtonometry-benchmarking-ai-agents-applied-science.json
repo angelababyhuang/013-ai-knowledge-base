@@ -1,0 +1,24 @@
+{
+  "id": "oai:arXiv.org:2612.49532v1",
+  "title": "Newtonometry: Benchmarking AI Agents on Applied Science",
+  "source": "rss",
+  "url": "https://arxiv.org/abs/2612.49532",
+  "category": "paper-or-talk",
+  "collected_at": "2027-01-01T08:04:16Z",
+  "analyzed_at": "2027-01-01T08:04:17Z",
+  "organized_at": "2027-01-01T08:06:17Z",
+  "summary": "Newtonometry 是一个面向应用科学的 Agent 基准，包含 41 个由一线科学家和工程师撰写的任务，覆盖工程、化学、经济学等领域。每个任务都配有一组数据、图纸、代码和邮件等文件，且多数文件夹中故意埋有错误或误导性信息，由 agentic judge 按作者 rubric 评分，需达到 95% 以上标准才算通过。在 36 种模型配置中，最高分模型仅通过 40.7%，中位数 5.3%，10 个任务无人通过；公开的两个任务显示模型常能发现数据问题却仍照用。该基准强调真实工作流中的抗干扰与批判性推理，且 39 个任务被保留以防污染，对评估 Agent 的实际可靠性很有参考价值。",
+  "tags": [
+    "agent-benchmark",
+    "applied-science",
+    "agentic-evaluation",
+    "llm-reliability",
+    "contamination-control"
+  ],
+  "relevance_score": 0.6,
+  "meta": {
+    "feed_name": "arxiv-cs-ai",
+    "author": "Suhaas Garre, Sushant Mehta, Edwin Chen",
+    "published": "Fri, 01 Jan 2027 00:00:00 -0500"
+  }
+}
